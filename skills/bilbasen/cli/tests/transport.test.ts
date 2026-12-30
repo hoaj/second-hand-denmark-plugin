@@ -128,10 +128,10 @@ function app(overrides: Parameters<typeof makeSite>[0]): App {
 }
 
 describe.skipIf(skip)("transport browser", () => {
-  test("plain fetch lacks the cookie the page sets in JavaScript, so the site's 403 is Drift", async () => {
+  test("plain fetch lacks the cookie the page sets in JavaScript, so the site's bare 403 is a block (http-403), not Drift", async () => {
     const { output, code } = await run(["order", "show"], app({}));
-    expect(code).toBe(3);
-    expect((output as any).error.fingerprint).toContain(":auth:");
+    expect(code).toBe(5);
+    expect((output as any).error.blocked).toBe("http-403");
   });
 
   test("transport browser sends the Operation from a tab on the site: the page's own cookie goes along", async () => {
