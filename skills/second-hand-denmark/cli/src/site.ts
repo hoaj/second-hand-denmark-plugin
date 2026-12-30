@@ -4,6 +4,6 @@
 export default {
   plugin: "second-hand-denmark",
   skill: "second-hand-denmark",
-  version: "0.2.1",
+  version: "0.2.2",
   dailyCheck: false,
 } as const;

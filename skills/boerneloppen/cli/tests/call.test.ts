@@ -1075,13 +1075,14 @@ describe("auth none", () => {
     });
   });
 
-  test("still 403 after bootstrap → drift auth, never session", async () => {
+  test("still a bare 403 after bootstrap → the site blocks this address: network, blocked http-403, never Drift", async () => {
     const site = makeSite({ bootstrap: async () => ({ headers: {} }) });
     saveSession(home.dir, { headers: {}, ids: {}, bootstrapStamp: bootstrapStamp(site) });
     const { fetch } = fakeFetch(() => json({}, 403));
     const f = await failure(client(site, makeDeps(fetch, home.dir).deps).call(getCustomer, { customerId: "C" }));
-    expect(f.kind).toBe("drift");
-    expect(f.fingerprint).toBe("acme:shop:getCustomer:auth::403");
+    expect(f.kind).toBe("network");
+    expect(f.details.blocked).toBe("http-403");
+    expect(f.fingerprint).toBeUndefined();
   });
 
   test("no bootstrap: 401 is drift at once", async () => {

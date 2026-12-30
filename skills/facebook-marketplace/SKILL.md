@@ -2,7 +2,7 @@
 name: facebook-marketplace
 description: "Use when the user wants to search second-hand listings on Facebook Marketplace (facebook.com/marketplace) near any Danish town, village or postcode, by words, category, price, radius, condition and age, read one listing in full (price, description, condition, photos, place, sold or not), or list its categories and the Danish places it searches from. Read-only, signed out, Danish listings only, up to about 100 results a search."
 ---
-<!-- version: 0.2.1 -->
+<!-- version: 0.2.2 -->
 
 # facebook-marketplace
 
@@ -42,6 +42,8 @@ A failure is `{"error": {"kind", "message", "next", ...}}` with a fixed exit cod
 | 5, `blocked` is `sign-in-wall` | network | Tell the user the site showed its sign-in page instead, as it does to busy signed-out visitors, and stop; do not retry now or work around it. Try again in a few hours; offer a bug report only if it still happens after a day |
 | The CLI can't do what the user asked | | Offer a feature request with `second-hand-denmark-feedback` |
 | The user asks whether it works, or a failure looks odd | | Run `facebook-marketplace check` and report what it prints |
+
+No listings for a word is Facebook's own answer, not a failure: signed out, its search finds nothing for some words that plainly have listings (`vandhane`, `armatur`) and finds them under a related word (`køkkenarmatur`, `hane`, a brand such as `grohe`). Try one or two such words before telling the user Facebook has none.
 
 On Drift the site has changed away from what the CLI understands. Stop the task there. Answer only from what the CLI returns: never work around Drift with `curl`, raw API calls or the browser, because that answer would rest on a response nobody has checked.
 

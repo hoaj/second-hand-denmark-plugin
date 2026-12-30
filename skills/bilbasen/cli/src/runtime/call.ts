@@ -945,6 +945,9 @@ export class Client {
     // Renew met a bot wall and no Chrome sign-in followed (the Setup page's check): the wall, not Drift.
     const wall = this.signedInHere ? undefined : this.renewWall();
     if (wall) return wall;
+    // A site with no sign-in that answers a bare 403 (no bot protection's page) refuses this address (a datacenter,
+    // a VPN, a proxy): the site did not change away from a Contract, so it is a block, not Drift.
+    if (this.site.auth === "none" && !res.end && res.status === 403) return this.blockedFailure(op, "http-403");
     const signIn = this.signedInHere ? "a fresh sign-in" : this.renewed ? "renewing the sign-in" : "a check of the saved sign-in";
     // The site's own sign-in page (login.paths, login.signedOutSelector) after the one sign-in a run is allowed: the
     // sign-in did not take, which is a session failure, not a change of the site away from a Contract.
