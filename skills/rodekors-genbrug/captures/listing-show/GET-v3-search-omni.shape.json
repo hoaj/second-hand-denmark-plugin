@@ -1,0 +1,124 @@
+{
+  "operation": "GET /v3/search/omni",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "api.clerk.io",
+  "method": "GET",
+  "path": "/v3/search/omni",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "payload": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "vary": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "query": {
+              "type": "string"
+            },
+            "results": {
+              "type": "object",
+              "fields": {
+                "products": {
+                  "type": "object",
+                  "fields": {
+                    "result": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "color": {
+                            "type": "string"
+                          },
+                          "created_at": {
+                            "type": "number"
+                          },
+                          "description": {
+                            "type": "string"
+                          },
+                          "handle": {
+                            "type": "string"
+                          },
+                          "id": {
+                            "type": "number"
+                          },
+                          "image": {
+                            "type": "string"
+                          },
+                          "images": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "levering_eller_afhentning": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "ny_stand": {
+                            "type": "string"
+                          },
+                          "price": {
+                            "type": "number"
+                          },
+                          "stock": {
+                            "type": "number"
+                          },
+                          "type": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string"
+                          },
+                          "vendor": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "estimated_total_count": {
+                      "type": "number"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

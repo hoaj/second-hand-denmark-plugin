@@ -1,0 +1,68 @@
+{
+  "operation": "GET /recommerce/forsale/search/api/hyperlinks/v2",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.dba.dk",
+  "method": "GET",
+  "path": "/recommerce/forsale/search/api/hyperlinks/v2",
+  "request": {
+    "headers": {
+      "accept": "application/json",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 404,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "alt-svc": null,
+        "backend": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-dns-prefetch-control": null,
+        "x-frame-options": null,
+        "x-podium-hybrid-support": null,
+        "x-served-by": null,
+        "x-timer": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "statusCode": {
+              "type": "number"
+            },
+            "error": {
+              "type": "string"
+            },
+            "message": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0
+}

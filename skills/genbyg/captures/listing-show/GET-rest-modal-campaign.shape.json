@@ -1,0 +1,126 @@
+{
+  "operation": "GET /rest/modal/campaign/",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": "genbyg.dk",
+  "method": "GET",
+  "path": "/rest/modal/campaign/",
+  "request": {
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "accept-ranges": null,
+        "age": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "text/html",
+        "date": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-varnish": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "div",
+            "classes": [
+              "modal__box",
+              "modal__box--campaign"
+            ],
+            "children": [
+              {
+                "tag": "div",
+                "classes": [
+                  "modal__header"
+                ],
+                "children": [
+                  {
+                    "tag": "h1",
+                    "text": true
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": [
+                  "modal__body"
+                ],
+                "children": [
+                  {
+                    "tag": "h2",
+                    "text": true,
+                    "children": [
+                      {
+                        "tag": "br",
+                        "many": true
+                      },
+                      {
+                        "tag": "em",
+                        "children": [
+                          {
+                            "tag": "span",
+                            "classes": [
+                              "aJVfog",
+                              "font-feature-calt-off",
+                              "font-feature-clig-off",
+                              "font-feature-liga-off",
+                              "text-decoration-none",
+                              "text-strikethrough-none"
+                            ],
+                            "text": true
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "span",
+                        "text": true
+                      }
+                    ],
+                    "many": true
+                  }
+                ]
+              },
+              {
+                "tag": "input",
+                "classes": [
+                  "js-campaign-close"
+                ],
+                "attrs": [
+                  "data-restclose",
+                  "type"
+                ],
+                "type": "hidden"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

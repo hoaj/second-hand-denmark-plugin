@@ -1,0 +1,329 @@
+{
+  "operation": "POST /rest/search",
+  "kind": "rest",
+  "effect": "write",
+  "allowedRead": true,
+  "resourceType": "xhr",
+  "host": "genbyg.dk",
+  "method": "POST",
+  "path": "/rest/search",
+  "request": {
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "content-type": "application/x-www-form-urlencoded",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "body": {
+      "kind": "form",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "q": {
+            "type": "string"
+          },
+          "specWidth": {
+            "type": "string"
+          },
+          "specHeight": {
+            "type": "string"
+          },
+          "specThickness": {
+            "type": "string"
+          },
+          "sorting": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "accept-ranges": null,
+        "age": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "text/html",
+        "date": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-varnish": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "input",
+            "classes": [
+              "js-data-result-count"
+            ],
+            "attrs": [
+              "type",
+              "value"
+            ],
+            "type": "hidden"
+          },
+          {
+            "tag": "div",
+            "classes": [
+              "grid",
+              "grid1--mobile",
+              "grid3--tablet",
+              "grid4",
+              "product-list",
+              "product-list--search"
+            ],
+            "children": [
+              {
+                "tag": "div",
+                "classes": [
+                  "grid__item",
+                  "product-list__item"
+                ],
+                "attrs": [
+                  "data-product-url"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "many": true,
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "slider"
+                        ],
+                        "attrs": [
+                          "data-descriptions",
+                          "data-thumbnav"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "slider__frame"
+                            ],
+                            "children": [
+                              {
+                                "tag": "ul",
+                                "classes": [
+                                  "slider__slides"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "li",
+                                    "classes": [
+                                      "slider__slide"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "classes": [
+                                          "slider__slide__image"
+                                        ],
+                                        "attrs": [
+                                          "data-caption",
+                                          "data-height",
+                                          "data-original-imagepath",
+                                          "data-width"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "classes": [
+                                              "js-lazy-load"
+                                            ],
+                                            "attrs": [
+                                              "alt",
+                                              "data-src",
+                                              "title"
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "many": true,
+                        "children": [
+                          {
+                            "tag": "h2",
+                            "text": true
+                          },
+                          {
+                            "tag": "span",
+                            "classes": [
+                              "product-list__item__id"
+                            ],
+                            "text": true
+                          },
+                          {
+                            "tag": "ul",
+                            "children": [
+                              {
+                                "tag": "li",
+                                "text": true,
+                                "many": true
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "children": [
+                              {
+                                "tag": "span",
+                                "text": true
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "span",
+                            "classes": [
+                              "tooltip",
+                              "tooltip--block"
+                            ],
+                            "children": [
+                              {
+                                "tag": "a",
+                                "classes": [
+                                  "button--mixed--green"
+                                ],
+                                "attrs": [
+                                  "data-action",
+                                  "href"
+                                ],
+                                "text": true,
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "text": true
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "many": true
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": [
+              "js-loader",
+              "loader"
+            ],
+            "children": [
+              {
+                "tag": "div",
+                "classes": [
+                  "loader__content"
+                ],
+                "text": true,
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "loader__icon"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": [
+              "pagination"
+            ],
+            "children": [
+              {
+                "tag": "ul",
+                "classes": [
+                  "pagination__nav"
+                ],
+                "children": [
+                  {
+                    "tag": "li",
+                    "classes": [
+                      "pagination__nav__item"
+                    ],
+                    "text": true,
+                    "many": true,
+                    "children": [
+                      {
+                        "tag": "a",
+                        "attrs": [
+                          "href",
+                          "title"
+                        ],
+                        "text": true,
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": [
+                              "height",
+                              "width"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": [
+                  "js-to-top",
+                  "pagination__to-top"
+                ],
+                "children": [
+                  {
+                    "tag": "svg",
+                    "attrs": [
+                      "height",
+                      "width"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

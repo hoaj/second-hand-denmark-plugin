@@ -1,0 +1,93 @@
+{
+  "operation": "GET /v2/search/categories",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "api.clerk.io",
+  "method": "GET",
+  "path": "/v2/search/categories",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "key": {
+          "type": "string"
+        },
+        "query": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "string"
+        },
+        "attributes": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "vary": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "status": {
+              "type": "string"
+            },
+            "result": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "categories": {
+              "type": "array",
+              "items": {
+                "type": "record",
+                "values": {
+                  "type": "union",
+                  "anyOf": [
+                    {
+                      "type": "array"
+                    },
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

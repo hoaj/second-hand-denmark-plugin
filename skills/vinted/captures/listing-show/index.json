@@ -1,0 +1,187 @@
+{
+  "task": "listing-show",
+  "startPath": "/",
+  "write": false,
+  "sockets": [
+    {
+      "host": "conn-check.icg-in.com",
+      "path": "/wsconn",
+      "pages": [
+        "/",
+        "/:id",
+        "/items/:id"
+      ],
+      "sent": 0,
+      "received": 0,
+      "dropped": 0
+    }
+  ],
+  "operations": [
+    {
+      "operation": "GET /",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.vinted.dk",
+      "path": "/",
+      "file": "GET-root.shape.json",
+      "pages": [
+        "/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "POST /j3r4zw/v1/config",
+      "kind": "rest",
+      "effect": "write",
+      "method": "POST",
+      "host": "api.vinted.dk",
+      "path": "/j3r4zw/v1/config",
+      "file": "api.vinted.dk-POST-j3r4zw-v1-config.shape.json",
+      "pages": [
+        "/",
+        "/:id",
+        "/items/:id"
+      ],
+      "seen": 9,
+      "aborted": 9
+    },
+    {
+      "operation": "POST /tracking-events/batch",
+      "kind": "rest",
+      "effect": "write",
+      "method": "POST",
+      "host": "api.vinted.dk",
+      "path": "/tracking-events/batch",
+      "file": "api.vinted.dk-POST-tracking-events-batch.shape.json",
+      "pages": [
+        "/",
+        "/:id",
+        "/items/:id"
+      ],
+      "seen": 17,
+      "aborted": 17
+    },
+    {
+      "operation": "GET /api/v2/banners",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "core.vinted.dk",
+      "path": "/api/v2/banners",
+      "file": "core.vinted.dk-GET-api-v2-banners.shape.json",
+      "pages": [
+        "/",
+        "/:id"
+      ],
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /api/v2/info_banners/news_feed",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "core.vinted.dk",
+      "path": "/api/v2/info_banners/news_feed",
+      "file": "core.vinted.dk-GET-api-v2-info_banners-news_feed.shape.json",
+      "pages": [
+        "/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.vinted.dk",
+      "path": "/:id",
+      "file": "GET-id.shape.json",
+      "pages": [
+        "/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /search-bar/v2/suggestions",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "api.vinted.dk",
+      "path": "/search-bar/v2/suggestions",
+      "file": "api.vinted.dk-GET-search-bar-v2-suggestions.shape.json",
+      "pages": [
+        "/",
+        "/:id"
+      ],
+      "seen": 3,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /vas-search/promoted_closets",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "api.edge.vinted.dk",
+      "path": "/vas-search/promoted_closets",
+      "file": "api.edge.vinted.dk-GET-vas-search-promoted_closets.shape.json",
+      "pages": [
+        "/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /api/v2/info_banners/:id",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "core.vinted.dk",
+      "path": "/api/v2/info_banners/:id",
+      "file": "core.vinted.dk-GET-api-v2-info_banners-id.shape.json",
+      "pages": [
+        "/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /items/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.vinted.dk",
+      "path": "/items/:id",
+      "file": "GET-items-id.shape.json",
+      "pages": [
+        "/items/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /api/v2/info_banners/item",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "core.vinted.dk",
+      "path": "/api/v2/info_banners/item",
+      "file": "core.vinted.dk-GET-api-v2-info_banners-item.shape.json",
+      "pages": [
+        "/items/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

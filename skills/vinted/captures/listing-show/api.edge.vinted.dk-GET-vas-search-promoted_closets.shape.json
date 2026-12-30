@@ -1,0 +1,207 @@
+{
+  "operation": "GET /vas-search/promoted_closets",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": "api.edge.vinted.dk",
+  "method": "GET",
+  "path": "/vas-search/promoted_closets",
+  "request": {
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "cookie": null,
+      "locale": null,
+      "origin": null,
+      "platform": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-anon-id": null,
+      "x-csrf-token": null,
+      "x-next-app": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "per_page": {
+          "type": "string"
+        },
+        "screen_name": {
+          "type": "string"
+        },
+        "search_session_id": {
+          "type": "string"
+        },
+        "search_text": {
+          "type": "string"
+        },
+        "order": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "pragma": null,
+        "server": null,
+        "vary": null,
+        "x-envoy-upstream-service-time": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "page_info": {
+              "type": "object",
+              "fields": {
+                "has_more": {
+                  "type": "boolean"
+                }
+              }
+            },
+            "promoted_closets": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "favourite_count": {
+                          "type": "number"
+                        },
+                        "id": {
+                          "type": "number"
+                        },
+                        "is_favourite": {
+                          "type": "boolean"
+                        },
+                        "item_box": {
+                          "type": "object",
+                          "fields": {
+                            "accessibility_label": {
+                              "type": "string"
+                            },
+                            "exposures": {
+                              "type": "array"
+                            },
+                            "ff_exposures": {
+                              "type": "array"
+                            },
+                            "first_line": {
+                              "type": "string"
+                            },
+                            "item_id": {
+                              "type": "string",
+                              "format": "numeric"
+                            },
+                            "second_line": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "photo_urls": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "price": {
+                          "type": "object",
+                          "fields": {
+                            "amount": {
+                              "type": "string",
+                              "format": "numeric"
+                            },
+                            "currency_code": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "service_fee": {
+                          "type": "object",
+                          "fields": {
+                            "amount": {
+                              "type": "string",
+                              "format": "numeric"
+                            },
+                            "currency_code": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "total_item_price": {
+                          "type": "object",
+                          "fields": {
+                            "amount": {
+                              "type": "string",
+                              "format": "numeric"
+                            },
+                            "currency_code": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "user": {
+                    "type": "object",
+                    "fields": {
+                      "feedback_count": {
+                        "type": "number"
+                      },
+                      "feedback_reputation": {
+                        "type": "number"
+                      },
+                      "id": {
+                        "type": "number"
+                      },
+                      "is_business_user": {
+                        "type": "boolean"
+                      },
+                      "is_following": {
+                        "type": "boolean"
+                      },
+                      "item_count": {
+                        "type": "number"
+                      },
+                      "login": {
+                        "type": "string"
+                      },
+                      "photo_url": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

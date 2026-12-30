@@ -1,0 +1,186 @@
+{
+  "operation": "SearchPageBlogPosts",
+  "kind": "graphql",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "api.guloggratis.dk",
+  "method": "POST",
+  "path": "/graphql",
+  "graphql": {
+    "operationName": "SearchPageBlogPosts",
+    "operationType": "query",
+    "query": "# number literals were redacted to 0: write the real ones (or variables) back\nquery SearchPageBlogPosts($categorySlug: String, $limit: Int!, $status: BlogPostPublicationStatus!) {\n  blogPosts(\n    categorySlug: $categorySlug\n    pagination: { page: 0, perPage: $limit }\n    status: $status\n  ) {\n    items {\n      id\n      title\n      slug\n      publishedAt\n      publishedAtFormatted: publishedAt(dateFormat: RELATIVE_SHORT_TIME)\n      thumbnailImage {\n        id\n        url(size: Image360x480)\n        __typename\n      }\n      tags {\n        id\n        title\n        slug\n        blogPostCount\n        __typename\n      }\n      categories {\n        id\n        title\n        slug\n        blogPostCount\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}",
+    "persisted": false
+  },
+  "request": {
+    "headers": {
+      "accept": "application/graphql-response+json,application/json;q=0.9",
+      "apollo-require-preflight": "true",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-client-idfa": null,
+      "x-client-type": null,
+      "x-client-version": null,
+      "x-features": null
+    },
+    "variables": {
+      "type": "object",
+      "fields": {
+        "status": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "number"
+        },
+        "categorySlug": {
+          "type": "string"
+        }
+      },
+      "optional": [
+        "categorySlug"
+      ]
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/graphql-response+json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "access-control-expose-headers": null,
+        "alt-svc": null,
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-length": null,
+        "content-type": "application/graphql-response+json",
+        "date": null,
+        "etag": null,
+        "image-deployed": null,
+        "priority": null,
+        "server": null,
+        "server-timing": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-powered-by": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "data": {
+              "type": "object",
+              "fields": {
+                "blogPosts": {
+                  "type": "object",
+                  "fields": {
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "slug": {
+                            "type": "string"
+                          },
+                          "publishedAt": {
+                            "type": "string",
+                            "format": "datetime"
+                          },
+                          "publishedAtFormatted": {
+                            "type": "string"
+                          },
+                          "thumbnailImage": {
+                            "type": "object",
+                            "fields": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "url": {
+                                "type": "string"
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "tags": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "id": {
+                                  "type": "string"
+                                },
+                                "title": {
+                                  "type": "string"
+                                },
+                                "slug": {
+                                  "type": "string"
+                                },
+                                "blogPostCount": {
+                                  "type": "number"
+                                },
+                                "__typename": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "categories": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "id": {
+                                  "type": "string"
+                                },
+                                "title": {
+                                  "type": "string"
+                                },
+                                "slug": {
+                                  "type": "string"
+                                },
+                                "blogPostCount": {
+                                  "type": "number"
+                                },
+                                "__typename": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "__typename": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "__typename": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 3,
+  "aborted": 0
+}

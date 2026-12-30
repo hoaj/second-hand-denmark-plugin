@@ -1,0 +1,64 @@
+{
+  "task": "listing-show",
+  "startPath": "/lot/:id",
+  "write": false,
+  "sockets": [
+    {
+      "host": "dab-ple-we-dab-wps.webpubsub.azure.com",
+      "path": "/client/hubs/Hub",
+      "pages": [
+        "/auktioner/:id/lots/:id/:id"
+      ],
+      "sent": 0,
+      "received": 1,
+      "dropped": 0
+    }
+  ],
+  "operations": [
+    {
+      "operation": "GET /lot/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "www.auktionshuset.dk",
+      "path": "/lot/:id",
+      "file": "GET-lot-id.shape.json",
+      "pages": [
+        "/lot/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /auktioner/:id/lots/:id/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.auktionshuset.dk",
+      "path": "/auktioner/:id/lots/:id/:id",
+      "file": "GET-auktioner-id-lots-id-id.shape.json",
+      "pages": [
+        "/auktioner/:id/lots/:id/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /ajax/lot/servertime",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.auktionshuset.dk",
+      "path": "/ajax/lot/servertime",
+      "file": "GET-ajax-lot-servertime.shape.json",
+      "pages": [
+        "/auktioner/:id/lots/:id/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

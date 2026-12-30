@@ -1,0 +1,50 @@
+{
+  "operation": "GET /:c1/",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "genbyg.dk",
+  "method": "GET",
+  "path": "/:c1/",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 301,
+      "contentType": "text/html",
+      "headers": {
+        "age": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-type": "text/html",
+        "date": null,
+        "location": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "via": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-varnish": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "empty"
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

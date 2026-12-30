@@ -1,0 +1,125 @@
+{
+  "site": "klaravik",
+  "categories": [
+    {
+      "id": "entreprenor",
+      "name": "Entreprenør",
+      "parentId": null,
+      "count": 188
+    },
+    {
+      "id": "landbrug",
+      "name": "Landbrug",
+      "parentId": null,
+      "count": 161
+    },
+    {
+      "id": "gronne-omrader",
+      "name": "Grønne områder",
+      "parentId": null,
+      "count": 30
+    },
+    {
+      "id": "skovbrug",
+      "name": "Skovbrug",
+      "parentId": null,
+      "count": 3
+    },
+    {
+      "id": "lifte-og-kraner",
+      "name": "Lifte og kraner",
+      "parentId": null,
+      "count": 22
+    },
+    {
+      "id": "koretojer",
+      "name": "Køretøjer",
+      "parentId": null,
+      "count": 109
+    },
+    {
+      "id": "byggeri",
+      "name": "Byggeri",
+      "parentId": null,
+      "count": 85
+    },
+    {
+      "id": "industri-og-vaerksted",
+      "name": "Industri og værksted",
+      "parentId": null,
+      "count": 118
+    },
+    {
+      "id": "torvet",
+      "name": "Torvet",
+      "parentId": null,
+      "count": 54
+    },
+    {
+      "id": "byggeri/belysning",
+      "name": "Belysning",
+      "parentId": "byggeri",
+      "count": 1
+    },
+    {
+      "id": "byggeri/materialebeholdere",
+      "name": "Materialebeholdere",
+      "parentId": "byggeri",
+      "count": 0
+    },
+    {
+      "id": "byggeri/byggemaskiner",
+      "name": "Byggemaskiner",
+      "parentId": "byggeri",
+      "count": 23
+    },
+    {
+      "id": "byggeri/el-og-energi",
+      "name": "El og energi",
+      "parentId": "byggeri",
+      "count": 17
+    },
+    {
+      "id": "byggeri/vogne-og-lofteanordninger",
+      "name": "Vogne og løfteanordninger",
+      "parentId": "byggeri",
+      "count": 2
+    },
+    {
+      "id": "byggeri/stilladsudstyr",
+      "name": "Stilladsudstyr",
+      "parentId": "byggeri",
+      "count": 8
+    },
+    {
+      "id": "byggeri/byggematerialer",
+      "name": "Byggematerialer",
+      "parentId": "byggeri",
+      "count": 16
+    },
+    {
+      "id": "byggeri/vinduer-og-dore",
+      "name": "Vinduer og døre",
+      "parentId": "byggeri",
+      "count": 6
+    },
+    {
+      "id": "byggeri/vvs-badevaerelse",
+      "name": "VVS & Badeværelse",
+      "parentId": "byggeri",
+      "count": 2
+    },
+    {
+      "id": "byggeri/porte-lager-og-hegn",
+      "name": "Porte, låger og hegn",
+      "parentId": "byggeri",
+      "count": 8
+    },
+    {
+      "id": "byggeri/udstyr-og-tilbehor",
+      "name": "Udstyr og tilbehør",
+      "parentId": "byggeri",
+      "count": 2
+    }
+  ]
+}

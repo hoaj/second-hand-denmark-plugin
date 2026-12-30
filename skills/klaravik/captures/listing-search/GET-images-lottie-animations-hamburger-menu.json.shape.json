@@ -1,0 +1,898 @@
+{
+  "operation": "GET /images/lottie-animations/hamburger-menu.json",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": "www.klaravik.dk",
+  "method": "GET",
+  "path": "/images/lottie-animations/hamburger-menu.json",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "last-modified": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-azure-ref": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-fd-int-roxy-purgeid": null,
+        "x-frame-options": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "v": {
+              "type": "string"
+            },
+            "fr": {
+              "type": "number"
+            },
+            "ip": {
+              "type": "number"
+            },
+            "op": {
+              "type": "number"
+            },
+            "w": {
+              "type": "number"
+            },
+            "h": {
+              "type": "number"
+            },
+            "nm": {
+              "type": "string"
+            },
+            "ddd": {
+              "type": "number"
+            },
+            "assets": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "layers": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "ddd": {
+                          "type": "number"
+                        },
+                        "ind": {
+                          "type": "number"
+                        },
+                        "ty": {
+                          "type": "number"
+                        },
+                        "nm": {
+                          "type": "string"
+                        },
+                        "sr": {
+                          "type": "number"
+                        },
+                        "ks": {
+                          "type": "object",
+                          "fields": {
+                            "o": {
+                              "type": "object",
+                              "fields": {
+                                "a": {
+                                  "type": "number"
+                                },
+                                "k": {
+                                  "type": "number"
+                                },
+                                "ix": {
+                                  "type": "number"
+                                }
+                              }
+                            },
+                            "r": {
+                              "type": "object",
+                              "fields": {
+                                "a": {
+                                  "type": "number"
+                                },
+                                "k": {
+                                  "type": "union",
+                                  "anyOf": [
+                                    {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "fields": {
+                                          "i": {
+                                            "type": "object",
+                                            "fields": {
+                                              "x": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "number"
+                                                }
+                                              },
+                                              "y": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "number"
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "o": {
+                                            "type": "object",
+                                            "fields": {
+                                              "x": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "number"
+                                                }
+                                              },
+                                              "y": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "number"
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "t": {
+                                            "type": "number"
+                                          },
+                                          "s": {
+                                            "type": "array",
+                                            "items": {
+                                              "type": "number"
+                                            }
+                                          }
+                                        },
+                                        "optional": [
+                                          "i",
+                                          "o"
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                },
+                                "ix": {
+                                  "type": "number"
+                                }
+                              }
+                            },
+                            "p": {
+                              "type": "object",
+                              "fields": {
+                                "a": {
+                                  "type": "number"
+                                },
+                                "k": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "union",
+                                    "anyOf": [
+                                      {
+                                        "type": "object",
+                                        "fields": {
+                                          "i": {
+                                            "type": "object",
+                                            "fields": {
+                                              "x": {
+                                                "type": "number"
+                                              },
+                                              "y": {
+                                                "type": "number"
+                                              }
+                                            }
+                                          },
+                                          "o": {
+                                            "type": "object",
+                                            "fields": {
+                                              "x": {
+                                                "type": "number"
+                                              },
+                                              "y": {
+                                                "type": "number"
+                                              }
+                                            }
+                                          },
+                                          "t": {
+                                            "type": "number"
+                                          },
+                                          "s": {
+                                            "type": "array",
+                                            "items": {
+                                              "type": "number"
+                                            }
+                                          },
+                                          "to": {
+                                            "type": "array",
+                                            "items": {
+                                              "type": "number"
+                                            }
+                                          },
+                                          "ti": {
+                                            "type": "array",
+                                            "items": {
+                                              "type": "number"
+                                            }
+                                          }
+                                        },
+                                        "optional": [
+                                          "i",
+                                          "o",
+                                          "ti",
+                                          "to"
+                                        ]
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ]
+                                  }
+                                },
+                                "ix": {
+                                  "type": "number"
+                                }
+                              }
+                            },
+                            "a": {
+                              "type": "object",
+                              "fields": {
+                                "a": {
+                                  "type": "number"
+                                },
+                                "k": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                },
+                                "ix": {
+                                  "type": "number"
+                                }
+                              }
+                            },
+                            "s": {
+                              "type": "object",
+                              "fields": {
+                                "a": {
+                                  "type": "number"
+                                },
+                                "k": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "union",
+                                    "anyOf": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "object",
+                                        "fields": {
+                                          "i": {
+                                            "type": "object",
+                                            "fields": {
+                                              "x": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "number"
+                                                }
+                                              },
+                                              "y": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "number"
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "o": {
+                                            "type": "object",
+                                            "fields": {
+                                              "x": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "number"
+                                                }
+                                              },
+                                              "y": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "number"
+                                                }
+                                              }
+                                            }
+                                          },
+                                          "t": {
+                                            "type": "number"
+                                          },
+                                          "s": {
+                                            "type": "array",
+                                            "items": {
+                                              "type": "number"
+                                            }
+                                          }
+                                        },
+                                        "optional": [
+                                          "i",
+                                          "o"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                },
+                                "ix": {
+                                  "type": "number"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "ao": {
+                          "type": "number"
+                        },
+                        "shapes": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "ty": {
+                                "type": "string"
+                              },
+                              "it": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "fields": {
+                                    "ind": {
+                                      "type": "number"
+                                    },
+                                    "ty": {
+                                      "type": "string"
+                                    },
+                                    "ix": {
+                                      "type": "number"
+                                    },
+                                    "ks": {
+                                      "type": "object",
+                                      "fields": {
+                                        "a": {
+                                          "type": "number"
+                                        },
+                                        "k": {
+                                          "type": "object",
+                                          "fields": {
+                                            "i": {
+                                              "type": "array",
+                                              "items": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "number"
+                                                }
+                                              }
+                                            },
+                                            "o": {
+                                              "type": "array",
+                                              "items": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "number"
+                                                }
+                                              }
+                                            },
+                                            "v": {
+                                              "type": "array",
+                                              "items": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "number"
+                                                }
+                                              }
+                                            },
+                                            "c": {
+                                              "type": "boolean"
+                                            }
+                                          }
+                                        },
+                                        "ix": {
+                                          "type": "number"
+                                        }
+                                      }
+                                    },
+                                    "nm": {
+                                      "type": "string"
+                                    },
+                                    "mn": {
+                                      "type": "string"
+                                    },
+                                    "hd": {
+                                      "type": "boolean"
+                                    },
+                                    "c": {
+                                      "type": "object",
+                                      "fields": {
+                                        "a": {
+                                          "type": "number"
+                                        },
+                                        "k": {
+                                          "type": "array",
+                                          "items": {
+                                            "type": "number"
+                                          }
+                                        },
+                                        "ix": {
+                                          "type": "number"
+                                        }
+                                      }
+                                    },
+                                    "o": {
+                                      "type": "object",
+                                      "fields": {
+                                        "a": {
+                                          "type": "number"
+                                        },
+                                        "k": {
+                                          "type": "number"
+                                        },
+                                        "ix": {
+                                          "type": "number"
+                                        }
+                                      }
+                                    },
+                                    "w": {
+                                      "type": "object",
+                                      "fields": {
+                                        "a": {
+                                          "type": "number"
+                                        },
+                                        "k": {
+                                          "type": "number"
+                                        },
+                                        "ix": {
+                                          "type": "number"
+                                        }
+                                      }
+                                    },
+                                    "lc": {
+                                      "type": "number"
+                                    },
+                                    "lj": {
+                                      "type": "number"
+                                    },
+                                    "ml": {
+                                      "type": "number"
+                                    },
+                                    "bm": {
+                                      "type": "number"
+                                    },
+                                    "r": {
+                                      "type": "union",
+                                      "anyOf": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "object",
+                                          "fields": {
+                                            "a": {
+                                              "type": "number"
+                                            },
+                                            "k": {
+                                              "type": "number"
+                                            },
+                                            "ix": {
+                                              "type": "number"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    "p": {
+                                      "type": "object",
+                                      "fields": {
+                                        "a": {
+                                          "type": "number"
+                                        },
+                                        "k": {
+                                          "type": "array",
+                                          "items": {
+                                            "type": "number"
+                                          }
+                                        },
+                                        "ix": {
+                                          "type": "number"
+                                        }
+                                      }
+                                    },
+                                    "a": {
+                                      "type": "object",
+                                      "fields": {
+                                        "a": {
+                                          "type": "number"
+                                        },
+                                        "k": {
+                                          "type": "array",
+                                          "items": {
+                                            "type": "number"
+                                          }
+                                        },
+                                        "ix": {
+                                          "type": "number"
+                                        }
+                                      }
+                                    },
+                                    "s": {
+                                      "type": "object",
+                                      "fields": {
+                                        "a": {
+                                          "type": "number"
+                                        },
+                                        "k": {
+                                          "type": "array",
+                                          "items": {
+                                            "type": "number"
+                                          }
+                                        },
+                                        "ix": {
+                                          "type": "number"
+                                        }
+                                      }
+                                    },
+                                    "sk": {
+                                      "type": "object",
+                                      "fields": {
+                                        "a": {
+                                          "type": "number"
+                                        },
+                                        "k": {
+                                          "type": "number"
+                                        },
+                                        "ix": {
+                                          "type": "number"
+                                        }
+                                      }
+                                    },
+                                    "sa": {
+                                      "type": "object",
+                                      "fields": {
+                                        "a": {
+                                          "type": "number"
+                                        },
+                                        "k": {
+                                          "type": "number"
+                                        },
+                                        "ix": {
+                                          "type": "number"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "optional": [
+                                    "a",
+                                    "bm",
+                                    "c",
+                                    "hd",
+                                    "ind",
+                                    "ix",
+                                    "ks",
+                                    "lc",
+                                    "lj",
+                                    "ml",
+                                    "mn",
+                                    "o",
+                                    "p",
+                                    "r",
+                                    "s",
+                                    "sa",
+                                    "sk",
+                                    "w"
+                                  ]
+                                }
+                              },
+                              "nm": {
+                                "type": "string"
+                              },
+                              "np": {
+                                "type": "number"
+                              },
+                              "cix": {
+                                "type": "number"
+                              },
+                              "bm": {
+                                "type": "number"
+                              },
+                              "ix": {
+                                "type": "number"
+                              },
+                              "mn": {
+                                "type": "string"
+                              },
+                              "hd": {
+                                "type": "boolean"
+                              }
+                            }
+                          }
+                        },
+                        "ip": {
+                          "type": "number"
+                        },
+                        "op": {
+                          "type": "number"
+                        },
+                        "st": {
+                          "type": "number"
+                        },
+                        "bm": {
+                          "type": "number"
+                        }
+                      }
+                    }
+                  },
+                  "id": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "string"
+                      }
+                    ]
+                  },
+                  "nm": {
+                    "type": "string"
+                  },
+                  "xt": {
+                    "type": "number"
+                  },
+                  "w": {
+                    "type": "number"
+                  },
+                  "h": {
+                    "type": "number"
+                  }
+                },
+                "optional": [
+                  "h",
+                  "nm",
+                  "w",
+                  "xt"
+                ]
+              }
+            },
+            "layers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "ddd": {
+                    "type": "number"
+                  },
+                  "ind": {
+                    "type": "number"
+                  },
+                  "ty": {
+                    "type": "number"
+                  },
+                  "nm": {
+                    "type": "string"
+                  },
+                  "refId": {
+                    "type": "string"
+                  },
+                  "sr": {
+                    "type": "number"
+                  },
+                  "ks": {
+                    "type": "object",
+                    "fields": {
+                      "o": {
+                        "type": "object",
+                        "fields": {
+                          "a": {
+                            "type": "number"
+                          },
+                          "k": {
+                            "type": "number"
+                          },
+                          "ix": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "r": {
+                        "type": "object",
+                        "fields": {
+                          "a": {
+                            "type": "number"
+                          },
+                          "k": {
+                            "type": "number"
+                          },
+                          "ix": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "p": {
+                        "type": "object",
+                        "fields": {
+                          "a": {
+                            "type": "number"
+                          },
+                          "k": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "ix": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "a": {
+                        "type": "object",
+                        "fields": {
+                          "a": {
+                            "type": "number"
+                          },
+                          "k": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "ix": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "s": {
+                        "type": "object",
+                        "fields": {
+                          "a": {
+                            "type": "number"
+                          },
+                          "k": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          },
+                          "ix": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "ao": {
+                    "type": "number"
+                  },
+                  "tm": {
+                    "type": "object",
+                    "fields": {
+                      "a": {
+                        "type": "number"
+                      },
+                      "k": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "fields": {
+                            "i": {
+                              "type": "object",
+                              "fields": {
+                                "x": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                },
+                                "y": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              }
+                            },
+                            "o": {
+                              "type": "object",
+                              "fields": {
+                                "x": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                },
+                                "y": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "number"
+                                  }
+                                }
+                              }
+                            },
+                            "t": {
+                              "type": "number"
+                            },
+                            "s": {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              }
+                            },
+                            "h": {
+                              "type": "number"
+                            }
+                          },
+                          "optional": [
+                            "h",
+                            "i",
+                            "o"
+                          ]
+                        }
+                      },
+                      "ix": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "w": {
+                    "type": "number"
+                  },
+                  "h": {
+                    "type": "number"
+                  },
+                  "ip": {
+                    "type": "number"
+                  },
+                  "op": {
+                    "type": "number"
+                  },
+                  "st": {
+                    "type": "number"
+                  },
+                  "bm": {
+                    "type": "number"
+                  }
+                }
+              }
+            },
+            "markers": {
+              "type": "array"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0
+}

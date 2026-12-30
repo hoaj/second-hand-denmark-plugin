@@ -1,0 +1,55 @@
+{
+  "operation": "GET /locales/da-DK/:id",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.klaravik.dk",
+  "method": "GET",
+  "path": "/locales/da-DK/:id",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "v": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/octet-stream",
+      "headers": {
+        "accept-ranges": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-type": "application/octet-stream",
+        "date": null,
+        "etag": null,
+        "last-modified": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "x-azure-ref": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-fd-int-roxy-purgeid": null,
+        "x-frame-options": null
+      },
+      "body": {
+        "kind": "binary"
+      }
+    }
+  ],
+  "seen": 11,
+  "aborted": 0
+}

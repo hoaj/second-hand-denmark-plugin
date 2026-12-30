@@ -1,0 +1,102 @@
+{
+  "task": "listing-search",
+  "startPath": "/soeg/",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /soeg/",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "genbyg.dk",
+      "path": "/soeg/",
+      "file": "GET-soeg.shape.json",
+      "pages": [
+        "/soeg/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /rest/modal/campaign/",
+      "kind": "rest",
+      "effect": "read",
+      "html": true,
+      "method": "GET",
+      "host": "genbyg.dk",
+      "path": "/rest/modal/campaign/",
+      "file": "GET-rest-modal-campaign.shape.json",
+      "pages": [
+        "/soeg/",
+        "/:c1/:c2/:c3/"
+      ],
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "POST /rest/search",
+      "kind": "rest",
+      "effect": "write",
+      "allowedRead": true,
+      "html": true,
+      "method": "POST",
+      "host": "genbyg.dk",
+      "path": "/rest/search",
+      "file": "POST-rest-search.shape.json",
+      "pages": [
+        "/soeg/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /:c1/:c2/:c3/",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "genbyg.dk",
+      "path": "/:c1/:c2/:c3/",
+      "file": "GET-c1-c2-c3.shape.json",
+      "pages": [
+        "/:c1/:c2/:c3/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /:c1/:c2/:c3//load",
+      "kind": "rest",
+      "effect": "read",
+      "html": true,
+      "method": "GET",
+      "host": "genbyg.dk",
+      "path": "/:c1/:c2/:c3//load",
+      "file": "GET-c1-c2-c3-load.shape.json",
+      "pages": [
+        "/:c1/:c2/:c3/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "POST /:c1/:c2/:c3/load",
+      "kind": "rest",
+      "effect": "write",
+      "allowedRead": true,
+      "html": true,
+      "method": "POST",
+      "host": "genbyg.dk",
+      "path": "/:c1/:c2/:c3/load",
+      "file": "POST-c1-c2-c3-load.shape.json",
+      "pages": [
+        "/:c1/:c2/:c3/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

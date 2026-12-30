@@ -1,0 +1,173 @@
+{
+  "operation": "ProfileListings",
+  "kind": "graphql",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "api.guloggratis.dk",
+  "method": "POST",
+  "path": "/graphql",
+  "graphql": {
+    "operationName": "ProfileListings",
+    "operationType": "query",
+    "query": "query ProfileListings($filter: ProfileListingFilter!, $limit: Int!) {\n  profileListingsByDesignType(filter: $filter, limit: $limit) {\n    title\n    description\n    userStoreLink\n    id\n    image {\n      id\n      url\n      __typename\n    }\n    link\n    linkLabel\n    companyName\n    trackingPixelLink\n    isNoFollow\n    user {\n      id\n      __typename\n    }\n    __typename\n  }\n}",
+    "persisted": false
+  },
+  "request": {
+    "headers": {
+      "accept": "application/graphql-response+json,application/json;q=0.9",
+      "apollo-require-preflight": "true",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-client-idfa": null,
+      "x-client-type": null,
+      "x-client-version": null,
+      "x-features": null
+    },
+    "variables": {
+      "type": "object",
+      "fields": {
+        "filter": {
+          "type": "object",
+          "fields": {
+            "designType": {
+              "type": "string"
+            },
+            "searchString": {
+              "type": "string"
+            },
+            "fields": {
+              "type": "array"
+            },
+            "categoryId": {
+              "type": "string"
+            }
+          },
+          "optional": [
+            "categoryId"
+          ]
+        },
+        "limit": {
+          "type": "number"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/graphql-response+json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "access-control-expose-headers": null,
+        "alt-svc": null,
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-length": null,
+        "content-type": "application/graphql-response+json",
+        "date": null,
+        "etag": null,
+        "image-deployed": null,
+        "priority": null,
+        "server": null,
+        "server-timing": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-powered-by": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "data": {
+              "type": "object",
+              "fields": {
+                "profileListingsByDesignType": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "fields": {
+                      "title": {
+                        "type": "string"
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "userStoreLink": {
+                        "type": "null"
+                      },
+                      "id": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "type": "union",
+                        "anyOf": [
+                          {
+                            "type": "object",
+                            "fields": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "url": {
+                                "type": "string"
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "link": {
+                        "type": "string"
+                      },
+                      "linkLabel": {
+                        "type": "null"
+                      },
+                      "companyName": {
+                        "type": "string"
+                      },
+                      "trackingPixelLink": {
+                        "type": "string"
+                      },
+                      "isNoFollow": {
+                        "type": "boolean"
+                      },
+                      "user": {
+                        "type": "object",
+                        "fields": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "__typename": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "__typename": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0
+}

@@ -1,0 +1,47 @@
+{
+  "operation": "SearchPromotedListingEvent",
+  "kind": "graphql",
+  "effect": "write",
+  "resourceType": "fetch",
+  "host": "api.guloggratis.dk",
+  "method": "POST",
+  "path": "/graphql",
+  "graphql": {
+    "operationName": "SearchPromotedListingEvent",
+    "operationType": "mutation",
+    "query": "mutation SearchPromotedListingEvent($listingId: UUID!, $action: EventAction!) {\n  promotedListingEvent(listingId: $listingId, action: $action, area: SearchResult)\n}",
+    "persisted": false
+  },
+  "request": {
+    "headers": {
+      "accept": "application/graphql-response+json,application/json;q=0.9",
+      "apollo-require-preflight": "true",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-client-idfa": null,
+      "x-client-type": null,
+      "x-client-version": null,
+      "x-features": null
+    },
+    "variables": {
+      "type": "object",
+      "fields": {
+        "listingId": {
+          "type": "string"
+        },
+        "action": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [],
+  "seen": 6,
+  "aborted": 6
+}

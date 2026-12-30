@@ -1,0 +1,19 @@
+{
+  "task": "category-list",
+  "startPath": "/search",
+  "write": false,
+  "operations": [
+    {
+      "operation": "POST /1/indexes/:id/queries",
+      "kind": "rest",
+      "effect": "write",
+      "allowedRead": true,
+      "method": "POST",
+      "host": "3lxsu2dn7t-dsn.algolia.net",
+      "path": "/1/indexes/:id/queries",
+      "file": "POST-1-indexes-id-queries.shape.json",
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

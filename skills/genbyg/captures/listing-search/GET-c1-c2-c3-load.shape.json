@@ -1,0 +1,484 @@
+{
+  "operation": "GET /:c1/:c2/:c3//load",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": "genbyg.dk",
+  "method": "GET",
+  "path": "/:c1/:c2/:c3//load",
+  "request": {
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "page": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "age": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-varnish": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "data": {
+              "type": "string"
+            },
+            "productagent": {
+              "type": "string"
+            },
+            "page": {
+              "type": "number"
+            },
+            "per_page": {
+              "type": "number"
+            },
+            "total": {
+              "type": "number"
+            },
+            "total_pages": {
+              "type": "number"
+            }
+          }
+        }
+      },
+      "htmlInJson": [
+        {
+          "path": "data",
+          "outline": [
+            {
+              "tag": "div",
+              "id": "page1",
+              "classes": [
+                "product-page-container"
+              ],
+              "attrs": [
+                "data-page"
+              ],
+              "children": [
+                {
+                  "tag": "div",
+                  "classes": [
+                    "grid1--mobile",
+                    "grid2",
+                    "product-list",
+                    "product-list--used"
+                  ],
+                  "children": [
+                    {
+                      "tag": "div",
+                      "classes": [
+                        "grid__item"
+                      ],
+                      "attrs": [
+                        "data-product-url"
+                      ],
+                      "many": true,
+                      "children": [
+                        {
+                          "tag": "div",
+                          "many": true,
+                          "children": [
+                            {
+                              "tag": "div",
+                              "classes": [
+                                "js-productlist-slider",
+                                "slider"
+                              ],
+                              "attrs": [
+                                "data-descriptions",
+                                "data-thumbnav"
+                              ],
+                              "children": [
+                                {
+                                  "tag": "div",
+                                  "classes": [
+                                    "js-frame",
+                                    "slider__frame"
+                                  ],
+                                  "children": [
+                                    {
+                                      "tag": "ul",
+                                      "classes": [
+                                        "js-slides",
+                                        "slider__slides"
+                                      ],
+                                      "children": [
+                                        {
+                                          "tag": "li",
+                                          "classes": [
+                                            "slider__slide"
+                                          ],
+                                          "many": true,
+                                          "children": [
+                                            {
+                                              "tag": "span",
+                                              "classes": [
+                                                "js-photoswipe-image",
+                                                "slider__slide__image"
+                                              ],
+                                              "attrs": [
+                                                "data-caption",
+                                                "data-height",
+                                                "data-original-imagepath",
+                                                "data-width"
+                                              ],
+                                              "children": [
+                                                {
+                                                  "tag": "img",
+                                                  "classes": [
+                                                    "js-lazy-load"
+                                                  ],
+                                                  "attrs": [
+                                                    "alt",
+                                                    "data-src",
+                                                    "title"
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "span",
+                                  "classes": [
+                                    "slider__ctrl"
+                                  ],
+                                  "many": true,
+                                  "children": [
+                                    {
+                                      "tag": "svg",
+                                      "attrs": [
+                                        "height",
+                                        "width"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "many": true,
+                              "children": [
+                                {
+                                  "tag": "h2",
+                                  "text": true
+                                },
+                                {
+                                  "tag": "span",
+                                  "classes": [
+                                    "product-list__item__id"
+                                  ],
+                                  "text": true
+                                },
+                                {
+                                  "tag": "ul",
+                                  "children": [
+                                    {
+                                      "tag": "li",
+                                      "text": true,
+                                      "many": true
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "many": true,
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "text": true
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "span",
+                                  "classes": [
+                                    "tooltip",
+                                    "tooltip--block"
+                                  ],
+                                  "children": [
+                                    {
+                                      "tag": "a",
+                                      "classes": [
+                                        "button--mixed--green"
+                                      ],
+                                      "attrs": [
+                                        "data-action",
+                                        "href"
+                                      ],
+                                      "text": true,
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "text": true
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "classes": [
+                            "js-dynamic-productagent",
+                            "productagent_wrapper"
+                          ],
+                          "children": [
+                            {
+                              "tag": "div",
+                              "classes": [
+                                "product-agent"
+                              ],
+                              "children": [
+                                {
+                                  "tag": "h1",
+                                  "text": true,
+                                  "children": [
+                                    {
+                                      "tag": "span",
+                                      "classes": [
+                                        "product-agent__category"
+                                      ],
+                                      "text": true
+                                    }
+                                  ]
+                                },
+                                {
+                                  "tag": "p",
+                                  "text": true
+                                },
+                                {
+                                  "tag": "form",
+                                  "classes": [
+                                    "js-product-agent-form",
+                                    "product-agent__create"
+                                  ],
+                                  "attrs": [
+                                    "action",
+                                    "method"
+                                  ],
+                                  "children": [
+                                    {
+                                      "tag": "input",
+                                      "attrs": [
+                                        "name",
+                                        "type",
+                                        "value"
+                                      ],
+                                      "type": "hidden",
+                                      "many": true
+                                    },
+                                    {
+                                      "tag": "div",
+                                      "classes": [
+                                        "input-group"
+                                      ],
+                                      "children": [
+                                        {
+                                          "tag": "span",
+                                          "classes": [
+                                            "required"
+                                          ],
+                                          "children": [
+                                            {
+                                              "tag": "input",
+                                              "attrs": [
+                                                "name",
+                                                "placeholder",
+                                                "type",
+                                                "value"
+                                              ],
+                                              "type": "text"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "tag": "input",
+                                          "classes": [
+                                            "js-product-agent-submit"
+                                          ],
+                                          "attrs": [
+                                            "type",
+                                            "value"
+                                          ],
+                                          "type": "submit"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "classes": [
+                "js-loader",
+                "loader"
+              ],
+              "children": [
+                {
+                  "tag": "div",
+                  "classes": [
+                    "loader__content"
+                  ],
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "div",
+                      "classes": [
+                        "loader__icon"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "path": "productagent",
+          "outline": [
+            {
+              "tag": "div",
+              "classes": [
+                "product-agent"
+              ],
+              "children": [
+                {
+                  "tag": "h1",
+                  "text": true,
+                  "children": [
+                    {
+                      "tag": "span",
+                      "classes": [
+                        "product-agent__category"
+                      ],
+                      "text": true
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "text": true
+                },
+                {
+                  "tag": "form",
+                  "classes": [
+                    "js-product-agent-form",
+                    "product-agent__create"
+                  ],
+                  "attrs": [
+                    "action",
+                    "method"
+                  ],
+                  "children": [
+                    {
+                      "tag": "input",
+                      "attrs": [
+                        "name",
+                        "type",
+                        "value"
+                      ],
+                      "type": "hidden",
+                      "many": true
+                    },
+                    {
+                      "tag": "div",
+                      "classes": [
+                        "input-group"
+                      ],
+                      "children": [
+                        {
+                          "tag": "span",
+                          "classes": [
+                            "required"
+                          ],
+                          "children": [
+                            {
+                              "tag": "input",
+                              "attrs": [
+                                "name",
+                                "placeholder",
+                                "type",
+                                "value"
+                              ],
+                              "type": "text"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "input",
+                          "classes": [
+                            "js-product-agent-submit"
+                          ],
+                          "attrs": [
+                            "type",
+                            "value"
+                          ],
+                          "type": "submit"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

@@ -1,0 +1,239 @@
+{
+  "operation": "GET /recommerce/forsale/search/api/pole-position/:id",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.dba.dk",
+  "method": "GET",
+  "path": "/recommerce/forsale/search/api/pole-position/:id",
+  "request": {
+    "headers": {
+      "accept": "application/json",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "q": {
+          "type": "string"
+        },
+        "sort": {
+          "type": "string"
+        }
+      },
+      "optional": [
+        "sort"
+      ]
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "alt-svc": null,
+        "backend": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-dns-prefetch-control": null,
+        "x-frame-options": null,
+        "x-podium-hybrid-support": null,
+        "x-served-by": null,
+        "x-timer": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "result": {
+              "type": "object",
+              "fields": {
+                "searchEntry": {
+                  "type": "object",
+                  "fields": {
+                    "type": {
+                      "type": "string"
+                    },
+                    "id": {
+                      "type": "string",
+                      "format": "numeric"
+                    },
+                    "main_search_key": {
+                      "type": "string"
+                    },
+                    "heading": {
+                      "type": "string"
+                    },
+                    "location": {
+                      "type": "string"
+                    },
+                    "image": {
+                      "type": "object",
+                      "fields": {
+                        "url": {
+                          "type": "string"
+                        },
+                        "path": {
+                          "type": "string"
+                        },
+                        "height": {
+                          "type": "number"
+                        },
+                        "width": {
+                          "type": "number"
+                        },
+                        "aspect_ratio": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "flags": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "timestamp": {
+                      "type": "number"
+                    },
+                    "coordinates": {
+                      "type": "object",
+                      "fields": {
+                        "lat": {
+                          "type": "number"
+                        },
+                        "lon": {
+                          "type": "number"
+                        },
+                        "accuracy": {
+                          "type": "number"
+                        }
+                      }
+                    },
+                    "ad_type": {
+                      "type": "number"
+                    },
+                    "labels": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "text": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "canonical_url": {
+                      "type": "string"
+                    },
+                    "extras": {
+                      "type": "array"
+                    },
+                    "price": {
+                      "type": "object",
+                      "fields": {
+                        "amount": {
+                          "type": "number"
+                        },
+                        "currency_code": {
+                          "type": "string"
+                        },
+                        "price_unit": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "owner_id": {
+                      "type": "string",
+                      "format": "numeric"
+                    },
+                    "distance": {
+                      "type": "number"
+                    },
+                    "trade_type": {
+                      "type": "string"
+                    },
+                    "image_urls": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "fashion_hub_collections": {
+                      "type": "array"
+                    },
+                    "ad_id": {
+                      "type": "number"
+                    },
+                    "pole_position_id": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "labels": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "clickUrls": {
+                  "type": "array"
+                },
+                "viewUrls": {
+                  "type": "array"
+                },
+                "pulseTracking": {
+                  "type": "object",
+                  "fields": {
+                    "paidPromotions": {
+                      "type": "array",
+                      "items": {
+                        "type": "record",
+                        "values": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "message": {
+              "type": "string"
+            },
+            "errors": {
+              "type": "array"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0
+}

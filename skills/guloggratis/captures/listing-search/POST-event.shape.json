@@ -1,0 +1,44 @@
+{
+  "operation": "POST /event",
+  "kind": "rest",
+  "effect": "write",
+  "resourceType": "ping",
+  "host": "api.guloggratis.dk",
+  "method": "POST",
+  "path": "/event",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "content-type": "text/plain",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "type": {
+            "type": "string"
+          },
+          "data": {
+            "type": "object",
+            "fields": {
+              "term": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "responses": [],
+  "seen": 1,
+  "aborted": 1
+}

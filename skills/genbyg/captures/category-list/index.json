@@ -1,0 +1,70 @@
+{
+  "task": "category-list",
+  "startPath": "/",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "genbyg.dk",
+      "path": "/",
+      "file": "GET-root.shape.json",
+      "pages": [
+        "/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /rest/modal/campaign/",
+      "kind": "rest",
+      "effect": "read",
+      "html": true,
+      "method": "GET",
+      "host": "genbyg.dk",
+      "path": "/rest/modal/campaign/",
+      "file": "GET-rest-modal-campaign.shape.json",
+      "pages": [
+        "/",
+        "/:c1/:c2/"
+      ],
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /:c1/",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "genbyg.dk",
+      "path": "/:c1/",
+      "file": "GET-c1.shape.json",
+      "pages": [
+        "/:c1/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /:c1/:c2/",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "genbyg.dk",
+      "path": "/:c1/:c2/",
+      "file": "GET-c1-c2.shape.json",
+      "pages": [
+        "/:c1/:c2/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "site": "dab",
+  "categories": [
+    {
+      "id": "detail-1",
+      "name": "Detail",
+      "parentId": null,
+      "count": 3127
+    },
+    {
+      "id": "vaerktoj-1",
+      "name": "Værktøj",
+      "parentId": null,
+      "count": 546
+    },
+    {
+      "id": "varelager-1",
+      "name": "Varelager",
+      "parentId": null,
+      "count": 502
+    },
+    {
+      "id": "kontorinventar",
+      "name": "Kontorinventar",
+      "parentId": null,
+      "count": 385
+    },
+    {
+      "id": "hus-have",
+      "name": "Hus & Have",
+      "parentId": null,
+      "count": 379
+    },
+    {
+      "id": "kokken-bad",
+      "name": "Køkken & Bad",
+      "parentId": null,
+      "count": 259
+    },
+    {
+      "id": "belysning",
+      "name": "Belysning",
+      "parentId": null,
+      "count": 235
+    },
+    {
+      "id": "byggematerialer-1",
+      "name": "Byggematerialer",
+      "parentId": null,
+      "count": 126
+    },
+    {
+      "id": "beklaedning-1",
+      "name": "Beklædning",
+      "parentId": null,
+      "count": 110
+    },
+    {
+      "id": "it-udstyr",
+      "name": "IT-udstyr",
+      "parentId": null,
+      "count": 102
+    },
+    {
+      "id": "elektronik-1",
+      "name": "Elektronik",
+      "parentId": null,
+      "count": 95
+    },
+    {
+      "id": "laboratorieudstyr",
+      "name": "Laboratorieudstyr",
+      "parentId": null,
+      "count": 59
+    },
+    {
+      "id": "lagerinventar",
+      "name": "Lagerinventar",
+      "parentId": null,
+      "count": 54
+    },
+    {
+      "id": "sport-fritid-1",
+      "name": "Sport & Fritid",
+      "parentId": null,
+      "count": 53
+    },
+    {
+      "id": "koretojer-1",
+      "name": "Køretøjer",
+      "parentId": null,
+      "count": 49
+    },
+    {
+      "id": "butik-detail",
+      "name": "Butik & Detail",
+      "parentId": null,
+      "count": 43
+    },
+    {
+      "id": "mobler-boligindretning",
+      "name": "Møbler & Boligindretning",
+      "parentId": null,
+      "count": 42
+    },
+    {
+      "id": "ure-smykker",
+      "name": "Ure & Smykker",
+      "parentId": null,
+      "count": 39
+    },
+    {
+      "id": "design",
+      "name": "Design",
+      "parentId": null,
+      "count": 32
+    },
+    {
+      "id": "medical",
+      "name": "Medical",
+      "parentId": null,
+      "count": 22
+    },
+    {
+      "id": "entreprenor",
+      "name": "Entreprenør",
+      "parentId": null,
+      "count": 14
+    },
+    {
+      "id": "kunst",
+      "name": "Kunst",
+      "parentId": null,
+      "count": 12
+    },
+    {
+      "id": "produktionsmaskiner",
+      "name": "Produktionsmaskiner",
+      "parentId": null,
+      "count": 2
+    },
+    {
+      "id": "design-kunst-1",
+      "name": "Design & Kunst",
+      "parentId": null,
+      "count": 1
+    },
+    {
+      "id": "metalbearbejdning",
+      "name": "Metalbearbejdning",
+      "parentId": null,
+      "count": 1
+    }
+  ]
+}

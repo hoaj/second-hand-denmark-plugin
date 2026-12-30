@@ -1,0 +1,507 @@
+{
+  "operation": "SearchPageSearch",
+  "kind": "graphql",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "api.guloggratis.dk",
+  "method": "POST",
+  "path": "/graphql",
+  "graphql": {
+    "operationName": "SearchPageSearch",
+    "operationType": "query",
+    "query": "query SearchPageSearch($filters: SearchFiltersInput!, $pagination: PaginationInput!, $currentUrl: String!) {\n  redirect(url: $currentUrl)\n  search(filters: $filters, pagination: $pagination) {\n    ...SearchResultCommon\n    __typename\n  }\n}\n\nfragment ListingCardAuction on Auction {\n  id\n  startPrice\n  endsAt(dateFormat: ISO)\n  status\n  highestBidAmount\n  bidCount\n  __typename\n}\n\nfragment SearchResultListing on SearchResultListing {\n  id\n  title\n  isNew\n  url\n  externalLink\n  price {\n    text\n    raw\n    __typename\n  }\n  listingFields {\n    slug\n    value\n    __typename\n  }\n  originalPrice\n  isTransactionEnabled\n  auction {\n    ...ListingCardAuction\n    __typename\n  }\n  images {\n    id\n    url(size: Listing320)\n    largeUrl: url(size: Listing640x640)\n    small: url(size: Listing320)\n    xlarge: url(size: Listing1280x1280)\n    __typename\n  }\n  city\n  zipcode\n  userId\n  user {\n    id\n    avatar {\n      url(size: Avatar75)\n      __typename\n    }\n    displayName\n    mystoreUrl\n    isBusiness\n    isSafepayAuthenticated\n    isReachableByMessage\n    phones {\n      id\n      masked\n      __typename\n    }\n    __typename\n  }\n  isWeaponContent\n  favoritesCount\n  __typename\n}\n\nfragment SearchResultCommon on SearchResult {\n  hash\n  seoTitle\n  seoDescription\n  title\n  isWeaponContent\n  category {\n    id\n    title\n    url\n    description\n    isPublished\n    icon\n    slug\n    categoryFields {\n      field {\n        slug\n        __typename\n      }\n      __typename\n    }\n    parent {\n      id\n      title\n      url\n      slug\n      categoryFields {\n        field {\n          slug\n          __typename\n        }\n        __typename\n      }\n      parent {\n        id\n        title\n        url\n        slug\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n  seoFilters {\n    title\n    values\n    isBookable\n    __typename\n  }\n  metaCategories\n  listings {\n    ...SearchResultListing\n    __typename\n  }\n  promotedListings {\n    ...SearchResultListing\n    __typename\n  }\n  pagination {\n    total\n    hasPrevious\n    hasNext\n    __typename\n  }\n  seoLinks {\n    title\n    slug\n    options {\n      title\n      slug\n      __typename\n    }\n    __typename\n  }\n  __typename\n}",
+    "persisted": false
+  },
+  "request": {
+    "headers": {
+      "accept": "application/graphql-response+json,application/json;q=0.9",
+      "apollo-require-preflight": "true",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-client-idfa": null,
+      "x-client-type": null,
+      "x-client-version": null,
+      "x-features": null
+    },
+    "variables": {
+      "type": "object",
+      "fields": {
+        "filters": {
+          "type": "object",
+          "fields": {
+            "weapons": {
+              "type": "boolean"
+            },
+            "term": {
+              "type": "string"
+            },
+            "sorting": {
+              "type": "string"
+            },
+            "categoryFields": {
+              "type": "array"
+            }
+          }
+        },
+        "pagination": {
+          "type": "object",
+          "fields": {
+            "perPage": {
+              "type": "number"
+            },
+            "page": {
+              "type": "number"
+            }
+          }
+        },
+        "currentUrl": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/graphql-response+json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "access-control-expose-headers": null,
+        "alt-svc": null,
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-length": null,
+        "content-type": "application/graphql-response+json",
+        "date": null,
+        "etag": null,
+        "image-deployed": null,
+        "priority": null,
+        "server": null,
+        "server-timing": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-powered-by": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "data": {
+              "type": "object",
+              "fields": {
+                "redirect": {
+                  "type": "null"
+                },
+                "search": {
+                  "type": "object",
+                  "fields": {
+                    "hash": {
+                      "type": "string"
+                    },
+                    "seoTitle": {
+                      "type": "string"
+                    },
+                    "seoDescription": {
+                      "type": "string"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "isWeaponContent": {
+                      "type": "boolean"
+                    },
+                    "category": {
+                      "type": "null"
+                    },
+                    "seoFilters": {
+                      "type": "array"
+                    },
+                    "metaCategories": {
+                      "type": "array"
+                    },
+                    "listings": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "isNew": {
+                            "type": "boolean"
+                          },
+                          "url": {
+                            "type": "string"
+                          },
+                          "externalLink": {
+                            "type": "null"
+                          },
+                          "price": {
+                            "type": "object",
+                            "fields": {
+                              "text": {
+                                "type": "string"
+                              },
+                              "raw": {
+                                "type": "number"
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "listingFields": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "slug": {
+                                  "type": "string"
+                                },
+                                "value": {
+                                  "type": "string"
+                                },
+                                "__typename": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "originalPrice": {
+                            "type": "union",
+                            "anyOf": [
+                              {
+                                "type": "null"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          "isTransactionEnabled": {
+                            "type": "boolean"
+                          },
+                          "auction": {
+                            "type": "null"
+                          },
+                          "images": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "id": {
+                                  "type": "string"
+                                },
+                                "url": {
+                                  "type": "string"
+                                },
+                                "largeUrl": {
+                                  "type": "string"
+                                },
+                                "small": {
+                                  "type": "string"
+                                },
+                                "xlarge": {
+                                  "type": "string"
+                                },
+                                "__typename": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "city": {
+                            "type": "string"
+                          },
+                          "zipcode": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "userId": {
+                            "type": "string"
+                          },
+                          "user": {
+                            "type": "object",
+                            "fields": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "avatar": {
+                                "type": "union",
+                                "anyOf": [
+                                  {
+                                    "type": "null"
+                                  },
+                                  {
+                                    "type": "object",
+                                    "fields": {
+                                      "url": {
+                                        "type": "string"
+                                      },
+                                      "__typename": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  }
+                                ]
+                              },
+                              "displayName": {
+                                "type": "string"
+                              },
+                              "mystoreUrl": {
+                                "type": "string"
+                              },
+                              "isBusiness": {
+                                "type": "boolean"
+                              },
+                              "isSafepayAuthenticated": {
+                                "type": "boolean"
+                              },
+                              "isReachableByMessage": {
+                                "type": "boolean"
+                              },
+                              "phones": {
+                                "type": "union",
+                                "anyOf": [
+                                  {
+                                    "type": "null"
+                                  },
+                                  {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "fields": {
+                                        "id": {
+                                          "type": "string"
+                                        },
+                                        "masked": {
+                                          "type": "union",
+                                          "anyOf": [
+                                            {
+                                              "type": "string"
+                                            },
+                                            {
+                                              "type": "null"
+                                            }
+                                          ]
+                                        },
+                                        "__typename": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    }
+                                  }
+                                ]
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "isWeaponContent": {
+                            "type": "boolean"
+                          },
+                          "favoritesCount": {
+                            "type": "number"
+                          },
+                          "__typename": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "promotedListings": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "isNew": {
+                            "type": "boolean"
+                          },
+                          "url": {
+                            "type": "string"
+                          },
+                          "externalLink": {
+                            "type": "null"
+                          },
+                          "price": {
+                            "type": "object",
+                            "fields": {
+                              "text": {
+                                "type": "string"
+                              },
+                              "raw": {
+                                "type": "number"
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "listingFields": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "slug": {
+                                  "type": "string"
+                                },
+                                "value": {
+                                  "type": "string"
+                                },
+                                "__typename": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "originalPrice": {
+                            "type": "union",
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          },
+                          "isTransactionEnabled": {
+                            "type": "boolean"
+                          },
+                          "auction": {
+                            "type": "null"
+                          },
+                          "images": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "id": {
+                                  "type": "string"
+                                },
+                                "url": {
+                                  "type": "string"
+                                },
+                                "largeUrl": {
+                                  "type": "string"
+                                },
+                                "small": {
+                                  "type": "string"
+                                },
+                                "xlarge": {
+                                  "type": "string"
+                                },
+                                "__typename": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "city": {
+                            "type": "string"
+                          },
+                          "zipcode": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "userId": {
+                            "type": "string"
+                          },
+                          "user": {
+                            "type": "object",
+                            "fields": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "avatar": {
+                                "type": "null"
+                              },
+                              "displayName": {
+                                "type": "string"
+                              },
+                              "mystoreUrl": {
+                                "type": "string"
+                              },
+                              "isBusiness": {
+                                "type": "boolean"
+                              },
+                              "isSafepayAuthenticated": {
+                                "type": "boolean"
+                              },
+                              "isReachableByMessage": {
+                                "type": "boolean"
+                              },
+                              "phones": {
+                                "type": "null"
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "isWeaponContent": {
+                            "type": "boolean"
+                          },
+                          "favoritesCount": {
+                            "type": "number"
+                          },
+                          "__typename": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "pagination": {
+                      "type": "object",
+                      "fields": {
+                        "total": {
+                          "type": "number"
+                        },
+                        "hasPrevious": {
+                          "type": "boolean"
+                        },
+                        "hasNext": {
+                          "type": "boolean"
+                        },
+                        "__typename": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "seoLinks": {
+                      "type": "array"
+                    },
+                    "__typename": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

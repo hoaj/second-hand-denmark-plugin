@@ -1,0 +1,18 @@
+{
+  "task": "listing-search",
+  "startPath": "/search",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /v3/search/omni",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "api.clerk.io",
+      "path": "/v3/search/omni",
+      "file": "GET-v3-search-omni.shape.json",
+      "seen": 3,
+      "aborted": 0
+    }
+  ]
+}

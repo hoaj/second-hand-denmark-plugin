@@ -1,0 +1,482 @@
+{
+  "operation": "POST /1/indexes/:id/objects",
+  "kind": "rest",
+  "effect": "write",
+  "allowedRead": true,
+  "resourceType": "xhr",
+  "host": "3lxsu2dn7t-dsn.algolia.net",
+  "method": "POST",
+  "path": "/1/indexes/:id/objects",
+  "request": {
+    "headers": {
+      "accept": "application/json",
+      "content-type": "text/plain",
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "x-algolia-agent": {
+          "type": "string"
+        },
+        "x-algolia-api-key": {
+          "type": "string"
+        },
+        "x-algolia-application-id": {
+          "type": "string"
+        }
+      }
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "requests": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "fields": {
+                "indexName": {
+                  "type": "string"
+                },
+                "objectID": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "accept-encoding": null,
+        "access-control-allow-origin": null,
+        "access-control-expose-headers": null,
+        "cache-control": null,
+        "connection": null,
+        "content-disposition": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "correlation-id": null,
+        "date": null,
+        "server": null,
+        "strict-transport-security": null,
+        "timing-allow-origin": null,
+        "transfer-encoding": null,
+        "x-content-type-options": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "results": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "createdAt": {
+                    "type": "number"
+                  },
+                  "updatedAt": {
+                    "type": "number"
+                  },
+                  "user": {
+                    "type": "string"
+                  },
+                  "bag": {
+                    "type": "string"
+                  },
+                  "metadata": {
+                    "type": "object",
+                    "fields": {
+                      "size": {
+                        "type": "string"
+                      },
+                      "details": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "season": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "color": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "material": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "brand": {
+                        "type": "string"
+                      },
+                      "demography": {
+                        "type": "string"
+                      },
+                      "sleeveLength": {
+                        "type": "string"
+                      },
+                      "insulation": {
+                        "type": "boolean"
+                      },
+                      "pattern": {
+                        "type": "string"
+                      },
+                      "countryOfOrigin": {
+                        "type": "string"
+                      },
+                      "type": {
+                        "type": "string"
+                      },
+                      "condition": {
+                        "type": "string"
+                      },
+                      "defects": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "fields": {
+                            "id": {
+                              "type": "string",
+                              "format": "numeric"
+                            },
+                            "type": {
+                              "type": "string"
+                            },
+                            "location": {
+                              "type": "string"
+                            },
+                            "category": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      },
+                      "model": {
+                        "type": "string"
+                      },
+                      "quantity": {
+                        "type": "number"
+                      },
+                      "productCode": {
+                        "type": "string"
+                      },
+                      "measurement": {
+                        "type": "object",
+                        "fields": {
+                          "lengthInCm": {
+                            "type": "number"
+                          },
+                          "widthInCm": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    },
+                    "optional": [
+                      "defects",
+                      "demography",
+                      "details",
+                      "insulation",
+                      "measurement",
+                      "model",
+                      "productCode",
+                      "quantity",
+                      "season",
+                      "size",
+                      "sleeveLength"
+                    ]
+                  },
+                  "images": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "sizes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "p2p": {
+                    "type": "boolean"
+                  },
+                  "isReserved": {
+                    "type": "boolean"
+                  },
+                  "segment": {
+                    "type": "string"
+                  },
+                  "itemIO": {
+                    "type": "string"
+                  },
+                  "categories": {
+                    "type": "object",
+                    "fields": {
+                      "lvl0": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "lvl1": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "lvl2": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "lvl3": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "storageSite": {
+                    "type": "string"
+                  },
+                  "isOnShelf": {
+                    "type": "boolean"
+                  },
+                  "searchableExternalCategory": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "saleType": {
+                    "type": "string"
+                  },
+                  "personalization_sizeCategory": {
+                    "type": "string"
+                  },
+                  "titleOutputOrder": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "bodyOutputOrder": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "itemAbTestFraction": {
+                    "type": "number"
+                  },
+                  "brandClassification": {
+                    "type": "object",
+                    "fields": {
+                      "styles": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "ageGroups": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "pricePoint": {
+                        "type": "number"
+                      },
+                      "originVibe": {
+                        "type": "string"
+                      },
+                      "ethos": {
+                        "type": "string"
+                      },
+                      "aestheticTone": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "materials": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "keywords": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "style": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "brandGroups": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "concept": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "weight": {
+                    "type": "number"
+                  },
+                  "itemPackaging": {
+                    "type": "string"
+                  },
+                  "salesChannel": {
+                    "type": "string"
+                  },
+                  "pricing": {
+                    "type": "object",
+                    "fields": {
+                      "amount": {
+                        "type": "number"
+                      },
+                      "currency": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "isForSale": {
+                    "type": "boolean"
+                  },
+                  "saleStartedAt": {
+                    "type": "number"
+                  },
+                  "lastChance": {
+                    "type": "boolean"
+                  },
+                  "price_DK": {
+                    "type": "object",
+                    "fields": {
+                      "amount": {
+                        "type": "number"
+                      },
+                      "currency": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "priceDrop_DK": {
+                    "type": "object",
+                    "fields": {
+                      "oldPrice": {
+                        "type": "object",
+                        "fields": {
+                          "amount": {
+                            "type": "number"
+                          },
+                          "currency": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "showUntil": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "firstOfferedAt_DK": {
+                    "type": "number"
+                  },
+                  "favouriteCount": {
+                    "type": "number"
+                  },
+                  "relevanceRankingNormalDist15SimilarItem": {
+                    "type": "number"
+                  },
+                  "relevanceRankingNormalDist15": {
+                    "type": "number"
+                  },
+                  "proximityBucketV1": {
+                    "type": "number"
+                  },
+                  "proximityBucketV2": {
+                    "type": "number"
+                  },
+                  "favoriteCountBucket": {
+                    "type": "number"
+                  },
+                  "storeIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "productIdentifiers": {
+                    "type": "null"
+                  },
+                  "brandFamily": {
+                    "type": "string"
+                  },
+                  "objectID": {
+                    "type": "string"
+                  }
+                },
+                "optional": [
+                  "lastChance",
+                  "priceDrop_DK",
+                  "storeIds"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0
+}

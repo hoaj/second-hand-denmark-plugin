@@ -1,0 +1,81 @@
+{
+  "task": "listing-search",
+  "startPath": "/kategorier/:id",
+  "write": false,
+  "sockets": [
+    {
+      "host": "dab-ple-we-dab-wps.webpubsub.azure.com",
+      "path": "/client/hubs/Hub",
+      "pages": [
+        "/kategorier/:id",
+        "/auktioner/:id"
+      ],
+      "sent": 0,
+      "received": 3,
+      "dropped": 0
+    }
+  ],
+  "operations": [
+    {
+      "operation": "GET /kategorier/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.auktionshuset.dk",
+      "path": "/kategorier/:id",
+      "file": "GET-kategorier-id.shape.json",
+      "pages": [
+        "/kategorier/:id"
+      ],
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /ajax/:id/servertime",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.auktionshuset.dk",
+      "path": "/ajax/:id/servertime",
+      "file": "GET-ajax-id-servertime.shape.json",
+      "pages": [
+        "/kategorier/:id",
+        "/auktioner/:id"
+      ],
+      "seen": 4,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /search/api/autocomplete",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.auktionshuset.dk",
+      "path": "/search/api/autocomplete",
+      "file": "GET-search-api-autocomplete.shape.json",
+      "pages": [
+        "/kategorier/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /auktioner/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.auktionshuset.dk",
+      "path": "/auktioner/:id",
+      "file": "GET-auktioner-id.shape.json",
+      "pages": [
+        "/auktioner/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

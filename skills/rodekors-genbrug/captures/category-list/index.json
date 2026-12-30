@@ -1,0 +1,29 @@
+{
+  "task": "category-list",
+  "startPath": "/",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /v2/search/categories",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "api.clerk.io",
+      "path": "/v2/search/categories",
+      "file": "GET-v2-search-categories.shape.json",
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /v3/search/omni",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "api.clerk.io",
+      "path": "/v3/search/omni",
+      "file": "GET-v3-search-omni.shape.json",
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

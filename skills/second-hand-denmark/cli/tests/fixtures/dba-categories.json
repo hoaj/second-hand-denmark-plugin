@@ -1,0 +1,545 @@
+{
+  "site": "dba",
+  "categories": [
+    {
+      "id": "0.90",
+      "name": "Bil-, båd- og motorcykeludstyr",
+      "parentId": null,
+      "count": 151180
+    },
+    {
+      "id": "0.77",
+      "name": "Dyr og udstyr",
+      "parentId": null,
+      "count": 45422
+    },
+    {
+      "id": "0.93",
+      "name": "Elektronik og hvidevarer",
+      "parentId": null,
+      "count": 264637
+    },
+    {
+      "id": "0.91",
+      "name": "Erhverv",
+      "parentId": null,
+      "count": 73073
+    },
+    {
+      "id": "0.68",
+      "name": "Forældre og børn",
+      "parentId": null,
+      "count": 356452
+    },
+    {
+      "id": "0.67",
+      "name": "Have og renovering",
+      "parentId": null,
+      "count": 129769
+    },
+    {
+      "id": "0.76",
+      "name": "Kunst og antik",
+      "parentId": null,
+      "count": 226246
+    },
+    {
+      "id": "0.71",
+      "name": "Mode og skønhed",
+      "parentId": null,
+      "count": 493836
+    },
+    {
+      "id": "0.78",
+      "name": "Møbler og indretning",
+      "parentId": null,
+      "count": 669265
+    },
+    {
+      "id": "0.69",
+      "name": "Sport og friluftsliv",
+      "parentId": null,
+      "count": 154176
+    },
+    {
+      "id": "0.86",
+      "name": "Underholdning og hobby",
+      "parentId": null,
+      "count": 1110675
+    },
+    {
+      "id": "1.69.3961",
+      "name": "Boldsport",
+      "parentId": "0.69",
+      "count": 10258
+    },
+    {
+      "id": "1.69.3963",
+      "name": "Cykling",
+      "parentId": "0.69",
+      "count": 52078
+    },
+    {
+      "id": "1.69.3938",
+      "name": "Ekstremsport",
+      "parentId": "0.69",
+      "count": 1480
+    },
+    {
+      "id": "1.69.3937",
+      "name": "Fanartikler",
+      "parentId": "0.69",
+      "count": 1144
+    },
+    {
+      "id": "1.69.5164",
+      "name": "Golf",
+      "parentId": "0.69",
+      "count": 6136
+    },
+    {
+      "id": "1.69.3964",
+      "name": "Jagt, fiskeri og friluftsliv",
+      "parentId": "0.69",
+      "count": 16876
+    },
+    {
+      "id": "1.69.8281",
+      "name": "Kosttilskud",
+      "parentId": "0.69",
+      "count": 463
+    },
+    {
+      "id": "1.69.3967",
+      "name": "Pulsure og fitness-trackere",
+      "parentId": "0.69",
+      "count": 1963
+    },
+    {
+      "id": "1.69.8346",
+      "name": "Rulleskøjter, ishockey og skøjteløb",
+      "parentId": "0.69",
+      "count": 5455
+    },
+    {
+      "id": "1.69.3962",
+      "name": "Ski",
+      "parentId": "0.69",
+      "count": 8238
+    },
+    {
+      "id": "1.69.3965",
+      "name": "Sportsskydning",
+      "parentId": "0.69",
+      "count": 1156
+    },
+    {
+      "id": "1.69.3940",
+      "name": "Sportstøj og sko",
+      "parentId": "0.69",
+      "count": 27539
+    },
+    {
+      "id": "1.69.5166",
+      "name": "Træningsmaskiner og -udstyr",
+      "parentId": "0.69",
+      "count": 8049
+    },
+    {
+      "id": "1.69.7738",
+      "name": "Vandsport",
+      "parentId": "0.69",
+      "count": 7480
+    },
+    {
+      "id": "1.69.3966",
+      "name": "Anden sport",
+      "parentId": "0.69",
+      "count": 5861
+    },
+    {
+      "id": "1.68.3914",
+      "name": "Barne- og klapvogne",
+      "parentId": "0.68",
+      "count": 6888
+    },
+    {
+      "id": "1.68.8369",
+      "name": "Børnebøger",
+      "parentId": "0.68",
+      "count": 49658
+    },
+    {
+      "id": "1.68.3916",
+      "name": "Børnemøbler",
+      "parentId": "0.68",
+      "count": 16182
+    },
+    {
+      "id": "1.68.3915",
+      "name": "Børnesko",
+      "parentId": "0.68",
+      "count": 18789
+    },
+    {
+      "id": "1.68.3911",
+      "name": "Børnesæder",
+      "parentId": "0.68",
+      "count": 6414
+    },
+    {
+      "id": "1.68.9445",
+      "name": "Børnetekstiler og -indretning",
+      "parentId": "0.68",
+      "count": 9425
+    },
+    {
+      "id": "1.68.3918",
+      "name": "Børnetilbehør og sikkerhed",
+      "parentId": "0.68",
+      "count": 6262
+    },
+    {
+      "id": "1.68.3913",
+      "name": "Børnetøj ",
+      "parentId": "0.68",
+      "count": 97516
+    },
+    {
+      "id": "1.68.3948",
+      "name": "Graviditetstøj",
+      "parentId": "0.68",
+      "count": 659
+    },
+    {
+      "id": "1.68.3912",
+      "name": "Legetøj",
+      "parentId": "0.68",
+      "count": 132975
+    },
+    {
+      "id": "1.68.3970",
+      "name": "Andet forældre og børn",
+      "parentId": "0.68",
+      "count": 11684
+    },
+    {
+      "id": "1.71.9481",
+      "name": "Accessories",
+      "parentId": "0.71",
+      "count": 8546
+    },
+    {
+      "id": "1.71.8344",
+      "name": "Briller og solbriller",
+      "parentId": "0.71",
+      "count": 5172
+    },
+    {
+      "id": "1.71.3941",
+      "name": "Dametøj",
+      "parentId": "0.71",
+      "count": 187119
+    },
+    {
+      "id": "1.71.3950",
+      "name": "Herretøj",
+      "parentId": "0.71",
+      "count": 60414
+    },
+    {
+      "id": "1.71.8280",
+      "name": "Hud-, hår- og kropspleje",
+      "parentId": "0.71",
+      "count": 11734
+    },
+    {
+      "id": "1.71.8282",
+      "name": "Kosmetik",
+      "parentId": "0.71",
+      "count": 8221
+    },
+    {
+      "id": "1.71.8349",
+      "name": "Kostumer",
+      "parentId": "0.71",
+      "count": 1497
+    },
+    {
+      "id": "1.71.3949",
+      "name": "Sko og støvler",
+      "parentId": "0.71",
+      "count": 74171
+    },
+    {
+      "id": "1.71.7748",
+      "name": "Smykker og smykkeopbevaring",
+      "parentId": "0.71",
+      "count": 69837
+    },
+    {
+      "id": "1.71.3946",
+      "name": "Tasker og punge",
+      "parentId": "0.71",
+      "count": 42427
+    },
+    {
+      "id": "1.71.3945",
+      "name": "Ure",
+      "parentId": "0.71",
+      "count": 19437
+    },
+    {
+      "id": "1.71.5204",
+      "name": "Andet mode og skønhed",
+      "parentId": "0.71",
+      "count": 5261
+    },
+    {
+      "id": "1.93.3215",
+      "name": "Computere",
+      "parentId": "0.93",
+      "count": 35797
+    },
+    {
+      "id": "1.93.3904",
+      "name": "Foto og video",
+      "parentId": "0.93",
+      "count": 16928
+    },
+    {
+      "id": "1.93.3216",
+      "name": "Husholdningsapparater",
+      "parentId": "0.93",
+      "count": 19949
+    },
+    {
+      "id": "1.93.3907",
+      "name": "Hvidevarer",
+      "parentId": "0.93",
+      "count": 10853
+    },
+    {
+      "id": "1.93.3906",
+      "name": "Lyd og billede",
+      "parentId": "0.93",
+      "count": 47784
+    },
+    {
+      "id": "1.93.9809",
+      "name": "Personlig pleje",
+      "parentId": "0.93",
+      "count": 3865
+    },
+    {
+      "id": "1.93.3217",
+      "name": "Telefoner og telefontilbehør",
+      "parentId": "0.93",
+      "count": 17094
+    },
+    {
+      "id": "1.93.3905",
+      "name": "Videospil og konsoller",
+      "parentId": "0.93",
+      "count": 89172
+    },
+    {
+      "id": "1.93.3213",
+      "name": "Andet elektronik",
+      "parentId": "0.93",
+      "count": 23195
+    },
+    {
+      "id": "1.78.5196",
+      "name": "Borde og stole",
+      "parentId": "0.78",
+      "count": 69593
+    },
+    {
+      "id": "1.78.5222",
+      "name": "Dekoration og pyntegenstande",
+      "parentId": "0.78",
+      "count": 162213
+    },
+    {
+      "id": "1.78.8345",
+      "name": "Hylder og kommoder",
+      "parentId": "0.78",
+      "count": 20486
+    },
+    {
+      "id": "1.78.5223",
+      "name": "Køkkenudstyr og service",
+      "parentId": "0.78",
+      "count": 168014
+    },
+    {
+      "id": "1.78.5181",
+      "name": "Lamper",
+      "parentId": "0.78",
+      "count": 72198
+    },
+    {
+      "id": "1.78.9760",
+      "name": "Pynt til højtider og fest",
+      "parentId": "0.78",
+      "count": 52590
+    },
+    {
+      "id": "1.78.5197",
+      "name": "Senge og madrasser",
+      "parentId": "0.78",
+      "count": 11146
+    },
+    {
+      "id": "1.78.5198",
+      "name": "Skabe og reoler",
+      "parentId": "0.78",
+      "count": 18682
+    },
+    {
+      "id": "1.78.7756",
+      "name": "Sofaer og lænestole",
+      "parentId": "0.78",
+      "count": 29049
+    },
+    {
+      "id": "1.78.5180",
+      "name": "Tæpper og tekstiler",
+      "parentId": "0.78",
+      "count": 26463
+    },
+    {
+      "id": "1.78.3971",
+      "name": "Andre møbler og indretning",
+      "parentId": "0.78",
+      "count": 38831
+    },
+    {
+      "id": "1.67.8347",
+      "name": "Alarm og sikkerhed",
+      "parentId": "0.67",
+      "count": 1752
+    },
+    {
+      "id": "1.67.7749",
+      "name": "Badeværelse",
+      "parentId": "0.67",
+      "count": 11316
+    },
+    {
+      "id": "1.67.3899",
+      "name": "Byggematerialer og renovering",
+      "parentId": "0.67",
+      "count": 39095
+    },
+    {
+      "id": "1.67.8348",
+      "name": "Garagedele og tilbehør",
+      "parentId": "0.67",
+      "count": 1342
+    },
+    {
+      "id": "1.67.3901",
+      "name": "Have og gårdhave",
+      "parentId": "0.67",
+      "count": 40347
+    },
+    {
+      "id": "1.67.3900",
+      "name": "Køkkenindretning",
+      "parentId": "0.67",
+      "count": 3646
+    },
+    {
+      "id": "1.67.3968",
+      "name": "Udstyr til sommerhus",
+      "parentId": "0.67",
+      "count": 982
+    },
+    {
+      "id": "1.67.5218",
+      "name": "Varme og ventilation",
+      "parentId": "0.67",
+      "count": 8812
+    },
+    {
+      "id": "1.67.5219",
+      "name": "Værktøj",
+      "parentId": "0.67",
+      "count": 15849
+    },
+    {
+      "id": "1.67.3969",
+      "name": "Andet have og renovering",
+      "parentId": "0.67",
+      "count": 6628
+    },
+    {
+      "id": "1.86.7735",
+      "name": "Billetter og rejser",
+      "parentId": "0.86",
+      "count": 330
+    },
+    {
+      "id": "1.86.5203",
+      "name": "Brætspil og bordspil",
+      "parentId": "0.86",
+      "count": 32412
+    },
+    {
+      "id": "1.86.5209",
+      "name": "Bøger og magasiner",
+      "parentId": "0.86",
+      "count": 432983
+    },
+    {
+      "id": "1.86.7733",
+      "name": "Fjernstyret",
+      "parentId": "0.86",
+      "count": 7010
+    },
+    {
+      "id": "1.86.7734",
+      "name": "Håndarbejde",
+      "parentId": "0.86",
+      "count": 27837
+    },
+    {
+      "id": "1.86.3972",
+      "name": "Mad og drikke",
+      "parentId": "0.86",
+      "count": 10318
+    },
+    {
+      "id": "1.86.7732",
+      "name": "Modeller og modelbyggesæt",
+      "parentId": "0.86",
+      "count": 19122
+    },
+    {
+      "id": "1.86.3922",
+      "name": "Musik og film",
+      "parentId": "0.86",
+      "count": 284915
+    },
+    {
+      "id": "1.86.92",
+      "name": "Musikinstrumenter",
+      "parentId": "0.86",
+      "count": 21154
+    },
+    {
+      "id": "1.86.285",
+      "name": "Samlerobjekter",
+      "parentId": "0.86",
+      "count": 256331
+    },
+    {
+      "id": "1.86.3973",
+      "name": "Anden underholdning og hobby",
+      "parentId": "0.86",
+      "count": 18263
+    }
+  ]
+}

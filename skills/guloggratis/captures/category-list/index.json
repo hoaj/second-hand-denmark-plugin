@@ -1,0 +1,172 @@
+{
+  "task": "category-list",
+  "startPath": "/",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GetFrontpageHero",
+      "kind": "graphql",
+      "effect": "read",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "GetFrontpageHero.shape.json",
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "FrontpageLastVisitedListings",
+      "kind": "graphql",
+      "effect": "read",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "FrontpageLastVisitedListings.shape.json",
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "ListingSliderView",
+      "kind": "graphql",
+      "effect": "write",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "ListingSliderView.shape.json",
+      "seen": 5,
+      "aborted": 5
+    },
+    {
+      "operation": "GetSearchHash",
+      "kind": "graphql",
+      "effect": "read",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "GetSearchHash.shape.json",
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "DesktopCategoryTree",
+      "kind": "graphql",
+      "effect": "read",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "DesktopCategoryTree.shape.json",
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "FilterLocationByAreaListItem",
+      "kind": "graphql",
+      "effect": "read",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "FilterLocationByAreaListItem.shape.json",
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "FetchClickoutProducts",
+      "kind": "graphql",
+      "effect": "read",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "FetchClickoutProducts.shape.json",
+      "seen": 3,
+      "aborted": 0
+    },
+    {
+      "operation": "ProfileListings",
+      "kind": "graphql",
+      "effect": "read",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "ProfileListings.shape.json",
+      "seen": 3,
+      "aborted": 0
+    },
+    {
+      "operation": "SearchPageBlogPosts",
+      "kind": "graphql",
+      "effect": "read",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "SearchPageBlogPosts.shape.json",
+      "seen": 3,
+      "aborted": 0
+    },
+    {
+      "operation": "SearchFilterFields",
+      "kind": "graphql",
+      "effect": "read",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "SearchFilterFields.shape.json",
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "SearchPageClickoutSearch",
+      "kind": "graphql",
+      "effect": "read",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "SearchPageClickoutSearch.shape.json",
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "SearchPageSearch",
+      "kind": "graphql",
+      "effect": "read",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "SearchPageSearch.shape.json",
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "RegisterSearchView",
+      "kind": "graphql",
+      "effect": "write",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "RegisterSearchView.shape.json",
+      "seen": 4,
+      "aborted": 4
+    },
+    {
+      "operation": "SearchPromotedListingEvent",
+      "kind": "graphql",
+      "effect": "write",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "SearchPromotedListingEvent.shape.json",
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "SearchListingView",
+      "kind": "graphql",
+      "effect": "write",
+      "method": "POST",
+      "host": "api.guloggratis.dk",
+      "path": "/graphql",
+      "file": "SearchListingView.shape.json",
+      "seen": 6,
+      "aborted": 6
+    }
+  ]
+}

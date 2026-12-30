@@ -1,0 +1,256 @@
+{
+  "operation": "GET /v3/search/omni",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "api.clerk.io",
+  "method": "GET",
+  "path": "/v3/search/omni",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "payload": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "content-type": "application/json",
+        "date": null,
+        "vary": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "query": {
+              "type": "string"
+            },
+            "results": {
+              "type": "object",
+              "fields": {
+                "products": {
+                  "type": "object",
+                  "fields": {
+                    "result": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "handle": {
+                            "type": "string"
+                          },
+                          "id": {
+                            "type": "number"
+                          },
+                          "created_at": {
+                            "type": "number"
+                          },
+                          "image": {
+                            "type": "string"
+                          },
+                          "levering_eller_afhentning": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "ny_stand": {
+                            "type": "string"
+                          },
+                          "price": {
+                            "type": "number"
+                          },
+                          "stock": {
+                            "type": "number"
+                          },
+                          "url": {
+                            "type": "string"
+                          },
+                          "vendor": {
+                            "type": "string"
+                          }
+                        },
+                        "optional": [
+                          "created_at",
+                          "image",
+                          "levering_eller_afhentning",
+                          "name",
+                          "ny_stand",
+                          "price",
+                          "stock",
+                          "url",
+                          "vendor"
+                        ]
+                      }
+                    },
+                    "estimated_total_count": {
+                      "type": "number"
+                    },
+                    "facets": {
+                      "type": "object",
+                      "fields": {
+                        "_price_range": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "c": {
+                                "type": "number"
+                              },
+                              "v": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "color": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "c": {
+                                "type": "number"
+                              },
+                              "v": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "levering_eller_afhentning": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "c": {
+                                "type": "number"
+                              },
+                              "v": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "ny_stand": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "c": {
+                                "type": "number"
+                              },
+                              "v": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "price": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "c": {
+                                "type": "number"
+                              },
+                              "v": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "stoerrelse": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "c": {
+                                "type": "number"
+                              },
+                              "v": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "type": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "c": {
+                                "type": "number"
+                              },
+                              "v": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "vendor": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "c": {
+                                "type": "number"
+                              },
+                              "v": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "facets_stats": {
+                      "type": "object",
+                      "fields": {
+                        "price": {
+                          "type": "object",
+                          "fields": {
+                            "min": {
+                              "type": "number"
+                            },
+                            "max": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "optional": [
+                    "facets",
+                    "facets_stats"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 3,
+  "aborted": 0
+}

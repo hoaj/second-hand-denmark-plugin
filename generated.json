@@ -1,0 +1,18 @@
+{
+  "generatedWith": "0.37.0",
+  "maintainer": "hoaj",
+  "pluginDir": ".",
+  "tagPrefix": "v",
+  "skills": {
+    "dba": "0.37.0",
+    "guloggratis": "0.37.0",
+    "vinted": "0.37.0",
+    "facebook-marketplace": "0.37.0",
+    "genbyg": "0.37.0",
+    "boerneloppen": "0.37.0",
+    "rodekors-genbrug": "0.37.0",
+    "sellpy": "0.37.0",
+    "dab": "0.37.0",
+    "klaravik": "0.37.0"
+  }
+}

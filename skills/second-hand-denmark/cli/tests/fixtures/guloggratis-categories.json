@@ -1,0 +1,629 @@
+{
+  "site": "guloggratis",
+  "categories": [
+    {
+      "id": "bolig-og-have/energi-og-opvarmning",
+      "name": "Energi & opvarmning",
+      "parentId": "bolig-og-have",
+      "count": 1803
+    },
+    {
+      "id": "bolig-og-have/have",
+      "name": "Have",
+      "parentId": "bolig-og-have",
+      "count": 5993
+    },
+    {
+      "id": "bolig-og-have/indretning",
+      "name": "Indretning",
+      "parentId": "bolig-og-have",
+      "count": 70795
+    },
+    {
+      "id": "bolig-og-have/mobler",
+      "name": "Møbler",
+      "parentId": "bolig-og-have",
+      "count": 17882
+    },
+    {
+      "id": "bolig-og-have/rengoring",
+      "name": "Rengøring",
+      "parentId": "bolig-og-have",
+      "count": 481
+    },
+    {
+      "id": "sport-og-fritid/cykling/cykel",
+      "name": "Cykel",
+      "parentId": "sport-og-fritid/cykling",
+      "count": 2505
+    },
+    {
+      "id": "sport-og-fritid/cykling/cykeltoj-og-sko",
+      "name": "Cykeltøj & sko",
+      "parentId": "sport-og-fritid/cykling",
+      "count": 131
+    },
+    {
+      "id": "sport-og-fritid/cykling/cykeludstyr-og-reservedele",
+      "name": "Cykeludstyr & reservedele",
+      "parentId": "sport-og-fritid/cykling",
+      "count": 1051
+    },
+    {
+      "id": "baade-og-tilbehor",
+      "name": "Både & tilbehør",
+      "parentId": null,
+      "count": 5183
+    },
+    {
+      "id": "biler-og-koeretoejer",
+      "name": "Bil, MC & køretøjer",
+      "parentId": null,
+      "count": 44944
+    },
+    {
+      "id": "bolig-og-have",
+      "name": "Bolig & have",
+      "parentId": null,
+      "count": 96955
+    },
+    {
+      "id": "camping",
+      "name": "Camping",
+      "parentId": null,
+      "count": 6145
+    },
+    {
+      "id": "diverse",
+      "name": "Diverse",
+      "parentId": null,
+      "count": 42113
+    },
+    {
+      "id": "dyr",
+      "name": "Dyr",
+      "parentId": null,
+      "count": 9757
+    },
+    {
+      "id": "elektronik",
+      "name": "Elektronik",
+      "parentId": null,
+      "count": 22719
+    },
+    {
+      "id": "jagt",
+      "name": "Jagt",
+      "parentId": null,
+      "count": 4201
+    },
+    {
+      "id": "maskiner",
+      "name": "Maskiner",
+      "parentId": null,
+      "count": 28806
+    },
+    {
+      "id": "mode-og-skoenhed",
+      "name": "Mode & skønhed",
+      "parentId": null,
+      "count": 37661
+    },
+    {
+      "id": "sport-og-fritid",
+      "name": "Sport & fritid",
+      "parentId": null,
+      "count": 23187
+    },
+    {
+      "id": "til-born",
+      "name": "Til børn",
+      "parentId": null,
+      "count": 28606
+    },
+    {
+      "id": "underholdning-og-laering",
+      "name": "Underholdning & læring",
+      "parentId": null,
+      "count": 83835
+    },
+    {
+      "id": "vaerktoj-og-byggematerialer",
+      "name": "Værktøj & byggematerialer",
+      "parentId": null,
+      "count": 19538
+    },
+    {
+      "id": "til-born/autostol",
+      "name": "Autostol & cykelstol",
+      "parentId": "til-born",
+      "count": 303
+    },
+    {
+      "id": "til-born/barne-og-klapvogne",
+      "name": "Barne- & klapvogne",
+      "parentId": "til-born",
+      "count": 307
+    },
+    {
+      "id": "til-born/bornemobler-og-indretning",
+      "name": "Børnemøbler & indretning",
+      "parentId": "til-born",
+      "count": 1301
+    },
+    {
+      "id": "til-born/bornetoj-og-sko",
+      "name": "Børnetøj & -sko",
+      "parentId": "til-born",
+      "count": 15152
+    },
+    {
+      "id": "til-born/legetoj",
+      "name": "Legetøj",
+      "parentId": "til-born",
+      "count": 9624
+    },
+    {
+      "id": "til-born/udstyr",
+      "name": "Udstyr",
+      "parentId": "til-born",
+      "count": 1919
+    },
+    {
+      "id": "mode-og-skoenhed/baelter-og-seler",
+      "name": "Bælter & seler",
+      "parentId": "mode-og-skoenhed",
+      "count": 305
+    },
+    {
+      "id": "mode-og-skoenhed/briller-og-solbriller",
+      "name": "Briller & solbriller",
+      "parentId": "mode-og-skoenhed",
+      "count": 411
+    },
+    {
+      "id": "mode-og-skoenhed/handsker-og-vanter",
+      "name": "Handsker & vanter",
+      "parentId": "mode-og-skoenhed",
+      "count": 185
+    },
+    {
+      "id": "mode-og-skoenhed/hatte-og-huer",
+      "name": "Hatte & huer",
+      "parentId": "mode-og-skoenhed",
+      "count": 754
+    },
+    {
+      "id": "mode-og-skoenhed/kosmetik",
+      "name": "Kosmetik",
+      "parentId": "mode-og-skoenhed",
+      "count": 378
+    },
+    {
+      "id": "mode-og-skoenhed/kostumer",
+      "name": "Kostumer",
+      "parentId": "mode-og-skoenhed",
+      "count": 310
+    },
+    {
+      "id": "mode-og-skoenhed/personlig-pleje",
+      "name": "Personlig pleje",
+      "parentId": "mode-og-skoenhed",
+      "count": 1274
+    },
+    {
+      "id": "mode-og-skoenhed/sko-og-stoevler",
+      "name": "Sko & støvler",
+      "parentId": "mode-og-skoenhed",
+      "count": 5624
+    },
+    {
+      "id": "mode-og-skoenhed/slips-og-butterfly",
+      "name": "Slips & butterfly",
+      "parentId": "mode-og-skoenhed",
+      "count": 182
+    },
+    {
+      "id": "mode-og-skoenhed/smykker-og-accessories",
+      "name": "Smykker & accessories",
+      "parentId": "mode-og-skoenhed",
+      "count": 5621
+    },
+    {
+      "id": "mode-og-skoenhed/tasker-og-punge",
+      "name": "Tasker & punge",
+      "parentId": "mode-og-skoenhed",
+      "count": 3456
+    },
+    {
+      "id": "mode-og-skoenhed/toej",
+      "name": "Tøj",
+      "parentId": "mode-og-skoenhed",
+      "count": 17325
+    },
+    {
+      "id": "mode-og-skoenhed/toerklaeder",
+      "name": "Tørklæder",
+      "parentId": "mode-og-skoenhed",
+      "count": 634
+    },
+    {
+      "id": "mode-og-skoenhed/ure",
+      "name": "Ure",
+      "parentId": "mode-og-skoenhed",
+      "count": 1202
+    },
+    {
+      "id": "elektronik/alarm-og-overvaagning",
+      "name": "Alarm & overvågning",
+      "parentId": "elektronik",
+      "count": 271
+    },
+    {
+      "id": "elektronik/computer",
+      "name": "Computer",
+      "parentId": "elektronik",
+      "count": 5390
+    },
+    {
+      "id": "elektronik/foto-and-video",
+      "name": "Foto & video",
+      "parentId": "elektronik",
+      "count": 1250
+    },
+    {
+      "id": "elektronik/husholdningsapparater",
+      "name": "Husholdningsapparater",
+      "parentId": "elektronik",
+      "count": 950
+    },
+    {
+      "id": "elektronik/hvidevarer",
+      "name": "Hvidevarer",
+      "parentId": "elektronik",
+      "count": 965
+    },
+    {
+      "id": "elektronik/lyd-og-billede",
+      "name": "Lyd & billede",
+      "parentId": "elektronik",
+      "count": 3519
+    },
+    {
+      "id": "elektronik/smartwatch",
+      "name": "Smartwatch",
+      "parentId": "elektronik",
+      "count": 206
+    },
+    {
+      "id": "elektronik/spil-og-konsoller",
+      "name": "Spil & konsoller",
+      "parentId": "elektronik",
+      "count": 3349
+    },
+    {
+      "id": "elektronik/tablets",
+      "name": "Tablets",
+      "parentId": "elektronik",
+      "count": 183
+    },
+    {
+      "id": "elektronik/telefon",
+      "name": "Telefon",
+      "parentId": "elektronik",
+      "count": 2020
+    },
+    {
+      "id": "elektronik/andet",
+      "name": "Andet",
+      "parentId": "elektronik",
+      "count": 4616
+    },
+    {
+      "id": "bolig-og-have/indretning/badevaerelse",
+      "name": "Badeværelse",
+      "parentId": "bolig-og-have/indretning",
+      "count": 908
+    },
+    {
+      "id": "bolig-og-have/indretning/billeder-og-malerier",
+      "name": "Billeder & malerier",
+      "parentId": "bolig-og-have/indretning",
+      "count": 5786
+    },
+    {
+      "id": "bolig-og-have/indretning/boligtekstiler",
+      "name": "Boligtekstiler",
+      "parentId": "bolig-og-have/indretning",
+      "count": 2208
+    },
+    {
+      "id": "bolig-og-have/indretning/boligtilbehor",
+      "name": "Boligtilbehør",
+      "parentId": "bolig-og-have/indretning",
+      "count": 17068
+    },
+    {
+      "id": "bolig-og-have/indretning/brugskunst",
+      "name": "Brugskunst",
+      "parentId": "bolig-og-have/indretning",
+      "count": 19090
+    },
+    {
+      "id": "bolig-og-have/indretning/kokken",
+      "name": "Køkken",
+      "parentId": "bolig-og-have/indretning",
+      "count": 16209
+    },
+    {
+      "id": "bolig-og-have/indretning/kontorartikler",
+      "name": "Kontorartikler",
+      "parentId": "bolig-og-have/indretning",
+      "count": 543
+    },
+    {
+      "id": "bolig-og-have/indretning/lamper-og-belysning",
+      "name": "Lamper & belysning",
+      "parentId": "bolig-og-have/indretning",
+      "count": 8983
+    },
+    {
+      "id": "vaerktoj-og-byggematerialer/byggematerialer",
+      "name": "Byggematerialer",
+      "parentId": "vaerktoj-og-byggematerialer",
+      "count": 9344
+    },
+    {
+      "id": "vaerktoj-og-byggematerialer/vaerktoj",
+      "name": "Værktøj",
+      "parentId": "vaerktoj-og-byggematerialer",
+      "count": 10194
+    },
+    {
+      "id": "camping/autocampere",
+      "name": "Autocampere",
+      "parentId": "camping",
+      "count": 1080
+    },
+    {
+      "id": "camping/campingpladser-og-opbevaring",
+      "name": "Campingpladser & opbevaring",
+      "parentId": "camping",
+      "count": 15
+    },
+    {
+      "id": "camping/campingtilbehor",
+      "name": "Campingtilbehør",
+      "parentId": "camping",
+      "count": 2831
+    },
+    {
+      "id": "camping/campingvogne",
+      "name": "Campingvogne",
+      "parentId": "camping",
+      "count": 2219
+    },
+    {
+      "id": "underholdning-og-laering/blade-og-magasiner",
+      "name": "Blade & magasiner",
+      "parentId": "underholdning-og-laering",
+      "count": 2166
+    },
+    {
+      "id": "underholdning-og-laering/boger",
+      "name": "Bøger",
+      "parentId": "underholdning-og-laering",
+      "count": 60615
+    },
+    {
+      "id": "underholdning-og-laering/film-og-serier",
+      "name": "Film & serier",
+      "parentId": "underholdning-og-laering",
+      "count": 10003
+    },
+    {
+      "id": "underholdning-og-laering/lydboger",
+      "name": "Lydbøger",
+      "parentId": "underholdning-og-laering",
+      "count": 183
+    },
+    {
+      "id": "underholdning-og-laering/musik",
+      "name": "Musik",
+      "parentId": "underholdning-og-laering",
+      "count": 8135
+    },
+    {
+      "id": "underholdning-og-laering/tegneserier",
+      "name": "Tegneserier",
+      "parentId": "underholdning-og-laering",
+      "count": 2733
+    },
+    {
+      "id": "sport-og-fritid/airsoft",
+      "name": "Airsoft",
+      "parentId": "sport-og-fritid",
+      "count": 162
+    },
+    {
+      "id": "sport-og-fritid/cykling",
+      "name": "Cykling",
+      "parentId": "sport-og-fritid",
+      "count": 3687
+    },
+    {
+      "id": "sport-og-fritid/fiskeri",
+      "name": "Fiskeri",
+      "parentId": "sport-og-fritid",
+      "count": 644
+    },
+    {
+      "id": "sport-og-fritid/fitness-og-traening",
+      "name": "Fitness & træning",
+      "parentId": "sport-og-fritid",
+      "count": 1243
+    },
+    {
+      "id": "sport-og-fritid/handarbejde",
+      "name": "Håndarbejde",
+      "parentId": "sport-og-fritid",
+      "count": 2205
+    },
+    {
+      "id": "sport-og-fritid/hobby",
+      "name": "Hobby",
+      "parentId": "sport-og-fritid",
+      "count": 8029
+    },
+    {
+      "id": "sport-og-fritid/musikinstrumenter",
+      "name": "Musikinstrumenter",
+      "parentId": "sport-og-fritid",
+      "count": 1184
+    },
+    {
+      "id": "sport-og-fritid/selskabsspil",
+      "name": "Selskabsspil",
+      "parentId": "sport-og-fritid",
+      "count": 2217
+    },
+    {
+      "id": "sport-og-fritid/sport",
+      "name": "Sport",
+      "parentId": "sport-og-fritid",
+      "count": 3816
+    },
+    {
+      "id": "diverse/aeldre-og-handicapudstyr",
+      "name": "Ældre- & Handicapudstyr",
+      "parentId": "diverse",
+      "count": 376
+    },
+    {
+      "id": "diverse/ejendomme",
+      "name": "Ejendomme",
+      "parentId": "diverse",
+      "count": 4023
+    },
+    {
+      "id": "diverse/erhvervsinventar",
+      "name": "Erhvervsinventar",
+      "parentId": "diverse",
+      "count": 469
+    },
+    {
+      "id": "diverse/festudstyr",
+      "name": "Festudstyr",
+      "parentId": "diverse",
+      "count": 900
+    },
+    {
+      "id": "diverse/job-og-kontakt",
+      "name": "Job & Kontakt",
+      "parentId": "diverse",
+      "count": 31
+    },
+    {
+      "id": "diverse/samleobjekter",
+      "name": "Samleobjekter",
+      "parentId": "diverse",
+      "count": 22913
+    },
+    {
+      "id": "diverse/samlerkort",
+      "name": "Samlerkort",
+      "parentId": "diverse",
+      "count": 291
+    },
+    {
+      "id": "diverse/dodsbo",
+      "name": "Dødsbo",
+      "parentId": "diverse",
+      "count": 35
+    },
+    {
+      "id": "diverse/fodevarer",
+      "name": "Fødevarer",
+      "parentId": "diverse",
+      "count": 498
+    },
+    {
+      "id": "diverse/gavekort",
+      "name": "Gavekort",
+      "parentId": "diverse",
+      "count": 54
+    },
+    {
+      "id": "diverse/markeder",
+      "name": "Markeder",
+      "parentId": "diverse",
+      "count": 79
+    },
+    {
+      "id": "diverse/andet",
+      "name": "Andet",
+      "parentId": "diverse",
+      "count": 12441
+    },
+    {
+      "id": "biler-og-koeretoejer/biltilbehoer-og-reservedele",
+      "name": "Biltilbehør & -reservedele",
+      "parentId": "biler-og-koeretoejer",
+      "count": 18023
+    },
+    {
+      "id": "biler-og-koeretoejer/busser",
+      "name": "Busser",
+      "parentId": "biler-og-koeretoejer",
+      "count": 17
+    },
+    {
+      "id": "biler-og-koeretoejer/crosser-atv-og-gokart",
+      "name": "Crosser, ATV & Gokart",
+      "parentId": "biler-og-koeretoejer",
+      "count": 765
+    },
+    {
+      "id": "biler-og-koeretoejer/hestetransporter",
+      "name": "Hestetransporter",
+      "parentId": "biler-og-koeretoejer",
+      "count": 678
+    },
+    {
+      "id": "biler-og-koeretoejer/knallerter-og-scootere",
+      "name": "Knallerter & scootere",
+      "parentId": "biler-og-koeretoejer",
+      "count": 2973
+    },
+    {
+      "id": "biler-og-koeretoejer/lastbiler",
+      "name": "Lastbiler",
+      "parentId": "biler-og-koeretoejer",
+      "count": 290
+    },
+    {
+      "id": "biler-og-koeretoejer/motorcykler",
+      "name": "Motorcykler",
+      "parentId": "biler-og-koeretoejer",
+      "count": 8365
+    },
+    {
+      "id": "biler-og-koeretoejer/personbiler",
+      "name": "Personbiler",
+      "parentId": "biler-og-koeretoejer",
+      "count": 10481
+    },
+    {
+      "id": "biler-og-koeretoejer/trailere",
+      "name": "Trailere",
+      "parentId": "biler-og-koeretoejer",
+      "count": 1312
+    },
+    {
+      "id": "biler-og-koeretoejer/varebiler",
+      "name": "Varebiler",
+      "parentId": "biler-og-koeretoejer",
+      "count": 2040
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "site": "facebook-marketplace",
+  "categories": [
+    {
+      "id": "garden",
+      "name": "Garden & Outdoor",
+      "parentId": "home",
+      "count": null
+    },
+    {
+      "id": "furniture",
+      "name": "Furniture",
+      "parentId": "home",
+      "count": null
+    },
+    {
+      "id": "bicycles",
+      "name": "Bicycles",
+      "parentId": "hobbies",
+      "count": null
+    },
+    {
+      "id": "instruments",
+      "name": "Musical Instruments",
+      "parentId": "hobbies",
+      "count": null
+    },
+    {
+      "id": "sports",
+      "name": "Sporting Goods",
+      "parentId": "hobbies",
+      "count": null
+    },
+    {
+      "id": "apparel",
+      "name": "Apparel",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "free",
+      "name": "Free Stuff",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "hobbies",
+      "name": "Hobbies",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "home",
+      "name": "Home Goods",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "toys",
+      "name": "Toys & Games",
+      "parentId": "family",
+      "count": null
+    },
+    {
+      "id": "pets",
+      "name": "Pet Supplies",
+      "parentId": "family",
+      "count": null
+    }
+  ]
+}

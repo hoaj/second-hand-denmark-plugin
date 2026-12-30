@@ -1,0 +1,71 @@
+{
+  "operation": "POST /recommerce/forsale/search/podium-resource/advertising/api/update/targeting",
+  "kind": "rest",
+  "effect": "write",
+  "resourceType": "fetch",
+  "host": "www.dba.dk",
+  "method": "POST",
+  "path": "/recommerce/forsale/search/podium-resource/advertising/api/update/targeting",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "logSessionId": {
+            "type": "string"
+          },
+          "searchKey": {
+            "type": "string"
+          },
+          "searchParams": {
+            "type": "object",
+            "fields": {
+              "q": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "sort": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "deviceType": {
+            "type": "string"
+          },
+          "consent": {
+            "type": "string"
+          },
+          "vertical": {
+            "type": "string"
+          },
+          "brand": {
+            "type": "string"
+          },
+          "subvertical": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "responses": [],
+  "seen": 2,
+  "aborted": 2
+}

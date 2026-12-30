@@ -1,0 +1,207 @@
+{
+  "operation": "GET /ajaxProductJson.php",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": "www.klaravik.dk",
+  "method": "GET",
+  "path": "/ajaxProductJson.php",
+  "request": {
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "id": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-azure-ref": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-fd-int-roxy-purgeid": null,
+        "x-frame-options": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "status_code": {
+              "type": "number"
+            },
+            "status_message": {
+              "type": "string"
+            },
+            "response": {
+              "type": "object",
+              "fields": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "vat": {
+                  "type": "number"
+                },
+                "vmb": {
+                  "type": "number"
+                },
+                "momsavdrag": {
+                  "type": "number"
+                },
+                "region": {
+                  "type": "string"
+                },
+                "vatValidated": {
+                  "type": "string"
+                },
+                "auctionFee": {
+                  "type": "number"
+                },
+                "bidBox": {
+                  "type": "object",
+                  "fields": {
+                    "bid": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "reservePriceReached": {
+                  "type": "boolean"
+                },
+                "reservePriceStatus": {
+                  "type": "string"
+                },
+                "closeBox": {
+                  "type": "object",
+                  "fields": {
+                    "auctionEndTime": {
+                      "type": "string"
+                    },
+                    "auctionEndTimeUnix": {
+                      "type": "number"
+                    },
+                    "timeLeft": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "biddingBox": {
+                  "type": "object",
+                  "fields": {
+                    "bidder": {
+                      "type": "number"
+                    },
+                    "noBids": {
+                      "type": "number"
+                    },
+                    "bids": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "id": {
+                            "type": "number"
+                          },
+                          "bidTime": {
+                            "type": "string"
+                          },
+                          "bidTimeUnix": {
+                            "type": "number"
+                          },
+                          "userIsBidder": {
+                            "type": "boolean"
+                          },
+                          "user": {
+                            "type": "number"
+                          },
+                          "bidSum": {
+                            "type": "number"
+                          },
+                          "autoBid": {
+                            "type": "boolean"
+                          },
+                          "negotiation": {
+                            "type": "boolean"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "user": {
+                  "type": "object",
+                  "fields": {
+                    "isLoggedIn": {
+                      "type": "boolean"
+                    },
+                    "canBid": {
+                      "type": "boolean"
+                    },
+                    "bidderNumber": {
+                      "type": "null"
+                    },
+                    "type": {
+                      "type": "null"
+                    },
+                    "incVat": {
+                      "type": "boolean"
+                    },
+                    "umb": {
+                      "type": "boolean"
+                    },
+                    "inPreviewMode": {
+                      "type": "boolean"
+                    },
+                    "vatable": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "bidStep": {
+                  "type": "number"
+                },
+                "closed": {
+                  "type": "string"
+                },
+                "nextBid": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

@@ -1,0 +1,236 @@
+{
+  "operation": "FilterLocationByAreaListItem",
+  "kind": "graphql",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "api.guloggratis.dk",
+  "method": "POST",
+  "path": "/graphql",
+  "graphql": {
+    "operationName": "FilterLocationByAreaListItem",
+    "operationType": "query",
+    "query": "query FilterLocationByAreaListItem($filterQuery: SearchFiltersInput!) {\n  filterAreasGrouped(filterQuery: $filterQuery) {\n    preselectedAreas {\n      value\n      title\n      count\n      __typename\n    }\n    countries {\n      country {\n        countryCode\n        value\n        title\n        count\n        __typename\n      }\n      regions {\n        region {\n          value\n          title\n          count\n          __typename\n        }\n        cities {\n          value\n          title\n          count\n          __typename\n        }\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}",
+    "persisted": false
+  },
+  "request": {
+    "headers": {
+      "accept": "application/graphql-response+json,application/json;q=0.9",
+      "apollo-require-preflight": "true",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-client-idfa": null,
+      "x-client-type": null,
+      "x-client-version": null,
+      "x-features": null
+    },
+    "variables": {
+      "type": "object",
+      "fields": {
+        "filterQuery": {
+          "type": "object",
+          "fields": {
+            "weapons": {
+              "type": "boolean"
+            },
+            "term": {
+              "type": "string"
+            },
+            "sorting": {
+              "type": "string"
+            },
+            "categoryFields": {
+              "type": "array"
+            },
+            "category": {
+              "type": "string"
+            },
+            "priceFrom": {
+              "type": "number"
+            },
+            "priceTo": {
+              "type": "number"
+            },
+            "area": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "userType": {
+              "type": "string"
+            }
+          },
+          "optional": [
+            "area",
+            "category",
+            "priceFrom",
+            "priceTo",
+            "userType"
+          ]
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/graphql-response+json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "access-control-expose-headers": null,
+        "alt-svc": null,
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-length": null,
+        "content-type": "application/graphql-response+json",
+        "date": null,
+        "etag": null,
+        "image-deployed": null,
+        "priority": null,
+        "server": null,
+        "server-timing": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-powered-by": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "data": {
+              "type": "object",
+              "fields": {
+                "filterAreasGrouped": {
+                  "type": "object",
+                  "fields": {
+                    "preselectedAreas": {
+                      "type": "union",
+                      "anyOf": [
+                        {
+                          "type": "null"
+                        },
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "value": {
+                                "type": "string"
+                              },
+                              "title": {
+                                "type": "string"
+                              },
+                              "count": {
+                                "type": "number"
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "countries": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "country": {
+                            "type": "object",
+                            "fields": {
+                              "countryCode": {
+                                "type": "string"
+                              },
+                              "value": {
+                                "type": "string"
+                              },
+                              "title": {
+                                "type": "string"
+                              },
+                              "count": {
+                                "type": "number"
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "regions": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "region": {
+                                  "type": "object",
+                                  "fields": {
+                                    "value": {
+                                      "type": "string"
+                                    },
+                                    "title": {
+                                      "type": "string"
+                                    },
+                                    "count": {
+                                      "type": "number"
+                                    },
+                                    "__typename": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "cities": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "fields": {
+                                      "value": {
+                                        "type": "string"
+                                      },
+                                      "title": {
+                                        "type": "string"
+                                      },
+                                      "count": {
+                                        "type": "number"
+                                      },
+                                      "__typename": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  }
+                                },
+                                "__typename": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "__typename": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "__typename": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 6,
+  "aborted": 0
+}

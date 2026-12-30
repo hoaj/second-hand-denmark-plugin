@@ -1,0 +1,120 @@
+{
+  "operation": "GetFrontpageHero",
+  "kind": "graphql",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "api.guloggratis.dk",
+  "method": "POST",
+  "path": "/graphql",
+  "graphql": {
+    "operationName": "GetFrontpageHero",
+    "operationType": "query",
+    "query": "query GetFrontpageHero {\n  getCurrentFrontpageHero {\n    id\n    internalTitle\n    mobileTitle\n    mobileDescription\n    mobileImage {\n      id\n      url\n      __typename\n    }\n    mobileTextColor\n    mobileBackgroundColor\n    desktopTitle\n    desktopDescription\n    desktopImage {\n      id\n      url\n      __typename\n    }\n    desktopTextColor\n    desktopBackgroundColor\n    url\n    buttonLabel\n    splashPosition\n    splashTitle\n    splashDescription\n    splashColor\n    splashTextColor\n    __typename\n  }\n}",
+    "persisted": false
+  },
+  "request": {
+    "headers": {
+      "accept": "application/graphql-response+json,application/json;q=0.9",
+      "apollo-require-preflight": "true",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-client-idfa": null,
+      "x-client-type": null,
+      "x-client-version": null,
+      "x-features": null
+    },
+    "variables": {
+      "type": "object",
+      "fields": {}
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/graphql-response+json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "access-control-expose-headers": null,
+        "alt-svc": null,
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-length": null,
+        "content-type": "application/graphql-response+json",
+        "date": null,
+        "etag": null,
+        "image-deployed": null,
+        "priority": null,
+        "server": null,
+        "server-timing": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-powered-by": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "errors": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "message": {
+                    "type": "string"
+                  },
+                  "locations": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "line": {
+                          "type": "number"
+                        },
+                        "column": {
+                          "type": "number"
+                        }
+                      }
+                    }
+                  },
+                  "path": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "extensions": {
+                    "type": "object",
+                    "fields": {
+                      "code": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "data": {
+              "type": "object",
+              "fields": {
+                "getCurrentFrontpageHero": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

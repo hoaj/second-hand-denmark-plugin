@@ -1,0 +1,1109 @@
+{
+  "site": "rodekors-genbrug",
+  "categories": [
+    {
+      "id": "294961578158",
+      "name": "Accessories til damer",
+      "parentId": null,
+      "count": 334
+    },
+    {
+      "id": "294988153006",
+      "name": "Accessories til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "704219709820",
+      "name": "adidas",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "666177798524",
+      "name": "All",
+      "parentId": null,
+      "count": 21516
+    },
+    {
+      "id": "635909472587",
+      "name": "Blazere til damer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294961610926",
+      "name": "Bluser til damer",
+      "parentId": null,
+      "count": 2200
+    },
+    {
+      "id": "294988218542",
+      "name": "Bluser til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "635969995083",
+      "name": "Bodystockings til damer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "295221133486",
+      "name": "Boligtekstiler",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "603224211787",
+      "name": "Boligtilbehør",
+      "parentId": null,
+      "count": 6508
+    },
+    {
+      "id": "294970228910",
+      "name": "Borde",
+      "parentId": null,
+      "count": 306
+    },
+    {
+      "id": "295589740718",
+      "name": "Buksedragter til damer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "704206602620",
+      "name": "bukser",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294961741998",
+      "name": "Bukser til damer",
+      "parentId": null,
+      "count": 1839
+    },
+    {
+      "id": "294988284078",
+      "name": "Bukser til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "665228280188",
+      "name": "Byggemarked",
+      "parentId": null,
+      "count": 387
+    },
+    {
+      "id": "672598032764",
+      "name": "Byggemarked - Røde Kors Hinnerup",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "681386738044",
+      "name": "Byggemarked - Røde Kors Horsens",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "665665307004",
+      "name": "Byggemarked - Røde Kors Odense",
+      "parentId": null,
+      "count": 187
+    },
+    {
+      "id": "675445244284",
+      "name": "Byggemarked - Røde Kors Viborg",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "295221100718",
+      "name": "Bøger",
+      "parentId": null,
+      "count": 832
+    },
+    {
+      "id": "670232347004",
+      "name": "Bøllehatte til festival",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294988677294",
+      "name": "Børnetøj",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "635910259019",
+      "name": "Cardigans til damer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "635910291787",
+      "name": "Cardigans til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294962135214",
+      "name": "Dame",
+      "parentId": null,
+      "count": 12882
+    },
+    {
+      "id": "704206537084",
+      "name": "dame b",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "684795822460",
+      "name": "Dametøj under 100 kr. – billigt genbrugstøj til kvinder",
+      "parentId": null,
+      "count": 8831
+    },
+    {
+      "id": "705833730428",
+      "name": "Denim - Jakker, jeans, nederdele og kjoler!",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "630948593995",
+      "name": "Efterårstøj",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "631002333515",
+      "name": "Efterårstøj",
+      "parentId": null,
+      "count": 3672
+    },
+    {
+      "id": "294960660654",
+      "name": "Elektronik",
+      "parentId": null,
+      "count": 257
+    },
+    {
+      "id": "621559316811",
+      "name": "Fast Lav Pris",
+      "parentId": null,
+      "count": 742
+    },
+    {
+      "id": "678154764668",
+      "name": "Festtøj til jul og nytår",
+      "parentId": null,
+      "count": 1839
+    },
+    {
+      "id": "635478966603",
+      "name": "Frakker til damer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "635479392587",
+      "name": "Frakker til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "635909931339",
+      "name": "Galla- og festkjoler til damer",
+      "parentId": null,
+      "count": 347
+    },
+    {
+      "id": "639096160587",
+      "name": "Gaver til advent og pakkekalender",
+      "parentId": null,
+      "count": 2189
+    },
+    {
+      "id": "639166316875",
+      "name": "Gaver til bogelskeren",
+      "parentId": null,
+      "count": 834
+    },
+    {
+      "id": "639165858123",
+      "name": "Gaver til boligentusiasten",
+      "parentId": null,
+      "count": 4114
+    },
+    {
+      "id": "639097667915",
+      "name": "Gaver til børn",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "639097373003",
+      "name": "Gaver til ham",
+      "parentId": null,
+      "count": 1025
+    },
+    {
+      "id": "639097536843",
+      "name": "Gaver til hende",
+      "parentId": null,
+      "count": 2142
+    },
+    {
+      "id": "677134041468",
+      "name": "Gaver til jul",
+      "parentId": null,
+      "count": 3550
+    },
+    {
+      "id": "639097045323",
+      "name": "Gaver til julens vært",
+      "parentId": null,
+      "count": 2189
+    },
+    {
+      "id": "639165333835",
+      "name": "Gaver til kunstelskeren",
+      "parentId": null,
+      "count": 439
+    },
+    {
+      "id": "639166120267",
+      "name": "Gaver til madelskeren",
+      "parentId": null,
+      "count": 1096
+    },
+    {
+      "id": "603223884107",
+      "name": "Genbrugsmøbler",
+      "parentId": null,
+      "count": 1041
+    },
+    {
+      "id": "675938500988",
+      "name": "Giv et gavekort fra Røde Kors Genbrug",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294960627886",
+      "name": "Gulvtæpper",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294988841134",
+      "name": "Herre",
+      "parentId": null,
+      "count": 504
+    },
+    {
+      "id": "295221231790",
+      "name": "Hobby- og fritidsudstyr",
+      "parentId": null,
+      "count": 523
+    },
+    {
+      "id": "294970392750",
+      "name": "Hylder",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294970491054",
+      "name": "Indretning",
+      "parentId": null,
+      "count": 7888
+    },
+    {
+      "id": "635479556427",
+      "name": "Jakker til damer",
+      "parentId": null,
+      "count": 758
+    },
+    {
+      "id": "635909177675",
+      "name": "Jakker til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294988185774",
+      "name": "Jakkesæt og blazere til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "626025464139",
+      "name": "Jakkesæt til damer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "704209060220",
+      "name": "joggingbukser",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "608501694795",
+      "name": "Julepynt",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "678041747836",
+      "name": "Julesweater",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294961807534",
+      "name": "Kjoler til damer",
+      "parentId": null,
+      "count": 3128
+    },
+    {
+      "id": "670772330876",
+      "name": "Klar til studiestart",
+      "parentId": null,
+      "count": 3326
+    },
+    {
+      "id": "670773412220",
+      "name": "Klar til studiestart - Røde Kors Virum",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "295221035182",
+      "name": "Kommoder",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "668109537660",
+      "name": "Kontormøbler",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294960758958",
+      "name": "Kunstgenstande",
+      "parentId": null,
+      "count": 439
+    },
+    {
+      "id": "683600052604",
+      "name": "Køb 3 betal for 2",
+      "parentId": null,
+      "count": 6474
+    },
+    {
+      "id": "294960791726",
+      "name": "Køkkentilbehør",
+      "parentId": null,
+      "count": 1095
+    },
+    {
+      "id": "294960300206",
+      "name": "Lamper",
+      "parentId": null,
+      "count": 282
+    },
+    {
+      "id": "704209518972",
+      "name": "leggings",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "666163380604",
+      "name": "Lækre genbrugsfund til valentinsdag",
+      "parentId": null,
+      "count": 209
+    },
+    {
+      "id": "675244474748",
+      "name": "Malerier og plakater",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "295221199022",
+      "name": "Musik og film",
+      "parentId": null,
+      "count": 192
+    },
+    {
+      "id": "677218419068",
+      "name": "Mærkevarer i Vejle",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "635909964107",
+      "name": "Nederdele til damer",
+      "parentId": null,
+      "count": 1240
+    },
+    {
+      "id": "294960693422",
+      "name": "Pyntegenstande",
+      "parentId": null,
+      "count": 2238
+    },
+    {
+      "id": "666412155260",
+      "name": "Påske",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294970359982",
+      "name": "Reoler",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "631152279883",
+      "name": "Røde Kors Arden",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "685489226108",
+      "name": "Røde Kors Assens",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "701493805436",
+      "name": "Røde Kors Bagsværd",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "672598851964",
+      "name": "Røde Kors Bazar Vest",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "684399722876",
+      "name": "Røde Kors Birkerød",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "685782040956",
+      "name": "Røde Kors Butikker I Midtjylland",
+      "parentId": null,
+      "count": 2114
+    },
+    {
+      "id": "685782008188",
+      "name": "Røde Kors Butikker I Nordjylland",
+      "parentId": null,
+      "count": 848
+    },
+    {
+      "id": "685782565244",
+      "name": "Røde Kors Butikker I Nordsjælland",
+      "parentId": null,
+      "count": 2751
+    },
+    {
+      "id": "685782434172",
+      "name": "Røde Kors Butikker I Storkøbenhavn",
+      "parentId": null,
+      "count": 738
+    },
+    {
+      "id": "685782106492",
+      "name": "Røde Kors Butikker I Sydjylland / Region Syd",
+      "parentId": null,
+      "count": 1650
+    },
+    {
+      "id": "685782139260",
+      "name": "Røde Kors Butikker På Fyn",
+      "parentId": null,
+      "count": 697
+    },
+    {
+      "id": "685782335868",
+      "name": "Røde Kors Butikker På Sjælland Og Omegn",
+      "parentId": null,
+      "count": 912
+    },
+    {
+      "id": "605079470411",
+      "name": "Røde Kors Egå",
+      "parentId": null,
+      "count": 251
+    },
+    {
+      "id": "294972162222",
+      "name": "Røde Kors Esbjerg",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "674360164732",
+      "name": "Røde Kors Fredericia",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "676827300220",
+      "name": "Røde Kors Frederikssundsvej / Brønshøj",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "674580791676",
+      "name": "Røde Kors Fælledvej / København N",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "686131544444",
+      "name": "Røde Kors Genbrug x Boom Butik",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "679532462460",
+      "name": "Røde Kors Gl. Kongevej 135 / Frederiksberg",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "672598327676",
+      "name": "Røde Kors Glostrup",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "699855962492",
+      "name": "Røde Kors Glostrup Byggegenbrug",
+      "parentId": null,
+      "count": 220
+    },
+    {
+      "id": "604048523595",
+      "name": "Røde Kors Gundsø / Jyllingecentret",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "672598557052",
+      "name": "Røde Kors Haderslev",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "678116950396",
+      "name": "Røde Kors Hanstholm",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "680661778812",
+      "name": "Røde Kors Hinnerup",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "666437845372",
+      "name": "Røde Kors Hjallerup",
+      "parentId": null,
+      "count": 401
+    },
+    {
+      "id": "295751352494",
+      "name": "Røde Kors Holstebro",
+      "parentId": null,
+      "count": 732
+    },
+    {
+      "id": "612996022603",
+      "name": "Røde Kors Horsens",
+      "parentId": null,
+      "count": 473
+    },
+    {
+      "id": "675445014908",
+      "name": "Røde Kors Hurup Thy",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "681683517820",
+      "name": "Røde Kors Høje-Taastrup",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "681234006396",
+      "name": "Røde Kors Hørsholm",
+      "parentId": null,
+      "count": 390
+    },
+    {
+      "id": "677662622076",
+      "name": "Røde Kors Ishøj",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "669457940860",
+      "name": "Røde Kors Kolding",
+      "parentId": null,
+      "count": 619
+    },
+    {
+      "id": "672598753660",
+      "name": "Røde Kors Køge",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "678449054076",
+      "name": "Røde Kors Megastore Frederikssundsvej",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "668677734780",
+      "name": "Røde Kors Nakskov",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "676537106812",
+      "name": "Røde Kors Ndr Frihavnsgade / København Ø",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "675445178748",
+      "name": "Røde Kors Nykøbing Mors",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "618458415435",
+      "name": "Røde Kors Nykøbing Sj",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "612727030091",
+      "name": "Røde Kors Nærum",
+      "parentId": null,
+      "count": 1978
+    },
+    {
+      "id": "701919887740",
+      "name": "Røde Kors Næstved",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "677076795772",
+      "name": "Røde Kors Nørresundby",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "295532495022",
+      "name": "Røde Kors Odense - Bellinge",
+      "parentId": null,
+      "count": 430
+    },
+    {
+      "id": "677087707516",
+      "name": "Røde Kors Randers",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "670954684796",
+      "name": "Røde Kors Ringkøbing Byggegenbrug",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "702632231292",
+      "name": "Røde Kors Ringkøbing Storbutik",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "670834262396",
+      "name": "Røde Kors Roskilde",
+      "parentId": null,
+      "count": 283
+    },
+    {
+      "id": "677381767548",
+      "name": "Røde Kors Roskildevej / Valby",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "674360131964",
+      "name": "Røde Kors Rødovre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "626742821195",
+      "name": "Røde Kors Skanderborg",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294972227758",
+      "name": "Røde Kors Sorø",
+      "parentId": null,
+      "count": 233
+    },
+    {
+      "id": "678446432636",
+      "name": "Røde Kors Stenløse",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "704127697276",
+      "name": "Røde Kors Tarm",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "675444949372",
+      "name": "Røde Kors Thisted",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "616817688907",
+      "name": "Røde Kors Tuborgvej / København NV",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "675699491196",
+      "name": "Røde Kors Vejle",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "675445211516",
+      "name": "Røde Kors Viborg",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "628803109195",
+      "name": "Røde Kors Virum",
+      "parentId": null,
+      "count": 244
+    },
+    {
+      "id": "636953952587",
+      "name": "Røde Kors Værløse",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "623648112971",
+      "name": "Røde Kors Østbirk",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "684539838844",
+      "name": "Røde Kors Østerbro / Odense",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "633152209227",
+      "name": "Røde Kors Aabenraa",
+      "parentId": null,
+      "count": 684
+    },
+    {
+      "id": "670834557308",
+      "name": "Røde Kors Aalborg",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "667084095868",
+      "name": "Råstof",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294970294446",
+      "name": "Senge og madrasser",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "599729209675",
+      "name": "Shop i lokale butikker",
+      "parentId": null,
+      "count": 7888
+    },
+    {
+      "id": "635910029643",
+      "name": "Shorts til damer",
+      "parentId": null,
+      "count": 183
+    },
+    {
+      "id": "635910095179",
+      "name": "Shorts til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "680662434172",
+      "name": "Sidste chance til damer",
+      "parentId": null,
+      "count": 702
+    },
+    {
+      "id": "680662598012",
+      "name": "Sidste chance til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "295221067950",
+      "name": "Skabe",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294961905838",
+      "name": "Skjorter til damer",
+      "parentId": null,
+      "count": 636
+    },
+    {
+      "id": "294988349614",
+      "name": "Skjorter til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294961774766",
+      "name": "Sko og støvler til damer",
+      "parentId": null,
+      "count": 426
+    },
+    {
+      "id": "295082328238",
+      "name": "Sko og støvler til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "619863212363",
+      "name": "Smykker og ure til damer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "680614035836",
+      "name": "Smykker og ure til herrer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294970327214",
+      "name": "Sofaer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "682320200060",
+      "name": "Sommertøj",
+      "parentId": null,
+      "count": 4695
+    },
+    {
+      "id": "294960595118",
+      "name": "Spejle og rammer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "675714171260",
+      "name": "Spil",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294962036910",
+      "name": "Sportstøj til damer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294988382382",
+      "name": "Sportstøj til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294970261678",
+      "name": "Stole og skamler",
+      "parentId": null,
+      "count": 314
+    },
+    {
+      "id": "635970060619",
+      "name": "Striktrøjer til damer",
+      "parentId": null,
+      "count": 413
+    },
+    {
+      "id": "635970093387",
+      "name": "Striktrøjer til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "295598751918",
+      "name": "Studentertøj",
+      "parentId": null,
+      "count": 704
+    },
+    {
+      "id": "294961938606",
+      "name": "Sweatre og hættetrøjer til damer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294988415150",
+      "name": "Sweatre og hættetrøjer til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294961971374",
+      "name": "T-shirts til damer",
+      "parentId": null,
+      "count": 185
+    },
+    {
+      "id": "294988447918",
+      "name": "T-shirts til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "294962004142",
+      "name": "Toppe til damer",
+      "parentId": null,
+      "count": 311
+    },
+    {
+      "id": "635909865803",
+      "name": "Tunikaer til damer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "602337870155",
+      "name": "Tøj",
+      "parentId": null,
+      "count": 13269
+    },
+    {
+      "id": "601848676683",
+      "name": "Tøj til konfirmanden",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "685029818748",
+      "name": "Tøj til sommeraftener",
+      "parentId": null,
+      "count": 4695
+    },
+    {
+      "id": "670216978812",
+      "name": "Tøj til sommerens festivaler",
+      "parentId": null,
+      "count": 820
+    },
+    {
+      "id": "699741241724",
+      "name": "Udsalg",
+      "parentId": null,
+      "count": 4268
+    },
+    {
+      "id": "295221166254",
+      "name": "Udstyr og legetøj til børn",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "635909570891",
+      "name": "Veste til damer",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "635909800267",
+      "name": "Veste til herre",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "704208404860",
+      "name": "VIDDEBENENE BUKSER",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "704208011644",
+      "name": "vinterstølve",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "676854235516",
+      "name": "Vintertøj",
+      "parentId": null,
+      "count": 3596
+    },
+    {
+      "id": "704219283836",
+      "name": "ZARA",
+      "parentId": null,
+      "count": null
+    }
+  ]
+}

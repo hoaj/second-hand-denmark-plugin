@@ -1,0 +1,49 @@
+{
+  "task": "category-list",
+  "startPath": "/kategorier/",
+  "write": false,
+  "sockets": [
+    {
+      "host": "dab-ple-we-dab-wps.webpubsub.azure.com",
+      "path": "/client/hubs/Hub",
+      "pages": [
+        "/kategorier/"
+      ],
+      "sent": 0,
+      "received": 1,
+      "dropped": 0
+    }
+  ],
+  "operations": [
+    {
+      "operation": "GET /kategorier/",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.auktionshuset.dk",
+      "path": "/kategorier/",
+      "file": "GET-kategorier.shape.json",
+      "pages": [
+        "/kategorier/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /ajax/lot/servertime",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.auktionshuset.dk",
+      "path": "/ajax/lot/servertime",
+      "file": "GET-ajax-lot-servertime.shape.json",
+      "pages": [
+        "/kategorier/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

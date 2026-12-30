@@ -1,0 +1,917 @@
+{
+  "operation": "GET /recommerce/forsale/item/:id",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "www.dba.dk",
+  "method": "GET",
+  "path": "/recommerce/forsale/item/:id",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "accept-ranges": null,
+        "alt-svc": null,
+        "backend": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-type": "text/html",
+        "date": null,
+        "etag": null,
+        "link": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-dns-prefetch-control": null,
+        "x-frame-options": null,
+        "x-podium-hybrid-support": null,
+        "x-served-by": null,
+        "x-timer": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "script",
+            "attrs": [
+              "type"
+            ],
+            "type": "application/ld+json",
+            "json": {
+              "type": "record",
+              "values": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "record",
+                    "values": {
+                      "type": "union",
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "record",
+                          "values": {
+                            "type": "string"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "record",
+                      "values": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "tag": "body",
+            "classes": [
+              "warp-cloak"
+            ],
+            "children": [
+              {
+                "tag": "podium-layout",
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": [
+                      "slot"
+                    ],
+                    "children": [
+                      {
+                        "tag": "script",
+                        "id": ":id",
+                        "attrs": [
+                          "type"
+                        ],
+                        "type": "application/json",
+                        "json": {
+                          "type": "object",
+                          "fields": {
+                            "env": {
+                              "type": "string"
+                            },
+                            "logSessionId": {
+                              "type": "string"
+                            },
+                            "unleashFeatures": {
+                              "type": "object",
+                              "fields": {
+                                "killswitch": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableGamTestCampaign": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "disableAdvertisingConfigApi": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "killswitchPrebid": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "overrideAfsPubId": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableGlobalPrebidConfigs": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableBatchRequestSplit": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "afsForNonConsent": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableTop1Wallpaper": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enablePulseEventsForAds": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableRetailMedia": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableCloseAdFeature": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableMockPlacements": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableMsftAdapter": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableDeviceGeo": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableImpressionExpiry": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableSpaSlotRebuild": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableSponsoredProductCarousel": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                },
+                                "enableTcfConsentConfig": {
+                                  "type": "object",
+                                  "fields": {
+                                    "feature": {
+                                      "type": "string"
+                                    },
+                                    "id": {
+                                      "type": "string"
+                                    },
+                                    "abtest": {
+                                      "type": "boolean"
+                                    },
+                                    "enabled": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "amplitudeExperiments": {
+                              "type": "object",
+                              "fields": {
+                                "experiments": {
+                                  "type": "object",
+                                  "fields": {}
+                                },
+                                "payloads": {
+                                  "type": "object",
+                                  "fields": {}
+                                }
+                              }
+                            },
+                            "baseUrl": {
+                              "type": "string"
+                            },
+                            "config": {
+                              "type": "object",
+                              "fields": {
+                                "brand": {
+                                  "type": "string"
+                                },
+                                "deviceType": {
+                                  "type": "string"
+                                },
+                                "vertical": {
+                                  "type": "string"
+                                },
+                                "pageType": {
+                                  "type": "string"
+                                },
+                                "subvertical": {
+                                  "type": "null"
+                                },
+                                "adServer": {
+                                  "type": "object",
+                                  "fields": {
+                                    "afs": {
+                                      "type": "null"
+                                    },
+                                    "gam": {
+                                      "type": "object",
+                                      "fields": {
+                                        "networkId": {
+                                          "type": "string",
+                                          "format": "numeric"
+                                        },
+                                        "targeting": {
+                                          "type": "array",
+                                          "items": {
+                                            "type": "object",
+                                            "fields": {
+                                              "key": {
+                                                "type": "string"
+                                              },
+                                              "value": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "string"
+                                                }
+                                              }
+                                            }
+                                          }
+                                        },
+                                        "adUnitName": {
+                                          "type": "string"
+                                        },
+                                        "contentUrl": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    },
+                                    "prebid": {
+                                      "type": "object",
+                                      "fields": {
+                                        "targeting": {
+                                          "type": "array",
+                                          "items": {
+                                            "type": "object",
+                                            "fields": {
+                                              "key": {
+                                                "type": "string"
+                                              },
+                                              "value": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "string"
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "placements": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "object",
+                                    "fields": {
+                                      "adServer": {
+                                        "type": "object",
+                                        "fields": {
+                                          "type": {
+                                            "type": "string"
+                                          },
+                                          "config": {
+                                            "type": "object",
+                                            "fields": {
+                                              "path": {
+                                                "type": "string"
+                                              },
+                                              "mediaTypes": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "object",
+                                                  "fields": {
+                                                    "type": {
+                                                      "type": "string"
+                                                    },
+                                                    "width": {
+                                                      "type": "number"
+                                                    },
+                                                    "height": {
+                                                      "type": "number"
+                                                    },
+                                                    "sizeName": {
+                                                      "type": "string"
+                                                    }
+                                                  },
+                                                  "optional": [
+                                                    "height",
+                                                    "width"
+                                                  ]
+                                                }
+                                              },
+                                              "sizeMappings": {
+                                                "type": "array",
+                                                "items": {
+                                                  "type": "object",
+                                                  "fields": {
+                                                    "allow": {
+                                                      "type": "array",
+                                                      "items": {
+                                                        "type": "string"
+                                                      }
+                                                    },
+                                                    "sizes": {
+                                                      "type": "array",
+                                                      "items": {
+                                                        "type": "array",
+                                                        "items": {
+                                                          "type": "number"
+                                                        }
+                                                      }
+                                                    },
+                                                    "breakpoint": {
+                                                      "type": "array",
+                                                      "items": {
+                                                        "type": "number"
+                                                      }
+                                                    }
+                                                  }
+                                                }
+                                              }
+                                            },
+                                            "optional": [
+                                              "sizeMappings"
+                                            ]
+                                          }
+                                        }
+                                      },
+                                      "intermingle": {
+                                        "type": "object",
+                                        "fields": {
+                                          "grid": {
+                                            "type": "null"
+                                          },
+                                          "list": {
+                                            "type": "null"
+                                          }
+                                        }
+                                      },
+                                      "placementId": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  }
+                                },
+                                "consent": {
+                                  "type": "string"
+                                },
+                                "searchKey": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "locale": {
+                              "type": "string"
+                            },
+                            "searchParams": {
+                              "type": "object",
+                              "fields": {}
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "tag": "div",
+                        "id": "wallpaper-container"
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "banners",
+                          "page-container"
+                        ],
+                        "children": [
+                          {
+                            "tag": "advt-component",
+                            "attrs": [
+                              "placementid"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "id": ":id",
+                                "attrs": [
+                                  "slot"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "banners__wallpaper"
+                            ],
+                            "children": [
+                              {
+                                "tag": "advt-component",
+                                "attrs": [
+                                  "placementid"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "id": ":id",
+                                    "attrs": [
+                                      "slot"
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "banners__left"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "banners__skyscraper"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "advt-component",
+                                            "attrs": [
+                                              "placementid"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "id": ":id",
+                                                "attrs": [
+                                                  "slot"
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "id": "banner-top-container",
+                            "classes": [
+                              "banners__top"
+                            ],
+                            "children": [
+                              {
+                                "tag": "advt-component",
+                                "attrs": [
+                                  "placementid"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "id": ":id",
+                                    "attrs": [
+                                      "slot"
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "banners__right"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "banners__skyscraper"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "advt-component",
+                                            "attrs": [
+                                              "placementid"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "id": ":id",
+                                                "attrs": [
+                                                  "slot"
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "advt-dev-tool"
+                      },
+                      {
+                        "tag": "broadcast-podlet-isolated"
+                      },
+                      {
+                        "tag": "finn-footer"
+                      },
+                      {
+                        "tag": "span",
+                        "id": ":id",
+                        "children": [
+                          {
+                            "tag": "finn-topbar",
+                            "attrs": [
+                              "active-menu-item",
+                              "brand",
+                              "links",
+                              "locale",
+                              "messaging-unread-count",
+                              "profile-image-url",
+                              "sites",
+                              "translations"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "topbar-data-service",
+                        "attrs": [
+                          "api-url",
+                          "login-id",
+                          "spid-id"
+                        ]
+                      },
+                      {
+                        "tag": "browser-warning"
+                      },
+                      {
+                        "tag": "script",
+                        "id": "contact-button-data",
+                        "attrs": [
+                          "type"
+                        ],
+                        "type": "application/json",
+                        "json": {
+                          "type": "object",
+                          "fields": {
+                            "name": {
+                              "type": "string"
+                            },
+                            "url": {
+                              "type": "string"
+                            },
+                            "adId": {
+                              "type": "string",
+                              "format": "numeric"
+                            },
+                            "preview": {
+                              "type": "boolean"
+                            },
+                            "locale": {
+                              "type": "string"
+                            },
+                            "brand": {
+                              "type": "string"
+                            },
+                            "type": {
+                              "type": "string"
+                            },
+                            "segment": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "tag": "recommerce-recommendations-podlet-isolated"
+                      },
+                      {
+                        "tag": "recommerce-suggestions-podlet-isolated"
+                      }
+                    ],
+                    "many": true
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

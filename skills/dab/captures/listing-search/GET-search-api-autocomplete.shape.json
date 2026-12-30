@@ -1,0 +1,83 @@
+{
+  "operation": "GET /search/api/autocomplete",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": "www.auktionshuset.dk",
+  "method": "GET",
+  "path": "/search/api/autocomplete",
+  "request": {
+    "headers": {
+      "accept": "application/json, text/javascript, */*; q=0.01",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-requested-with": "XMLHttpRequest"
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "term": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "cache-control": null,
+        "content-type": "application/json",
+        "date": null,
+        "expires": null,
+        "x-azure-ref": null,
+        "x-cache": null,
+        "x-robots-tag": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "fields": {
+              "label": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              },
+              "typeLabel": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "image": {
+                "type": "union",
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "main": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

@@ -1,0 +1,20 @@
+{
+  "name": "second-hand-denmark",
+  "interface": {
+    "displayName": "second-hand-denmark"
+  },
+  "plugins": [
+    {
+      "name": "second-hand-denmark",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

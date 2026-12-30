@@ -1,0 +1,68 @@
+{
+  "operation": "POST /recommerce/forsale/search/podium-resource/advertising/api/metrics/placement-status",
+  "kind": "rest",
+  "effect": "write",
+  "resourceType": "fetch",
+  "host": "www.dba.dk",
+  "method": "POST",
+  "path": "/recommerce/forsale/search/podium-resource/advertising/api/metrics/placement-status",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "placementStatuses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "fields": {
+                "adServer": {
+                  "type": "string"
+                },
+                "placementId": {
+                  "type": "string"
+                },
+                "statuses": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "deviceType": {
+            "type": "string"
+          },
+          "pageType": {
+            "type": "string"
+          },
+          "vertical": {
+            "type": "string"
+          },
+          "subvertical": {
+            "type": "string"
+          },
+          "adServer": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "responses": [],
+  "seen": 1,
+  "aborted": 1
+}

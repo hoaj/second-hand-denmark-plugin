@@ -1,0 +1,112 @@
+{
+  "task": "listing-search",
+  "startPath": "/auction/",
+  "write": false,
+  "sockets": [
+    {
+      "host": "kvk-core-dk-prd-sc-webpubsub.webpubsub.azure.com",
+      "path": "/client/hubs/bidUpdates",
+      "pages": [
+        "/auction/",
+        "/auction/:id/"
+      ],
+      "sent": 64,
+      "received": 2,
+      "dropped": 0
+    }
+  ],
+  "operations": [
+    {
+      "operation": "GET /auction/",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.klaravik.dk",
+      "path": "/auction/",
+      "file": "GET-auction.shape.json",
+      "pages": [
+        "/auction/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /images/lottie-animations/hamburger-menu.json",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.klaravik.dk",
+      "path": "/images/lottie-animations/hamburger-menu.json",
+      "file": "GET-images-lottie-animations-hamburger-menu.json.shape.json",
+      "pages": [
+        "/auction/",
+        "/auction/:id/"
+      ],
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /notification/bid-update/negotiate",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.klaravik.dk",
+      "path": "/notification/bid-update/negotiate",
+      "file": "GET-notification-bid-update-negotiate.shape.json",
+      "pages": [
+        "/auction/",
+        "/auction/:id/"
+      ],
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /locales/da-DK/:id",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.klaravik.dk",
+      "path": "/locales/da-DK/:id",
+      "file": "GET-locales-da-DK-id.shape.json",
+      "pages": [
+        "/auction/",
+        "/auction/:id/"
+      ],
+      "seen": 12,
+      "aborted": 0
+    },
+    {
+      "operation": "HEAD /robots.txt",
+      "kind": "rest",
+      "effect": "read",
+      "method": "HEAD",
+      "host": "www.klaravik.dk",
+      "path": "/robots.txt",
+      "file": "HEAD-robots.txt.shape.json",
+      "pages": [
+        "/auction/",
+        "/auction/:id/"
+      ],
+      "seen": 20,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /auction/:id/",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.klaravik.dk",
+      "path": "/auction/:id/",
+      "file": "GET-auction-id.shape.json",
+      "pages": [
+        "/auction/:id/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

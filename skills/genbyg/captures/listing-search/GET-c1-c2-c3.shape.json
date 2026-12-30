@@ -1,0 +1,2233 @@
+{
+  "operation": "GET /:c1/:c2/:c3/",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "genbyg.dk",
+  "method": "GET",
+  "path": "/:c1/:c2/:c3/",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "accept-ranges": null,
+        "age": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-length": null,
+        "content-type": "text/html",
+        "date": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-varnish": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "basket-persist1",
+        "basket-persist2"
+      ],
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "script",
+            "attrs": [
+              "type"
+            ],
+            "type": "text/javascript",
+            "jsVars": {
+              "dataLayer": {
+                "type": "array"
+              }
+            }
+          },
+          {
+            "tag": "div",
+            "classes": [
+              "header__top",
+              "js-header-top",
+              "sticky"
+            ],
+            "children": [
+              {
+                "tag": "a",
+                "classes": [
+                  "header__top__logo"
+                ],
+                "attrs": [
+                  "href",
+                  "title"
+                ],
+                "children": [
+                  {
+                    "tag": "svg",
+                    "attrs": [
+                      "height",
+                      "width"
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": [
+                  "header__top__info",
+                  "hide-tablet-sm"
+                ],
+                "children": [
+                  {
+                    "tag": "span",
+                    "text": true,
+                    "many": true
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "hide-tablet-sm"
+                    ],
+                    "text": true
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": [
+                  "header__top__actions"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "hide-tablet-sm"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "js-toggle-element"
+                        ],
+                        "attrs": [
+                          "data-target"
+                        ],
+                        "text": true,
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": [
+                              "height",
+                              "width"
+                            ]
+                          },
+                          {
+                            "tag": "svg",
+                            "classes": [
+                              "angle"
+                            ],
+                            "attrs": [
+                              "height",
+                              "width"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "js-header-top-login"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "alert"
+                            ]
+                          },
+                          {
+                            "tag": "input",
+                            "id": "header-login-toggle",
+                            "classes": [
+                              "hide"
+                            ],
+                            "attrs": [
+                              "checked",
+                              "name",
+                              "type"
+                            ],
+                            "type": "radio"
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "box-padding"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "headline--small"
+                                ],
+                                "text": true
+                              },
+                              {
+                                "tag": "form",
+                                "classes": [
+                                  "js-login-form"
+                                ],
+                                "attrs": [
+                                  "action",
+                                  "autocomplete",
+                                  "data-formtype",
+                                  "method"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "label",
+                                    "classes": [
+                                      "required"
+                                    ],
+                                    "attrs": [
+                                      "for"
+                                    ],
+                                    "text": true,
+                                    "many": true
+                                  },
+                                  {
+                                    "tag": "input",
+                                    "id": "email",
+                                    "attrs": [
+                                      "name",
+                                      "placeholder",
+                                      "type",
+                                      "value"
+                                    ],
+                                    "type": "text"
+                                  },
+                                  {
+                                    "tag": "input",
+                                    "id": "password",
+                                    "attrs": [
+                                      "name",
+                                      "placeholder",
+                                      "type",
+                                      "value"
+                                    ],
+                                    "type": "password"
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "form-actions"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "label",
+                                        "attrs": [
+                                          "for"
+                                        ],
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "input",
+                                        "classes": [
+                                          "submit"
+                                        ],
+                                        "attrs": [
+                                          "type",
+                                          "value"
+                                        ],
+                                        "type": "submit"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "text": true
+                              },
+                              {
+                                "tag": "form",
+                                "classes": [
+                                  "js-login-forgot-form"
+                                ],
+                                "attrs": [
+                                  "action",
+                                  "autocomplete",
+                                  "data-formtype",
+                                  "method"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "label",
+                                    "classes": [
+                                      "required"
+                                    ],
+                                    "attrs": [
+                                      "for"
+                                    ],
+                                    "text": true
+                                  },
+                                  {
+                                    "tag": "input",
+                                    "id": "email-forgot",
+                                    "attrs": [
+                                      "name",
+                                      "placeholder",
+                                      "type",
+                                      "value"
+                                    ],
+                                    "type": "text"
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "form-actions"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "label",
+                                        "attrs": [
+                                          "for"
+                                        ],
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "input",
+                                        "classes": [
+                                          "submit"
+                                        ],
+                                        "attrs": [
+                                          "type",
+                                          "value"
+                                        ],
+                                        "type": "submit"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ],
+                            "many": true
+                          },
+                          {
+                            "tag": "input",
+                            "id": "header-forgot-toggle",
+                            "classes": [
+                              "hide"
+                            ],
+                            "attrs": [
+                              "name",
+                              "type"
+                            ],
+                            "type": "radio"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "js-header-top-menu"
+                        ],
+                        "children": [
+                          {
+                            "tag": "ul",
+                            "children": [
+                              {
+                                "tag": "li",
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": [
+                                      "href",
+                                      "target"
+                                    ],
+                                    "text": true
+                                  }
+                                ],
+                                "many": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "many": true
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "hide-tablet-sm-ab",
+                      "mobile-menu"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "js-toggle-element"
+                        ],
+                        "attrs": [
+                          "data-body-class",
+                          "data-target"
+                        ],
+                        "children": [
+                          {
+                            "tag": "span",
+                            "children": [
+                              {
+                                "tag": "span"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "js-mobile-top-menu",
+                          "js-overlay-scroll"
+                        ],
+                        "children": [
+                          {
+                            "tag": "ul",
+                            "children": [
+                              {
+                                "tag": "li",
+                                "many": true,
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "classes": [
+                                      "js-toggle-element"
+                                    ],
+                                    "attrs": [
+                                      "data-noscroll",
+                                      "data-target",
+                                      "href",
+                                      "target",
+                                      "title"
+                                    ],
+                                    "text": true,
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "classes": [
+                                          "plus-icon"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "ul",
+                                    "children": [
+                                      {
+                                        "tag": "li",
+                                        "many": true,
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": [
+                                              "href",
+                                              "target",
+                                              "title"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "label"
+                                                    ],
+                                                    "text": true
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "amount"
+                                                    ],
+                                                    "text": true
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "ul",
+                                            "children": [
+                                              {
+                                                "tag": "li",
+                                                "many": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": [
+                                                      "href",
+                                                      "target",
+                                                      "title"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "children": [
+                                                          {
+                                                            "tag": "span",
+                                                            "classes": [
+                                                              "label"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "a",
+                                    "attrs": [
+                                      "data-noscroll",
+                                      "data-target",
+                                      "href",
+                                      "target",
+                                      "title"
+                                    ],
+                                    "text": true
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "classes": [
+                                      "js-toggle-element"
+                                    ],
+                                    "attrs": [
+                                      "data-target"
+                                    ],
+                                    "text": true,
+                                    "children": [
+                                      {
+                                        "tag": "svg",
+                                        "attrs": [
+                                          "height",
+                                          "width"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "svg",
+                                        "classes": [
+                                          "angle"
+                                        ],
+                                        "attrs": [
+                                          "height",
+                                          "width"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "js-mobile-login"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "headline--small"
+                                        ],
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "form",
+                                        "classes": [
+                                          "js-login-form"
+                                        ],
+                                        "attrs": [
+                                          "action",
+                                          "autocomplete",
+                                          "method"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "label",
+                                            "classes": [
+                                              "required"
+                                            ],
+                                            "attrs": [
+                                              "for"
+                                            ],
+                                            "text": true,
+                                            "many": true
+                                          },
+                                          {
+                                            "tag": "input",
+                                            "id": "email-mobile",
+                                            "attrs": [
+                                              "name",
+                                              "placeholder",
+                                              "type",
+                                              "value"
+                                            ],
+                                            "type": "text"
+                                          },
+                                          {
+                                            "tag": "input",
+                                            "id": "password-mobile",
+                                            "attrs": [
+                                              "name",
+                                              "placeholder",
+                                              "type",
+                                              "value"
+                                            ],
+                                            "type": "password"
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "form-actions"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "input",
+                                                "classes": [
+                                                  "submit"
+                                                ],
+                                                "attrs": [
+                                                  "type",
+                                                  "value"
+                                                ],
+                                                "type": "submit"
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "ul",
+                                    "classes": [
+                                      "js-mobile-about"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "li",
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": [
+                                              "href",
+                                              "target",
+                                              "title"
+                                            ],
+                                            "text": true
+                                          }
+                                        ],
+                                        "many": true
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ],
+                            "many": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "hide-tablet-sm-ab"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "header__baskets"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "header__baskets__item",
+                              "js-toggle-element"
+                            ],
+                            "attrs": [
+                              "data-body-class",
+                              "data-target",
+                              "title"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "tooltip",
+                                      "tooltip--bottom",
+                                      "tooltip--reserve-alert"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "svg",
+                                        "attrs": [
+                                          "height",
+                                          "width"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "attrs": [
+                                          "data-quantity-for"
+                                        ],
+                                        "text": true,
+                                        "many": true
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "classes": [
+                                          "tooltip__item"
+                                        ],
+                                        "text": true
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "svg",
+                                    "attrs": [
+                                      "height",
+                                      "width"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "span",
+                                    "attrs": [
+                                      "data-quantity-for"
+                                    ],
+                                    "text": true,
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": [
+                                          "data-price-for"
+                                        ],
+                                        "text": true
+                                      }
+                                    ],
+                                    "many": true
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "js-overlay-scroll"
+                                ],
+                                "attrs": [
+                                  "data-cart-small-for"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "box-padding"
+                                    ],
+                                    "text": true
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": [
+                                      "data-cart-small-for"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "box-padding"
+                                        ],
+                                        "text": true
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ],
+                            "many": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": [
+              "header__nav",
+              "hide-tablet-sm",
+              "js-header-nav",
+              "sticky"
+            ],
+            "attrs": [
+              "data-activetab",
+              "data-megaitem"
+            ],
+            "children": [
+              {
+                "tag": "nav",
+                "classes": [
+                  "header__nav__menu"
+                ],
+                "children": [
+                  {
+                    "tag": "ul",
+                    "classes": [
+                      "header__nav__menu__main"
+                    ],
+                    "children": [
+                      {
+                        "tag": "li",
+                        "children": [
+                          {
+                            "tag": "a",
+                            "classes": [
+                              "js-toggle-element"
+                            ],
+                            "attrs": [
+                              "data-target",
+                              "href",
+                              "target"
+                            ],
+                            "text": true
+                          },
+                          {
+                            "tag": "ul",
+                            "classes": [
+                              "submenu-:id"
+                            ],
+                            "children": [
+                              {
+                                "tag": "li",
+                                "many": true,
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": [
+                                      "href",
+                                      "target"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "classes": [
+                                              "label"
+                                            ],
+                                            "text": true
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "classes": [
+                                              "amount"
+                                            ],
+                                            "text": true
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "ul",
+                                    "children": [
+                                      {
+                                        "tag": "li",
+                                        "many": true,
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": [
+                                              "href",
+                                              "target"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "label"
+                                                    ],
+                                                    "text": true
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "amount"
+                                                    ],
+                                                    "text": true
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": [
+                              "data-target",
+                              "href",
+                              "target"
+                            ],
+                            "text": true
+                          }
+                        ],
+                        "many": true
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "js-tooltip-menu-scroll",
+                      "tooltip",
+                      "tooltip--menu-scroll"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "more-items-tablet"
+                        ],
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": [
+                              "height",
+                              "width"
+                            ]
+                          },
+                          {
+                            "tag": "span",
+                            "classes": [
+                              "tooltip__item",
+                              "tooltip__item--large"
+                            ],
+                            "text": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "more-items-desktop"
+                    ],
+                    "children": [
+                      {
+                        "tag": "span",
+                        "many": true
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "classes": [
+                      "menu-additional"
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": [
+                  "header__baskets"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "header__baskets__item",
+                      "js-toggle-element"
+                    ],
+                    "attrs": [
+                      "data-body-class",
+                      "data-target",
+                      "title"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "children": [
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "tooltip",
+                              "tooltip--bottom",
+                              "tooltip--reserve-alert"
+                            ],
+                            "children": [
+                              {
+                                "tag": "svg",
+                                "attrs": [
+                                  "height",
+                                  "width"
+                                ]
+                              },
+                              {
+                                "tag": "span",
+                                "attrs": [
+                                  "data-quantity-for"
+                                ],
+                                "text": true,
+                                "many": true
+                              },
+                              {
+                                "tag": "span",
+                                "classes": [
+                                  "tooltip__item"
+                                ],
+                                "text": true
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "svg",
+                            "attrs": [
+                              "height",
+                              "width"
+                            ]
+                          },
+                          {
+                            "tag": "span",
+                            "attrs": [
+                              "data-quantity-for"
+                            ],
+                            "text": true,
+                            "children": [
+                              {
+                                "tag": "span",
+                                "attrs": [
+                                  "data-price-for"
+                                ],
+                                "text": true
+                              }
+                            ],
+                            "many": true
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "js-overlay-scroll"
+                        ],
+                        "attrs": [
+                          "data-cart-small-for"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "box-padding"
+                            ],
+                            "text": true
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": [
+                              "data-cart-small-for"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "box-padding"
+                                ],
+                                "text": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ],
+                    "many": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": [
+              "header__search",
+              "js-header-search",
+              "sticky"
+            ],
+            "children": [
+              {
+                "tag": "form",
+                "attrs": [
+                  "action",
+                  "autocomplete",
+                  "data-autocomplete",
+                  "method",
+                  "novalidate"
+                ],
+                "children": [
+                  {
+                    "tag": "input",
+                    "classes": [
+                      "header__search__input"
+                    ],
+                    "attrs": [
+                      "name",
+                      "required",
+                      "type"
+                    ],
+                    "type": "text"
+                  },
+                  {
+                    "tag": "div",
+                    "children": [
+                      {
+                        "tag": "svg",
+                        "attrs": [
+                          "height",
+                          "width"
+                        ]
+                      },
+                      {
+                        "tag": "span",
+                        "classes": [
+                          "shine"
+                        ],
+                        "text": true,
+                        "many": true
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "span",
+                    "classes": [
+                      "header__search__delete",
+                      "js-search-delete"
+                    ],
+                    "text": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": [
+              "js-overlay-scroll",
+              "js-search-dropdown"
+            ]
+          },
+          {
+            "tag": "header",
+            "classes": [
+              "page-header"
+            ],
+            "children": [
+              {
+                "tag": "div",
+                "classes": [
+                  "container"
+                ],
+                "children": [
+                  {
+                    "tag": "ul",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": [
+                              "height",
+                              "width"
+                            ]
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": [
+                              "href"
+                            ],
+                            "text": true
+                          }
+                        ],
+                        "many": true
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "page-header__title"
+                    ],
+                    "children": [
+                      {
+                        "tag": "h1",
+                        "text": true
+                      },
+                      {
+                        "tag": "span",
+                        "classes": [
+                          "hide-mobile"
+                        ],
+                        "text": true
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "page-header__desc"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": [
+              "main",
+              "main--hide-overflow"
+            ],
+            "children": [
+              {
+                "tag": "div",
+                "classes": [
+                  "container",
+                  "container--main-flex",
+                  "contains-leftmenu"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "js-toggle-element",
+                      "left-menu__trigger"
+                    ],
+                    "attrs": [
+                      "data-target"
+                    ],
+                    "children": [
+                      {
+                        "tag": "span",
+                        "text": true,
+                        "children": [
+                          {
+                            "tag": "span"
+                          }
+                        ],
+                        "many": true
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "nav",
+                    "classes": [
+                      "js-collapsed-left-menu",
+                      "left-menu"
+                    ],
+                    "children": [
+                      {
+                        "tag": "span",
+                        "classes": [
+                          "left-menu__headline"
+                        ],
+                        "text": true
+                      },
+                      {
+                        "tag": "ul",
+                        "children": [
+                          {
+                            "tag": "li",
+                            "children": [
+                              {
+                                "tag": "input",
+                                "id": "leftmenu-:id",
+                                "attrs": [
+                                  "checked",
+                                  "name",
+                                  "type",
+                                  "value"
+                                ],
+                                "type": "checkbox"
+                              },
+                              {
+                                "tag": "label",
+                                "classes": [
+                                  "first-level"
+                                ],
+                                "attrs": [
+                                  "for"
+                                ]
+                              },
+                              {
+                                "tag": "a",
+                                "classes": [
+                                  "page-active"
+                                ],
+                                "attrs": [
+                                  "href",
+                                  "target"
+                                ],
+                                "text": true,
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "text": true
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "ul",
+                                "children": [
+                                  {
+                                    "tag": "li",
+                                    "many": true,
+                                    "children": [
+                                      {
+                                        "tag": "input",
+                                        "id": "leftmenu-:id",
+                                        "attrs": [
+                                          "name",
+                                          "type",
+                                          "value"
+                                        ],
+                                        "type": "checkbox"
+                                      },
+                                      {
+                                        "tag": "label",
+                                        "attrs": [
+                                          "for"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "attrs": [
+                                          "href",
+                                          "target"
+                                        ],
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "ul",
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "many": true,
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": [
+                                                  "href",
+                                                  "target"
+                                                ],
+                                                "text": true
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "classes": [
+                                          "page-active"
+                                        ],
+                                        "attrs": [
+                                          "href",
+                                          "target"
+                                        ],
+                                        "text": true
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "a",
+                                "attrs": [
+                                  "href",
+                                  "target"
+                                ],
+                                "text": true,
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "text": true
+                                  }
+                                ]
+                              }
+                            ],
+                            "many": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "main__content"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "filters__trigger",
+                          "js-toggle-element"
+                        ],
+                        "attrs": [
+                          "data-target"
+                        ],
+                        "children": [
+                          {
+                            "tag": "span",
+                            "classes": [
+                              "filters__trigger__text"
+                            ],
+                            "text": true
+                          },
+                          {
+                            "tag": "span",
+                            "text": true,
+                            "children": [
+                              {
+                                "tag": "span"
+                              }
+                            ],
+                            "many": true
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "filters",
+                          "js-collapsed-filters"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "filters__top"
+                            ],
+                            "children": [
+                              {
+                                "tag": "span",
+                                "classes": [
+                                  "filters__top__type"
+                                ],
+                                "text": true
+                              },
+                              {
+                                "tag": "span",
+                                "classes": [
+                                  "filters__top__actions"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "classes": [
+                                      "js-filters-reset"
+                                    ],
+                                    "text": true
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "filters__options",
+                              "js-filters-options",
+                              "overflow-hide"
+                            ],
+                            "children": [
+                              {
+                                "tag": "form",
+                                "classes": [
+                                  "js-filters-options-form"
+                                ],
+                                "attrs": [
+                                  "action",
+                                  "autocomplete",
+                                  "data-container",
+                                  "data-resetsessionurl",
+                                  "data-reseturl",
+                                  "method"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "filters__options__item",
+                                      "js-filters-options-item"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "label",
+                                        "classes": [
+                                          "input-label",
+                                          "optional"
+                                        ],
+                                        "attrs": [
+                                          "for"
+                                        ],
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "input",
+                                        "id": "width",
+                                        "attrs": [
+                                          "name",
+                                          "type",
+                                          "value"
+                                        ],
+                                        "type": "text"
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "classes": [
+                                          "filter-unit"
+                                        ],
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "input",
+                                        "id": "height",
+                                        "attrs": [
+                                          "name",
+                                          "type",
+                                          "value"
+                                        ],
+                                        "type": "text"
+                                      },
+                                      {
+                                        "tag": "input",
+                                        "id": "thickness",
+                                        "attrs": [
+                                          "name",
+                                          "type",
+                                          "value"
+                                        ],
+                                        "type": "text"
+                                      },
+                                      {
+                                        "tag": "label",
+                                        "classes": [
+                                          "optional",
+                                          "radio-label"
+                                        ],
+                                        "attrs": [
+                                          "for"
+                                        ],
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "radio-wrapper"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "input",
+                                            "id": "hangingType-1",
+                                            "attrs": [
+                                              "name",
+                                              "type",
+                                              "value"
+                                            ],
+                                            "type": "radio"
+                                          },
+                                          {
+                                            "tag": "label",
+                                            "attrs": [
+                                              "for"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "text": true
+                                              }
+                                            ],
+                                            "many": true
+                                          },
+                                          {
+                                            "tag": "input",
+                                            "id": "hangingType-3",
+                                            "attrs": [
+                                              "name",
+                                              "type",
+                                              "value"
+                                            ],
+                                            "type": "radio"
+                                          },
+                                          {
+                                            "tag": "input",
+                                            "id": "hangingType-2",
+                                            "attrs": [
+                                              "name",
+                                              "type",
+                                              "value"
+                                            ],
+                                            "type": "radio"
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "label",
+                                        "attrs": [
+                                          "for"
+                                        ],
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "select-wrapper"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "select",
+                                            "id": "sorting",
+                                            "attrs": [
+                                              "name"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "option",
+                                                "attrs": [
+                                                  "selected",
+                                                  "value"
+                                                ],
+                                                "text": true,
+                                                "many": true
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ],
+                                    "many": true
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "filters__expand",
+                              "js-filters-expand"
+                            ],
+                            "attrs": [
+                              "data-target"
+                            ],
+                            "children": [
+                              {
+                                "tag": "span",
+                                "classes": [
+                                  "filters__expand__text"
+                                ],
+                                "text": true,
+                                "many": true
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "js-dynamic-content",
+                          "loader-wrap"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "js-product-loader-prev",
+                              "product-loader",
+                              "product-loader--prev"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "js-loader",
+                                  "loader"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "loader__content"
+                                    ],
+                                    "text": true,
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "loader__icon"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "js-product-trigger-prev",
+                              "product-loader-trigger"
+                            ],
+                            "text": true
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "js-filtered-results",
+                              "js-product-container",
+                              "product-list"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "js-product-trigger-next",
+                              "product-loader-trigger"
+                            ],
+                            "text": true
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "js-product-loader-next",
+                              "product-loader",
+                              "product-loader--next"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "js-loader",
+                                  "loader"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "loader__content"
+                                    ],
+                                    "text": true,
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "loader__icon"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "pagination"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "js-to-top",
+                              "pagination__to-top"
+                            ],
+                            "children": [
+                              {
+                                "tag": "svg",
+                                "attrs": [
+                                  "height",
+                                  "width"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "js-dynamic-productagent"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": [
+              "container",
+              "sub-main-content"
+            ],
+            "children": [
+              {
+                "tag": "div",
+                "classes": [
+                  "sub-main-head"
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": [
+                  "sub-main-description"
+                ],
+                "children": [
+                  {
+                    "tag": "h1",
+                    "children": [
+                      {
+                        "tag": "strong",
+                        "text": true
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "p",
+                    "text": true,
+                    "children": [
+                      {
+                        "tag": "span",
+                        "text": true,
+                        "many": true
+                      },
+                      {
+                        "tag": "em",
+                        "children": [
+                          {
+                            "tag": "span",
+                            "children": [
+                              {
+                                "tag": "a",
+                                "attrs": [
+                                  "href"
+                                ],
+                                "text": true
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "strong",
+                        "text": true,
+                        "children": [
+                          {
+                            "tag": "a",
+                            "attrs": [
+                              "href"
+                            ],
+                            "text": true
+                          }
+                        ]
+                      }
+                    ],
+                    "many": true
+                  },
+                  {
+                    "tag": "h2",
+                    "children": [
+                      {
+                        "tag": "strong",
+                        "text": true,
+                        "children": [
+                          {
+                            "tag": "br"
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "span"
+                      }
+                    ],
+                    "many": true
+                  },
+                  {
+                    "tag": "h2",
+                    "classes": [
+                      "entry-title"
+                    ],
+                    "text": true
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "input",
+            "classes": [
+              "js-active-campaign"
+            ],
+            "attrs": [
+              "data-rest",
+              "type"
+            ],
+            "type": "hidden"
+          },
+          {
+            "tag": "footer",
+            "classes": [
+              "footer"
+            ],
+            "children": [
+              {
+                "tag": "div",
+                "classes": [
+                  "footer__top"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "container"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "footer__top__item"
+                        ],
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": [
+                              "height",
+                              "width"
+                            ]
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": [
+                              "href"
+                            ],
+                            "text": true,
+                            "children": [
+                              {
+                                "tag": "span",
+                                "text": true
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "a",
+                            "classes": [
+                              "bold-stack"
+                            ],
+                            "attrs": [
+                              "href"
+                            ],
+                            "text": true
+                          },
+                          {
+                            "tag": "span",
+                            "children": [
+                              {
+                                "tag": "span",
+                                "classes": [
+                                  "bold-stack",
+                                  "dash-after"
+                                ],
+                                "text": true
+                              },
+                              {
+                                "tag": "span",
+                                "classes": [
+                                  "comma-after"
+                                ],
+                                "text": true
+                              },
+                              {
+                                "tag": "span",
+                                "text": true
+                              },
+                              {
+                                "tag": "span",
+                                "classes": [
+                                  "bold-stack"
+                                ],
+                                "text": true
+                              }
+                            ]
+                          }
+                        ],
+                        "many": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "classes": [
+                  "footer__content"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "container"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "footer__content__column"
+                        ],
+                        "children": [
+                          {
+                            "tag": "h2",
+                            "text": true
+                          },
+                          {
+                            "tag": "p",
+                            "text": true,
+                            "children": [
+                              {
+                                "tag": "br"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": [
+                              "href",
+                              "rel",
+                              "target",
+                              "title"
+                            ],
+                            "text": true
+                          },
+                          {
+                            "tag": "div",
+                            "children": [
+                              {
+                                "tag": "a",
+                                "classes": [
+                                  "facebook"
+                                ],
+                                "attrs": [
+                                  "href",
+                                  "target",
+                                  "title"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "svg",
+                                    "attrs": [
+                                      "height",
+                                      "width"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "a",
+                                "classes": [
+                                  "instagram"
+                                ],
+                                "attrs": [
+                                  "href",
+                                  "target",
+                                  "title"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "svg",
+                                    "attrs": [
+                                      "height",
+                                      "width"
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "form",
+                            "id": "subForm",
+                            "attrs": [
+                              "action",
+                              "method"
+                            ],
+                            "children": [
+                              {
+                                "tag": "input",
+                                "id": "fieldEmail",
+                                "attrs": [
+                                  "name",
+                                  "placeholder",
+                                  "type"
+                                ],
+                                "type": "text"
+                              },
+                              {
+                                "tag": "input",
+                                "attrs": [
+                                  "name",
+                                  "type",
+                                  "value"
+                                ],
+                                "type": "submit"
+                              }
+                            ]
+                          }
+                        ],
+                        "many": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "nav",
+                "classes": [
+                  "footer__bottom"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "container"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "js-toggle-element"
+                        ],
+                        "attrs": [
+                          "data-target"
+                        ],
+                        "text": true,
+                        "children": [
+                          {
+                            "tag": "span",
+                            "children": [
+                              {
+                                "tag": "span"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "ul",
+                        "classes": [
+                          "footer__bottom__menu",
+                          "js-footer-menu"
+                        ],
+                        "children": [
+                          {
+                            "tag": "li",
+                            "children": [
+                              {
+                                "tag": "a",
+                                "attrs": [
+                                  "href",
+                                  "target"
+                                ],
+                                "text": true
+                              }
+                            ],
+                            "many": true
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "children": [
+                          {
+                            "tag": "img",
+                            "classes": [
+                              "js-lazy-load"
+                            ],
+                            "attrs": [
+                              "data-src",
+                              "height"
+                            ],
+                            "many": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

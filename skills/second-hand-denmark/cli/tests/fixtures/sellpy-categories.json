@@ -1,0 +1,389 @@
+{
+  "site": "sellpy",
+  "categories": [
+    {
+      "id": "Ting > Indretning > Tekstiler",
+      "name": "Tekstiler",
+      "parentId": "Ting > Indretning",
+      "count": 67363
+    },
+    {
+      "id": "Ting > Indretning > Dekorationer",
+      "name": "Dekorationer",
+      "parentId": "Ting > Indretning",
+      "count": 16996
+    },
+    {
+      "id": "Ting > Indretning > Vægdekorationer",
+      "name": "Vægdekorationer",
+      "parentId": "Ting > Indretning",
+      "count": 7633
+    },
+    {
+      "id": "Ting > Indretning > Lys & Lysestager",
+      "name": "Lys & Lysestager",
+      "parentId": "Ting > Indretning",
+      "count": 7157
+    },
+    {
+      "id": "Ting > Indretning > Belysning",
+      "name": "Belysning",
+      "parentId": "Ting > Indretning",
+      "count": 6948
+    },
+    {
+      "id": "Ting > Indretning > Vaser & Krukker",
+      "name": "Vaser & Krukker",
+      "parentId": "Ting > Indretning",
+      "count": 4847
+    },
+    {
+      "id": "Ting > Indretning > Møbler",
+      "name": "Møbler",
+      "parentId": "Ting > Indretning",
+      "count": 2153
+    },
+    {
+      "id": "Ting > Indretning",
+      "name": "Indretning",
+      "parentId": "Ting",
+      "count": 113097
+    },
+    {
+      "id": "Ting > Husholdning",
+      "name": "Husholdning",
+      "parentId": "Ting",
+      "count": 101320
+    },
+    {
+      "id": "Ting > Medie & Spil",
+      "name": "Medie & Spil",
+      "parentId": "Ting",
+      "count": 92023
+    },
+    {
+      "id": "Ting > Børneartikler & Legetøj",
+      "name": "Børneartikler & Legetøj",
+      "parentId": "Ting",
+      "count": 84235
+    },
+    {
+      "id": "Ting > Fritid",
+      "name": "Fritid",
+      "parentId": "Ting",
+      "count": 58865
+    },
+    {
+      "id": "Ting > Hjemmeelektronik",
+      "name": "Hjemmeelektronik",
+      "parentId": "Ting",
+      "count": 17774
+    },
+    {
+      "id": "Ting > Sko",
+      "name": "Sko",
+      "parentId": "Ting",
+      "count": 2176
+    },
+    {
+      "id": "Ting > Tøj",
+      "name": "Tøj",
+      "parentId": "Ting",
+      "count": 144
+    },
+    {
+      "id": "Ting > Børneartikler & Legetøj > Legetøj",
+      "name": "Legetøj",
+      "parentId": "Ting > Børneartikler & Legetøj",
+      "count": 43312
+    },
+    {
+      "id": "Ting > Børneartikler & Legetøj > Baby",
+      "name": "Baby",
+      "parentId": "Ting > Børneartikler & Legetøj",
+      "count": 25149
+    },
+    {
+      "id": "Ting > Børneartikler & Legetøj > Barnevogne og transport",
+      "name": "Barnevogne og transport",
+      "parentId": "Ting > Børneartikler & Legetøj",
+      "count": 5947
+    },
+    {
+      "id": "Ting > Børneartikler & Legetøj > Aktivitetslegetøj",
+      "name": "Aktivitetslegetøj",
+      "parentId": "Ting > Børneartikler & Legetøj",
+      "count": 4439
+    },
+    {
+      "id": "Ting > Børneartikler & Legetøj > Madtilbehør",
+      "name": "Madtilbehør",
+      "parentId": "Ting > Børneartikler & Legetøj",
+      "count": 2485
+    },
+    {
+      "id": "Ting > Børneartikler & Legetøj > Graviditet",
+      "name": "Graviditet",
+      "parentId": "Ting > Børneartikler & Legetøj",
+      "count": 2182
+    },
+    {
+      "id": "Ting > Børneartikler & Legetøj > Øvrigt",
+      "name": "Øvrigt",
+      "parentId": "Ting > Børneartikler & Legetøj",
+      "count": 721
+    },
+    {
+      "id": "Kvinder > Tøj",
+      "name": "Tøj",
+      "parentId": "Kvinder",
+      "count": 7861817
+    },
+    {
+      "id": "Kvinder > Accessories",
+      "name": "Accessories",
+      "parentId": "Kvinder",
+      "count": 977961
+    },
+    {
+      "id": "Kvinder > Sko",
+      "name": "Sko",
+      "parentId": "Kvinder",
+      "count": 913957
+    },
+    {
+      "id": "Mænd > Tøj",
+      "name": "Tøj",
+      "parentId": "Mænd",
+      "count": 1044775
+    },
+    {
+      "id": "Mænd > Accessories",
+      "name": "Accessories",
+      "parentId": "Mænd",
+      "count": 286040
+    },
+    {
+      "id": "Mænd > Sko",
+      "name": "Sko",
+      "parentId": "Mænd",
+      "count": 129156
+    },
+    {
+      "id": "Børn > Tøj",
+      "name": "Tøj",
+      "parentId": "Børn",
+      "count": 1238008
+    },
+    {
+      "id": "Børn > Sko",
+      "name": "Sko",
+      "parentId": "Børn",
+      "count": 114801
+    },
+    {
+      "id": "Børn > Accessories",
+      "name": "Accessories",
+      "parentId": "Børn",
+      "count": 67964
+    },
+    {
+      "id": "Børn > Accessoarer",
+      "name": "Accessoarer",
+      "parentId": "Børn",
+      "count": 2345
+    },
+    {
+      "id": "Ting > Hjemmeelektronik > Lyd & Billede",
+      "name": "Lyd & Billede",
+      "parentId": "Ting > Hjemmeelektronik",
+      "count": 5757
+    },
+    {
+      "id": "Ting > Hjemmeelektronik > Computere & Tilbehør",
+      "name": "Computere & Tilbehør",
+      "parentId": "Ting > Hjemmeelektronik",
+      "count": 3609
+    },
+    {
+      "id": "Ting > Hjemmeelektronik > Mobil & Wearables",
+      "name": "Mobil & Wearables",
+      "parentId": "Ting > Hjemmeelektronik",
+      "count": 2927
+    },
+    {
+      "id": "Ting > Hjemmeelektronik > Øvrigt",
+      "name": "Øvrigt",
+      "parentId": "Ting > Hjemmeelektronik",
+      "count": 2115
+    },
+    {
+      "id": "Ting > Hjemmeelektronik > Kabler",
+      "name": "Kabler",
+      "parentId": "Ting > Hjemmeelektronik",
+      "count": 1925
+    },
+    {
+      "id": "Ting > Hjemmeelektronik > Tablets",
+      "name": "Tablets",
+      "parentId": "Ting > Hjemmeelektronik",
+      "count": 902
+    },
+    {
+      "id": "Ting > Hjemmeelektronik > Netværk",
+      "name": "Netværk",
+      "parentId": "Ting > Hjemmeelektronik",
+      "count": 539
+    },
+    {
+      "id": "Ting > Medie & Spil > Bøger & Magasiner",
+      "name": "Bøger & Magasiner",
+      "parentId": "Ting > Medie & Spil",
+      "count": 68570
+    },
+    {
+      "id": "Ting > Medie & Spil > Spil",
+      "name": "Spil",
+      "parentId": "Ting > Medie & Spil",
+      "count": 14980
+    },
+    {
+      "id": "Ting > Medie & Spil > Konsol- & Computerspil",
+      "name": "Konsol- & Computerspil",
+      "parentId": "Ting > Medie & Spil",
+      "count": 3358
+    },
+    {
+      "id": "Ting > Medie & Spil > Musik",
+      "name": "Musik",
+      "parentId": "Ting > Medie & Spil",
+      "count": 3149
+    },
+    {
+      "id": "Ting > Medie & Spil > Film",
+      "name": "Film",
+      "parentId": "Ting > Medie & Spil",
+      "count": 1966
+    },
+    {
+      "id": "Ting > Husholdning > Køkken",
+      "name": "Køkken",
+      "parentId": "Ting > Husholdning",
+      "count": 37148
+    },
+    {
+      "id": "Ting > Husholdning > Opbevaring",
+      "name": "Opbevaring",
+      "parentId": "Ting > Husholdning",
+      "count": 13131
+    },
+    {
+      "id": "Ting > Husholdning > Badeværelse",
+      "name": "Badeværelse",
+      "parentId": "Ting > Husholdning",
+      "count": 12787
+    },
+    {
+      "id": "Ting > Husholdning > Porcelæn",
+      "name": "Porcelæn",
+      "parentId": "Ting > Husholdning",
+      "count": 9713
+    },
+    {
+      "id": "Ting > Husholdning > Kopper & Glas",
+      "name": "Kopper & Glas",
+      "parentId": "Ting > Husholdning",
+      "count": 8495
+    },
+    {
+      "id": "Ting > Husholdning > Øvrigt",
+      "name": "Øvrigt",
+      "parentId": "Ting > Husholdning",
+      "count": 7597
+    },
+    {
+      "id": "Ting > Husholdning > Kontor",
+      "name": "Kontor",
+      "parentId": "Ting > Husholdning",
+      "count": 4993
+    },
+    {
+      "id": "Ting > Husholdning > Rengøring & Tøjpleje",
+      "name": "Rengøring & Tøjpleje",
+      "parentId": "Ting > Husholdning",
+      "count": 2564
+    },
+    {
+      "id": "Ting > Husholdning > Bestik",
+      "name": "Bestik",
+      "parentId": "Ting > Husholdning",
+      "count": 2515
+    },
+    {
+      "id": "Ting > Husholdning > Have",
+      "name": "Have",
+      "parentId": "Ting > Husholdning",
+      "count": 2377
+    },
+    {
+      "id": "Ting > Fritid > Hobby",
+      "name": "Hobby",
+      "parentId": "Ting > Fritid",
+      "count": 15228
+    },
+    {
+      "id": "Ting > Fritid > Sport",
+      "name": "Sport",
+      "parentId": "Ting > Fritid",
+      "count": 12782
+    },
+    {
+      "id": "Ting > Fritid > Husdyr",
+      "name": "Husdyr",
+      "parentId": "Ting > Fritid",
+      "count": 9312
+    },
+    {
+      "id": "Ting > Fritid > Byggeri og Værktøj",
+      "name": "Byggeri og Værktøj",
+      "parentId": "Ting > Fritid",
+      "count": 4355
+    },
+    {
+      "id": "Ting > Fritid > Friluftsliv",
+      "name": "Friluftsliv",
+      "parentId": "Ting > Fritid",
+      "count": 3988
+    },
+    {
+      "id": "Ting > Fritid > Samlerobjekter",
+      "name": "Samlerobjekter",
+      "parentId": "Ting > Fritid",
+      "count": 3666
+    },
+    {
+      "id": "Ting > Fritid > Foto & Video",
+      "name": "Foto & Video",
+      "parentId": "Ting > Fritid",
+      "count": 3065
+    },
+    {
+      "id": "Ting > Fritid > Køretøj",
+      "name": "Køretøj",
+      "parentId": "Ting > Fritid",
+      "count": 2987
+    },
+    {
+      "id": "Ting > Fritid > Svømning & Dykning",
+      "name": "Svømning & Dykning",
+      "parentId": "Ting > Fritid",
+      "count": 2927
+    },
+    {
+      "id": "Ting > Fritid > Øvrigt",
+      "name": "Øvrigt",
+      "parentId": "Ting > Fritid",
+      "count": 555
+    }
+  ]
+}

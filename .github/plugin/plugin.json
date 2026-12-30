@@ -1,0 +1,27 @@
+{
+  "name": "second-hand-denmark",
+  "description": "Search Denmark's second-hand marketplaces (DBA, Gul og Gratis, Vinted, Facebook Marketplace and more), one CLI skill per site plus one search across them all.",
+  "version": "0.1.0",
+  "author": {
+    "name": "hoaj"
+  },
+  "repository": "https://github.com/hoaj/second-hand-denmark-plugin",
+  "keywords": [
+    "second-hand-denmark"
+  ],
+  "skills": [
+    "./skills/boerneloppen",
+    "./skills/dab",
+    "./skills/dba",
+    "./skills/facebook-marketplace",
+    "./skills/genbyg",
+    "./skills/guloggratis",
+    "./skills/klaravik",
+    "./skills/rodekors-genbrug",
+    "./skills/second-hand-denmark",
+    "./skills/second-hand-denmark-deploy",
+    "./skills/second-hand-denmark-feedback",
+    "./skills/sellpy",
+    "./skills/vinted"
+  ]
+}

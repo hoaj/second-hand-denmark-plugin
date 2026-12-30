@@ -1,0 +1,371 @@
+{
+  "operation": "GET /svc-catalogue/items",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": "api.vinted.dk",
+  "method": "GET",
+  "path": "/svc-catalogue/items",
+  "request": {
+    "headers": {
+      "accept": "application/json, text/plain, */*",
+      "cookie": null,
+      "locale": null,
+      "origin": null,
+      "platform": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-anon-id": null,
+      "x-csrf-token": null,
+      "x-next-app": null
+    },
+    "query": {
+      "type": "record",
+      "values": {
+        "type": "string"
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "pragma": null,
+        "server": null,
+        "vary": null,
+        "x-envoy-upstream-service-time": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "content_source": {
+                    "type": "string"
+                  },
+                  "favourite_count": {
+                    "type": "number"
+                  },
+                  "id": {
+                    "type": "number"
+                  },
+                  "is_favourite": {
+                    "type": "boolean"
+                  },
+                  "item_box": {
+                    "type": "object",
+                    "fields": {
+                      "accessibility_label": {
+                        "type": "string"
+                      },
+                      "exposures": {
+                        "type": "array"
+                      },
+                      "ff_exposures": {
+                        "type": "array"
+                      },
+                      "first_line": {
+                        "type": "string"
+                      },
+                      "item_id": {
+                        "type": "number"
+                      },
+                      "second_line": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "photo": {
+                    "type": "object",
+                    "fields": {
+                      "dominant_color": {
+                        "type": "string"
+                      },
+                      "dominant_color_opaque": {
+                        "type": "string"
+                      },
+                      "extra": {
+                        "type": "object",
+                        "fields": {}
+                      },
+                      "full_size_url": {
+                        "type": "string"
+                      },
+                      "height": {
+                        "type": "number"
+                      },
+                      "high_resolution": {
+                        "type": "object",
+                        "fields": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "orientation": {
+                            "type": "number"
+                          }
+                        }
+                      },
+                      "id": {
+                        "type": "number"
+                      },
+                      "image_no": {
+                        "type": "number"
+                      },
+                      "is_main": {
+                        "type": "boolean"
+                      },
+                      "thumbnails": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "fields": {
+                            "height": {
+                              "type": "number"
+                            },
+                            "original_size": {
+                              "type": "union",
+                              "anyOf": [
+                                {
+                                  "type": "null"
+                                },
+                                {
+                                  "type": "boolean"
+                                }
+                              ]
+                            },
+                            "type": {
+                              "type": "string"
+                            },
+                            "url": {
+                              "type": "string"
+                            },
+                            "width": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      },
+                      "url": {
+                        "type": "string"
+                      },
+                      "width": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "photos": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "dominant_color": {
+                          "type": "string"
+                        },
+                        "dominant_color_opaque": {
+                          "type": "string"
+                        },
+                        "extra": {
+                          "type": "object",
+                          "fields": {}
+                        },
+                        "full_size_url": {
+                          "type": "string"
+                        },
+                        "height": {
+                          "type": "number"
+                        },
+                        "high_resolution": {
+                          "type": "object",
+                          "fields": {
+                            "id": {
+                              "type": "string"
+                            },
+                            "orientation": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        "id": {
+                          "type": "number"
+                        },
+                        "image_no": {
+                          "type": "number"
+                        },
+                        "is_main": {
+                          "type": "boolean"
+                        },
+                        "thumbnails": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "height": {
+                                "type": "number"
+                              },
+                              "original_size": {
+                                "type": "union",
+                                "anyOf": [
+                                  {
+                                    "type": "null"
+                                  },
+                                  {
+                                    "type": "boolean"
+                                  }
+                                ]
+                              },
+                              "type": {
+                                "type": "string"
+                              },
+                              "url": {
+                                "type": "string"
+                              },
+                              "width": {
+                                "type": "number"
+                              }
+                            }
+                          }
+                        },
+                        "url": {
+                          "type": "string"
+                        },
+                        "width": {
+                          "type": "number"
+                        }
+                      }
+                    }
+                  },
+                  "price": {
+                    "type": "object",
+                    "fields": {
+                      "amount": {
+                        "type": "string",
+                        "format": "numeric"
+                      },
+                      "currency_code": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "promoted": {
+                    "type": "boolean"
+                  },
+                  "search_tracking_params": {
+                    "type": "object",
+                    "fields": {
+                      "score": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "service_fee": {
+                    "type": "object",
+                    "fields": {
+                      "amount": {
+                        "type": "string",
+                        "format": "numeric"
+                      },
+                      "currency_code": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "show_1st_time_seller_discount": {
+                    "type": "boolean"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "total_item_price": {
+                    "type": "object",
+                    "fields": {
+                      "amount": {
+                        "type": "string",
+                        "format": "numeric"
+                      },
+                      "currency_code": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "user": {
+                    "type": "object",
+                    "fields": {
+                      "business": {
+                        "type": "boolean"
+                      },
+                      "id": {
+                        "type": "number"
+                      },
+                      "login": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "view_count": {
+                    "type": "number"
+                  }
+                }
+              }
+            },
+            "pagination": {
+              "type": "object",
+              "fields": {
+                "current_page": {
+                  "type": "number"
+                },
+                "per_page": {
+                  "type": "number"
+                },
+                "time": {
+                  "type": "number"
+                },
+                "total_entries": {
+                  "type": "number"
+                },
+                "total_pages": {
+                  "type": "number"
+                }
+              }
+            },
+            "search_tracking_params": {
+              "type": "object",
+              "fields": {
+                "global_search_session_id": {
+                  "type": "string"
+                },
+                "search_correlation_id": {
+                  "type": "string"
+                },
+                "search_session_id": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 3,
+  "aborted": 0
+}

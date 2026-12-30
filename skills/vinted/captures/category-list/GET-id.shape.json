@@ -1,0 +1,2413 @@
+{
+  "operation": "GET /:id",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "www.vinted.dk",
+  "method": "GET",
+  "path": "/:id",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-encoding": null,
+        "content-type": "text/html",
+        "date": null,
+        "link": null,
+        "server": null,
+        "vary": null,
+        "x-anon-id": null,
+        "x-envoy-upstream-service-time": null,
+        "x-middleware-rewrite": null,
+        "x-next-app": null,
+        "x-nextjs-postponed": null,
+        "x-nextjs-stale-time": null,
+        "x-page-id": null,
+        "x-powered-by": null,
+        "x-screen": null,
+        "x-user-iso-locale": null,
+        "x-v-udt": null
+      },
+      "setCookies": [
+        "anon_id",
+        "anonymous-iso-locale",
+        "datadome",
+        "v_udt"
+      ],
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "body",
+            "classes": [
+              "kyvDTG_className"
+            ],
+            "children": [
+              {
+                "tag": "div",
+                "id": ":id",
+                "attrs": [
+                  "hidden"
+                ],
+                "children": [
+                  {
+                    "tag": "ul",
+                    "children": [
+                      {
+                        "tag": "li",
+                        "many": true,
+                        "children": [
+                          {
+                            "tag": "div",
+                            "text": true
+                          },
+                          {
+                            "tag": "ul",
+                            "children": [
+                              {
+                                "tag": "li",
+                                "many": true,
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": [
+                                      "data-testid",
+                                      "href"
+                                    ],
+                                    "text": true
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "a",
+                            "attrs": [
+                              "data-testid",
+                              "href"
+                            ],
+                            "text": true
+                          },
+                          {
+                            "tag": "button",
+                            "attrs": [
+                              "type"
+                            ],
+                            "text": true
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "classes": [
+                          "u-margin-none"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "many": true
+              },
+              {
+                "tag": "div",
+                "classes": [
+                  "next-page"
+                ],
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "is-wide",
+                      "standard-layout"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "js-header",
+                          "x9-_ia_l-header"
+                        ],
+                        "children": [
+                          {
+                            "tag": "header",
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "u-align-items-center",
+                                  "u-fill-height",
+                                  "u-flexbox"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "u-align-items-center",
+                                      "u-fill-width",
+                                      "u-flexbox"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "classes": [
+                                              "web_ui__Button__button",
+                                              "web_ui__Button__filled",
+                                              "web_ui__Button__primary",
+                                              "web_ui__Button__small"
+                                            ],
+                                            "attrs": [
+                                              "href"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "classes": [
+                                                  "web_ui__Button__content"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "web_ui__Button__label"
+                                                    ],
+                                                    "text": true
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "web_ui__Button__icon"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "classes": [
+                                                          "web_ui__Icon__icon"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "svg",
+                                                            "attrs": [
+                                                              "aria-hidden",
+                                                              "fill",
+                                                              "height",
+                                                              "viewbox",
+                                                              "width"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "a",
+                                            "classes": [
+                                              "u-block"
+                                            ],
+                                            "attrs": [
+                                              "aria-label",
+                                              "data-testid",
+                                              "href",
+                                              "title"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "u-ui-padding-left-small"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "web_ui__Image__image"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "img",
+                                                            "classes": [
+                                                              "web_ui__Image__content"
+                                                            ],
+                                                            "attrs": [
+                                                              "alt",
+                                                              "src"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ],
+                                        "many": true
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "u-desktops-only",
+                                          "u-fill-width",
+                                          "u-position-relative",
+                                          "u-z-index-notification"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "children": [
+                                                  {
+                                                    "tag": "form",
+                                                    "attrs": [
+                                                      "action",
+                                                      "method"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "u-position-relative"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "attrs": [
+                                                              "data-testid"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "classes": [
+                                                                      "u-fill-height",
+                                                                      "u-flexbox"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "classes": [
+                                                                          "u-position-relative"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "button",
+                                                                            "classes": [
+                                                                              "web_ui__Button__button",
+                                                                              "web_ui__Button__flat",
+                                                                              "web_ui__Button__medium",
+                                                                              "web_ui__Button__muted"
+                                                                            ],
+                                                                            "attrs": [
+                                                                              "aria-expanded",
+                                                                              "data-testid",
+                                                                              "type"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "span",
+                                                                                "classes": [
+                                                                                  "web_ui__Button__content"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "span",
+                                                                                    "classes": [
+                                                                                      "web_ui__Button__label"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "span",
+                                                                                        "id": "search-item",
+                                                                                        "text": true
+                                                                                      }
+                                                                                    ]
+                                                                                  },
+                                                                                  {
+                                                                                    "tag": "span",
+                                                                                    "classes": [
+                                                                                      "web_ui__Button__icon"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "span",
+                                                                                        "classes": [
+                                                                                          "web_ui__Icon__icon"
+                                                                                        ],
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "svg",
+                                                                                            "attrs": [
+                                                                                              "aria-hidden",
+                                                                                              "height",
+                                                                                              "viewbox",
+                                                                                              "width"
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      },
+                                                                      {
+                                                                        "tag": "div"
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "classes": [
+                                                                      "u-align-items-center",
+                                                                      "u-fill-height",
+                                                                      "u-flexbox"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "button",
+                                                                        "classes": [
+                                                                          "web_ui__Button__button",
+                                                                          "web_ui__Button__flat",
+                                                                          "web_ui__Button__primary",
+                                                                          "web_ui__Button__small"
+                                                                        ],
+                                                                        "attrs": [
+                                                                          "data-testid",
+                                                                          "title",
+                                                                          "type"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "classes": [
+                                                                              "web_ui__Button__content"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "span",
+                                                                                "classes": [
+                                                                                  "web_ui__Button__icon"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "span",
+                                                                                    "classes": [
+                                                                                      "web_ui__Icon__icon"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "svg",
+                                                                                        "attrs": [
+                                                                                          "aria-hidden",
+                                                                                          "fill",
+                                                                                          "height",
+                                                                                          "viewbox",
+                                                                                          "width"
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ],
+                                                                "many": true
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "classes": [
+                                                                  "web_ui__InputBar__input"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "classes": [
+                                                                      "web_ui__InputBar__icon"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "classes": [
+                                                                          "u-align-items-center",
+                                                                          "u-flexbox"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "classes": [
+                                                                              "web_ui__Icon__icon"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "svg",
+                                                                                "attrs": [
+                                                                                  "aria-hidden",
+                                                                                  "fill",
+                                                                                  "height",
+                                                                                  "viewbox",
+                                                                                  "width"
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "input",
+                                                                    "id": "search_text",
+                                                                    "classes": [
+                                                                      "web_ui__InputBar__value"
+                                                                    ],
+                                                                    "attrs": [
+                                                                      "aria-labelledby",
+                                                                      "autocomplete",
+                                                                      "data-testid",
+                                                                      "maxlength",
+                                                                      "name",
+                                                                      "placeholder",
+                                                                      "value"
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "u-align-items-center",
+                                          "u-flexbox",
+                                          "u-margin-left-auto",
+                                          "u-position-relative",
+                                          "u-z-index-notification"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "u-align-items-center",
+                                              "u-desktops-only",
+                                              "u-flexbox"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "classes": [
+                                                      "web_ui__Button__button",
+                                                      "web_ui__Button__primary",
+                                                      "web_ui__Button__small"
+                                                    ],
+                                                    "attrs": [
+                                                      "data-testid",
+                                                      "href"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "classes": [
+                                                          "web_ui__Button__content"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "span",
+                                                            "classes": [
+                                                              "web_ui__Button__label"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ],
+                                                "many": true
+                                              },
+                                              {
+                                                "tag": "a",
+                                                "classes": [
+                                                  "web_ui__Button__button",
+                                                  "web_ui__Button__primary"
+                                                ],
+                                                "attrs": [
+                                                  "aria-label",
+                                                  "href",
+                                                  "rel"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "web_ui__Button__content"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "classes": [
+                                                          "web_ui__Button__label"
+                                                        ],
+                                                        "text": true
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "classes": [
+                                                          "web_ui__Button__icon"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "span",
+                                                            "classes": [
+                                                              "web_ui__Icon__icon"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "svg",
+                                                                "attrs": [
+                                                                  "aria-hidden",
+                                                                  "fill",
+                                                                  "height",
+                                                                  "viewbox",
+                                                                  "width"
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ],
+                                                "many": true
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "u-position-relative"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "u-mobiles-only"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "web_ui__Label__default",
+                                                              "web_ui__Label__label",
+                                                              "web_ui__Label__stacked"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "classes": [
+                                                                  "web_ui__Label__content"
+                                                                ],
+                                                                "text": true
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "web_ui__Cell__cell",
+                                                              "web_ui__Cell__default"
+                                                            ],
+                                                            "attrs": [
+                                                              "role",
+                                                              "tabindex"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "classes": [
+                                                                  "web_ui__Cell__prefix"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "classes": [
+                                                                      "web_ui__Icon__icon"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "svg",
+                                                                        "attrs": [
+                                                                          "aria-hidden",
+                                                                          "fill",
+                                                                          "height",
+                                                                          "viewbox",
+                                                                          "width"
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "classes": [
+                                                                  "web_ui__Cell__content"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "classes": [
+                                                                      "web_ui__Cell__body"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "h3",
+                                                                        "classes": [
+                                                                          "web_ui__Text__left",
+                                                                          "web_ui__Text__subtitle",
+                                                                          "web_ui__Text__text"
+                                                                        ],
+                                                                        "text": true,
+                                                                        "many": true
+                                                                      },
+                                                                      {
+                                                                        "tag": "div"
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "u-desktops-only"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "classes": [
+                                                                  "u-ui-padding-left-small"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "button",
+                                                                    "classes": [
+                                                                      "web_ui__Button__button",
+                                                                      "web_ui__Button__flat",
+                                                                      "web_ui__Button__inline",
+                                                                      "web_ui__Button__medium",
+                                                                      "web_ui__Button__muted"
+                                                                    ],
+                                                                    "attrs": [
+                                                                      "aria-expanded",
+                                                                      "data-testid",
+                                                                      "type"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "span",
+                                                                        "classes": [
+                                                                          "web_ui__Button__content"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "classes": [
+                                                                              "web_ui__Button__label"
+                                                                            ],
+                                                                            "text": true
+                                                                          },
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "classes": [
+                                                                              "web_ui__Button__icon"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "span",
+                                                                                "classes": [
+                                                                                  "web_ui__Icon__icon"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "svg",
+                                                                                    "attrs": [
+                                                                                      "aria-hidden",
+                                                                                      "height",
+                                                                                      "viewbox",
+                                                                                      "width"
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "u-mobiles-only"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "button",
+                                            "classes": [
+                                              "web_ui__Button__button",
+                                              "web_ui__Button__default",
+                                              "web_ui__Button__flat",
+                                              "web_ui__Button__primary"
+                                            ],
+                                            "attrs": [
+                                              "aria-label",
+                                              "type"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "classes": [
+                                                  "web_ui__Button__content"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "web_ui__Button__icon"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "classes": [
+                                                          "web_ui__Icon__icon"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "svg",
+                                                            "attrs": [
+                                                              "aria-hidden",
+                                                              "fill",
+                                                              "height",
+                                                              "viewbox",
+                                                              "width"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "u-desktops-only"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "children": [
+                                              {
+                                                "tag": "nav",
+                                                "attrs": [
+                                                  "aria-label",
+                                                  "data-testid"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "OXkJfG_catalog-tabs"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "ul",
+                                                        "children": [
+                                                          {
+                                                            "tag": "li",
+                                                            "children": [
+                                                              {
+                                                                "tag": "button",
+                                                                "attrs": [
+                                                                  "aria-expanded",
+                                                                  "data-category-id",
+                                                                  "type"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "classes": [
+                                                                      "web_ui__Text__center",
+                                                                      "web_ui__Text__parent",
+                                                                      "web_ui__Text__subtitle",
+                                                                      "web_ui__Text__text"
+                                                                    ],
+                                                                    "attrs": [
+                                                                      "data-testid"
+                                                                    ],
+                                                                    "text": true
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ],
+                                                            "many": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "CSQRxq_l-search",
+                          "js-header-search"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "web_ui__Cell__cell",
+                              "web_ui__Cell__tight"
+                            ],
+                            "attrs": [
+                              "role"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "web_ui__Cell__content"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "web_ui__Cell__body"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "u-align-items-center",
+                                                  "u-flexbox"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "u-fill-width"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "children": [
+                                                              {
+                                                                "tag": "form",
+                                                                "attrs": [
+                                                                  "action",
+                                                                  "method"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "classes": [
+                                                                      "u-position-relative"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "attrs": [
+                                                                          "data-testid"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "div",
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "div",
+                                                                                "classes": [
+                                                                                  "u-fill-height",
+                                                                                  "u-flexbox"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "div",
+                                                                                    "classes": [
+                                                                                      "u-position-relative"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "button",
+                                                                                        "classes": [
+                                                                                          "web_ui__Button__button",
+                                                                                          "web_ui__Button__flat",
+                                                                                          "web_ui__Button__medium",
+                                                                                          "web_ui__Button__muted"
+                                                                                        ],
+                                                                                        "attrs": [
+                                                                                          "aria-expanded",
+                                                                                          "data-testid",
+                                                                                          "type"
+                                                                                        ],
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "span",
+                                                                                            "classes": [
+                                                                                              "web_ui__Button__content"
+                                                                                            ],
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "span",
+                                                                                                "classes": [
+                                                                                                  "web_ui__Button__label"
+                                                                                                ],
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "tag": "span",
+                                                                                                    "id": "search-item",
+                                                                                                    "text": true
+                                                                                                  }
+                                                                                                ]
+                                                                                              },
+                                                                                              {
+                                                                                                "tag": "span",
+                                                                                                "classes": [
+                                                                                                  "web_ui__Button__icon"
+                                                                                                ],
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "tag": "span",
+                                                                                                    "classes": [
+                                                                                                      "web_ui__Icon__icon"
+                                                                                                    ],
+                                                                                                    "children": [
+                                                                                                      {
+                                                                                                        "tag": "svg",
+                                                                                                        "attrs": [
+                                                                                                          "aria-hidden",
+                                                                                                          "height",
+                                                                                                          "viewbox",
+                                                                                                          "width"
+                                                                                                        ]
+                                                                                                      }
+                                                                                                    ]
+                                                                                                  }
+                                                                                                ]
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  },
+                                                                                  {
+                                                                                    "tag": "div"
+                                                                                  }
+                                                                                ]
+                                                                              },
+                                                                              {
+                                                                                "tag": "div",
+                                                                                "classes": [
+                                                                                  "u-align-items-center",
+                                                                                  "u-fill-height",
+                                                                                  "u-flexbox"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "button",
+                                                                                    "classes": [
+                                                                                      "web_ui__Button__button",
+                                                                                      "web_ui__Button__flat",
+                                                                                      "web_ui__Button__primary",
+                                                                                      "web_ui__Button__small"
+                                                                                    ],
+                                                                                    "attrs": [
+                                                                                      "data-testid",
+                                                                                      "title",
+                                                                                      "type"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "span",
+                                                                                        "classes": [
+                                                                                          "web_ui__Button__content"
+                                                                                        ],
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "span",
+                                                                                            "classes": [
+                                                                                              "web_ui__Button__icon"
+                                                                                            ],
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "span",
+                                                                                                "classes": [
+                                                                                                  "web_ui__Icon__icon"
+                                                                                                ],
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "tag": "svg",
+                                                                                                    "attrs": [
+                                                                                                      "aria-hidden",
+                                                                                                      "fill",
+                                                                                                      "height",
+                                                                                                      "viewbox",
+                                                                                                      "width"
+                                                                                                    ]
+                                                                                                  }
+                                                                                                ]
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ],
+                                                                            "many": true
+                                                                          },
+                                                                          {
+                                                                            "tag": "div",
+                                                                            "classes": [
+                                                                              "web_ui__InputBar__input"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "div",
+                                                                                "classes": [
+                                                                                  "web_ui__InputBar__icon"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "div",
+                                                                                    "classes": [
+                                                                                      "u-align-items-center",
+                                                                                      "u-flexbox"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "span",
+                                                                                        "classes": [
+                                                                                          "web_ui__Icon__icon"
+                                                                                        ],
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "svg",
+                                                                                            "attrs": [
+                                                                                              "aria-hidden",
+                                                                                              "fill",
+                                                                                              "height",
+                                                                                              "viewbox",
+                                                                                              "width"
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              },
+                                                                              {
+                                                                                "tag": "input",
+                                                                                "id": "search_text",
+                                                                                "classes": [
+                                                                                  "web_ui__InputBar__value"
+                                                                                ],
+                                                                                "attrs": [
+                                                                                  "aria-labelledby",
+                                                                                  "autocomplete",
+                                                                                  "data-testid",
+                                                                                  "maxlength",
+                                                                                  "name",
+                                                                                  "placeholder",
+                                                                                  "value"
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "main",
+                        "classes": [
+                          "_:idpw-q_site",
+                          "u-background-white"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "site-content"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "_:idpw-q_row",
+                                          "u-position-relative"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "id": "content",
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "c-f_2q_row"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "section",
+                                                        "children": [
+                                                          {
+                                                            "tag": "nav"
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "u-flexbox"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "classes": [
+                                                                  "u-margin-right-auto"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "classes": [
+                                                                          "u-inline-block"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "h1",
+                                                                            "classes": [
+                                                                              "web_ui__Text__heading",
+                                                                              "web_ui__Text__left",
+                                                                              "web_ui__Text__text"
+                                                                            ],
+                                                                            "text": true
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "classes": [
+                                                                      "u-ui-margin-top-small"
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              },
+                                                              {
+                                                                "tag": "div",
+                                                                "classes": [
+                                                                  "u-align-items-flex-end",
+                                                                  "u-flexbox",
+                                                                  "u-tablets-up-only"
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "classes": [
+                                                                  "HmDNda_feed-grid"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "classes": [
+                                                                      "HmDNda_feed-grid__item"
+                                                                    ],
+                                                                    "attrs": [
+                                                                      "data-testid"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "div",
+                                                                            "classes": [
+                                                                              "u-fill-width",
+                                                                              "u-flex-grow"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "div",
+                                                                                "attrs": [
+                                                                                  "data-testid"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "div",
+                                                                                    "classes": [
+                                                                                      "u-flex-auto",
+                                                                                      "u-min-height-none",
+                                                                                      "u-position-relative"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "div",
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "div",
+                                                                                            "classes": [
+                                                                                              "web_ui__Image__cover",
+                                                                                              "web_ui__Image__image",
+                                                                                              "web_ui__Image__portrait",
+                                                                                              "web_ui__Image__ratio",
+                                                                                              "web_ui__Image__rounded",
+                                                                                              "web_ui__Image__scaled"
+                                                                                            ],
+                                                                                            "attrs": [
+                                                                                              "data-testid"
+                                                                                            ],
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "img",
+                                                                                                "classes": [
+                                                                                                  "web_ui__Image__content"
+                                                                                                ],
+                                                                                                "attrs": [
+                                                                                                  "alt",
+                                                                                                  "data-testid",
+                                                                                                  "src"
+                                                                                                ]
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      },
+                                                                                      {
+                                                                                        "tag": "a",
+                                                                                        "attrs": [
+                                                                                          "aria-labelledby",
+                                                                                          "data-testid",
+                                                                                          "href",
+                                                                                          "rel",
+                                                                                          "target"
+                                                                                        ],
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "span",
+                                                                                            "id": ":id",
+                                                                                            "attrs": [
+                                                                                              "hidden"
+                                                                                            ],
+                                                                                            "text": true,
+                                                                                            "many": true
+                                                                                          },
+                                                                                          {
+                                                                                            "tag": "div",
+                                                                                            "classes": [
+                                                                                              "u-fill-height",
+                                                                                              "u-flex-direction-column",
+                                                                                              "u-flexbox"
+                                                                                            ],
+                                                                                            "attrs": [
+                                                                                              "aria-hidden",
+                                                                                              "title"
+                                                                                            ],
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "div"
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      },
+                                                                                      {
+                                                                                        "tag": "div",
+                                                                                        "classes": [
+                                                                                          "u-bottom",
+                                                                                          "u-position-absolute",
+                                                                                          "u-right",
+                                                                                          "u-zindex-bump"
+                                                                                        ],
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "button",
+                                                                                            "classes": [
+                                                                                              "u-align-items-center",
+                                                                                              "u-background-white",
+                                                                                              "u-flexbox"
+                                                                                            ],
+                                                                                            "attrs": [
+                                                                                              "aria-label",
+                                                                                              "aria-pressed",
+                                                                                              "data-testid",
+                                                                                              "type"
+                                                                                            ],
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "span",
+                                                                                                "classes": [
+                                                                                                  "web_ui__Icon__icon"
+                                                                                                ],
+                                                                                                "attrs": [
+                                                                                                  "data-testid"
+                                                                                                ],
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "tag": "svg",
+                                                                                                    "attrs": [
+                                                                                                      "aria-hidden",
+                                                                                                      "fill",
+                                                                                                      "height",
+                                                                                                      "viewbox",
+                                                                                                      "width"
+                                                                                                    ]
+                                                                                                  }
+                                                                                                ]
+                                                                                              },
+                                                                                              {
+                                                                                                "tag": "div"
+                                                                                              },
+                                                                                              {
+                                                                                                "tag": "span",
+                                                                                                "classes": [
+                                                                                                  "web_ui__Text__caption",
+                                                                                                  "web_ui__Text__left",
+                                                                                                  "web_ui__Text__text"
+                                                                                                ],
+                                                                                                "attrs": [
+                                                                                                  "data-testid"
+                                                                                                ],
+                                                                                                "text": true
+                                                                                              }
+                                                                                            ]
+                                                                                          },
+                                                                                          {
+                                                                                            "tag": "span",
+                                                                                            "classes": [
+                                                                                              "u-visually-hidden"
+                                                                                            ],
+                                                                                            "attrs": [
+                                                                                              "aria-live"
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  },
+                                                                                  {
+                                                                                    "tag": "div",
+                                                                                    "attrs": [
+                                                                                      "data-testid"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "div",
+                                                                                        "classes": [
+                                                                                          "web_ui__Cell__cell",
+                                                                                          "web_ui__Cell__tight"
+                                                                                        ],
+                                                                                        "attrs": [
+                                                                                          "role"
+                                                                                        ],
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "div",
+                                                                                            "classes": [
+                                                                                              "web_ui__Cell__content"
+                                                                                            ],
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "div",
+                                                                                                "classes": [
+                                                                                                  "web_ui__Cell__body"
+                                                                                                ],
+                                                                                                "children": [
+                                                                                                  {
+                                                                                                    "tag": "div",
+                                                                                                    "children": [
+                                                                                                      {
+                                                                                                        "tag": "div",
+                                                                                                        "classes": [
+                                                                                                          "u-flexbox"
+                                                                                                        ],
+                                                                                                        "attrs": [
+                                                                                                          "data-testid"
+                                                                                                        ],
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "tag": "div",
+                                                                                                            "classes": [
+                                                                                                              "u-flex-grow",
+                                                                                                              "u-min-width-none"
+                                                                                                            ],
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "tag": "div",
+                                                                                                                "classes": [
+                                                                                                                  "web_ui__Cell__cell",
+                                                                                                                  "web_ui__Cell__tight"
+                                                                                                                ],
+                                                                                                                "attrs": [
+                                                                                                                  "data-testid",
+                                                                                                                  "role"
+                                                                                                                ],
+                                                                                                                "children": [
+                                                                                                                  {
+                                                                                                                    "tag": "div",
+                                                                                                                    "classes": [
+                                                                                                                      "web_ui__Cell__content"
+                                                                                                                    ],
+                                                                                                                    "children": [
+                                                                                                                      {
+                                                                                                                        "tag": "div",
+                                                                                                                        "classes": [
+                                                                                                                          "web_ui__Cell__body"
+                                                                                                                        ],
+                                                                                                                        "attrs": [
+                                                                                                                          "data-testid"
+                                                                                                                        ],
+                                                                                                                        "children": [
+                                                                                                                          {
+                                                                                                                            "tag": "div",
+                                                                                                                            "classes": [
+                                                                                                                              "u-flexbox"
+                                                                                                                            ],
+                                                                                                                            "children": [
+                                                                                                                              {
+                                                                                                                                "tag": "div",
+                                                                                                                                "children": [
+                                                                                                                                  {
+                                                                                                                                    "tag": "p",
+                                                                                                                                    "classes": [
+                                                                                                                                      "web_ui__Text__caption",
+                                                                                                                                      "web_ui__Text__left",
+                                                                                                                                      "web_ui__Text__text",
+                                                                                                                                      "web_ui__Text__truncated"
+                                                                                                                                    ],
+                                                                                                                                    "attrs": [
+                                                                                                                                      "data-testid"
+                                                                                                                                    ],
+                                                                                                                                    "text": true
+                                                                                                                                  }
+                                                                                                                                ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                "tag": "p",
+                                                                                                                                "classes": [
+                                                                                                                                  "web_ui__Text__amplified",
+                                                                                                                                  "web_ui__Text__caption",
+                                                                                                                                  "web_ui__Text__left",
+                                                                                                                                  "web_ui__Text__text"
+                                                                                                                                ],
+                                                                                                                                "attrs": [
+                                                                                                                                  "data-testid"
+                                                                                                                                ],
+                                                                                                                                "text": true
+                                                                                                                              }
+                                                                                                                            ]
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                            "tag": "div",
+                                                                                                                            "children": [
+                                                                                                                              {
+                                                                                                                                "tag": "p",
+                                                                                                                                "classes": [
+                                                                                                                                  "web_ui__Text__caption",
+                                                                                                                                  "web_ui__Text__left",
+                                                                                                                                  "web_ui__Text__text",
+                                                                                                                                  "web_ui__Text__truncated"
+                                                                                                                                ],
+                                                                                                                                "attrs": [
+                                                                                                                                  "data-testid"
+                                                                                                                                ],
+                                                                                                                                "text": true
+                                                                                                                              }
+                                                                                                                            ]
+                                                                                                                          }
+                                                                                                                        ]
+                                                                                                                      }
+                                                                                                                    ]
+                                                                                                                  }
+                                                                                                                ]
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      },
+                                                                                                      {
+                                                                                                        "tag": "div",
+                                                                                                        "children": [
+                                                                                                          {
+                                                                                                            "tag": "div",
+                                                                                                            "classes": [
+                                                                                                              "u-position-relative"
+                                                                                                            ],
+                                                                                                            "children": [
+                                                                                                              {
+                                                                                                                "tag": "div",
+                                                                                                                "classes": [
+                                                                                                                  "web_ui__Stack__stack"
+                                                                                                                ],
+                                                                                                                "attrs": [
+                                                                                                                  "data-testid"
+                                                                                                                ],
+                                                                                                                "children": [
+                                                                                                                  {
+                                                                                                                    "tag": "div",
+                                                                                                                    "classes": [
+                                                                                                                      "web_ui__Stack__stack"
+                                                                                                                    ],
+                                                                                                                    "children": [
+                                                                                                                      {
+                                                                                                                        "tag": "span",
+                                                                                                                        "classes": [
+                                                                                                                          "web_ui__Text__caption",
+                                                                                                                          "web_ui__Text__left",
+                                                                                                                          "web_ui__Text__muted",
+                                                                                                                          "web_ui__Text__text",
+                                                                                                                          "web_ui__Text__truncated"
+                                                                                                                        ],
+                                                                                                                        "attrs": [
+                                                                                                                          "data-testid"
+                                                                                                                        ],
+                                                                                                                        "text": true
+                                                                                                                      }
+                                                                                                                    ]
+                                                                                                                  }
+                                                                                                                ]
+                                                                                                              },
+                                                                                                              {
+                                                                                                                "tag": "div",
+                                                                                                                "attrs": [
+                                                                                                                  "data-testid"
+                                                                                                                ],
+                                                                                                                "children": [
+                                                                                                                  {
+                                                                                                                    "tag": "div",
+                                                                                                                    "classes": [
+                                                                                                                      "u-flexbox"
+                                                                                                                    ],
+                                                                                                                    "children": [
+                                                                                                                      {
+                                                                                                                        "tag": "button",
+                                                                                                                        "classes": [
+                                                                                                                          "AIMYVq_price",
+                                                                                                                          "u-align-items-center",
+                                                                                                                          "u-flex-wrap",
+                                                                                                                          "u-flexbox"
+                                                                                                                        ],
+                                                                                                                        "attrs": [
+                                                                                                                          "aria-label",
+                                                                                                                          "type"
+                                                                                                                        ],
+                                                                                                                        "children": [
+                                                                                                                          {
+                                                                                                                            "tag": "span",
+                                                                                                                            "classes": [
+                                                                                                                              "u-align-items-baseline",
+                                                                                                                              "u-flex-wrap",
+                                                                                                                              "u-flexbox"
+                                                                                                                            ],
+                                                                                                                            "children": [
+                                                                                                                              {
+                                                                                                                                "tag": "span",
+                                                                                                                                "classes": [
+                                                                                                                                  "web_ui__Text__left",
+                                                                                                                                  "web_ui__Text__primary",
+                                                                                                                                  "web_ui__Text__subtitle",
+                                                                                                                                  "web_ui__Text__text"
+                                                                                                                                ],
+                                                                                                                                "attrs": [
+                                                                                                                                  "data-testid"
+                                                                                                                                ],
+                                                                                                                                "text": true
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                "tag": "span"
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                "tag": "span",
+                                                                                                                                "classes": [
+                                                                                                                                  "web_ui__Text__caption",
+                                                                                                                                  "web_ui__Text__left",
+                                                                                                                                  "web_ui__Text__primary",
+                                                                                                                                  "web_ui__Text__text"
+                                                                                                                                ],
+                                                                                                                                "attrs": [
+                                                                                                                                  "data-testid"
+                                                                                                                                ],
+                                                                                                                                "text": true
+                                                                                                                              }
+                                                                                                                            ]
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                            "tag": "span"
+                                                                                                                          },
+                                                                                                                          {
+                                                                                                                            "tag": "span",
+                                                                                                                            "classes": [
+                                                                                                                              "web_ui__Icon__icon"
+                                                                                                                            ],
+                                                                                                                            "attrs": [
+                                                                                                                              "data-testid"
+                                                                                                                            ],
+                                                                                                                            "children": [
+                                                                                                                              {
+                                                                                                                                "tag": "svg",
+                                                                                                                                "attrs": [
+                                                                                                                                  "aria-hidden",
+                                                                                                                                  "fill",
+                                                                                                                                  "height",
+                                                                                                                                  "viewbox",
+                                                                                                                                  "width"
+                                                                                                                                ]
+                                                                                                                              }
+                                                                                                                            ]
+                                                                                                                          }
+                                                                                                                        ]
+                                                                                                                      }
+                                                                                                                    ]
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                    "tag": "div"
+                                                                                                                  }
+                                                                                                                ]
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          }
+                                                                                                        ]
+                                                                                                      }
+                                                                                                    ]
+                                                                                                  }
+                                                                                                ]
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ],
+                                                                    "many": true
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ],
+                                                            "many": true
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "id": "catalog-filters",
+                                                            "classes": [
+                                                              "u-flex-wrap",
+                                                              "u-flexbox"
+                                                            ],
+                                                            "attrs": [
+                                                              "aria-label",
+                                                              "role"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "classes": [
+                                                                          "u-position-relative"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "button",
+                                                                            "classes": [
+                                                                              "web_ui__Chip__chip",
+                                                                              "web_ui__Chip__outlined",
+                                                                              "web_ui__Chip__round"
+                                                                            ],
+                                                                            "attrs": [
+                                                                              "aria-expanded",
+                                                                              "data-testid",
+                                                                              "type"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "div",
+                                                                                "classes": [
+                                                                                  "web_ui__Chip__text"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "span",
+                                                                                    "classes": [
+                                                                                      "web_ui__Text__amplified",
+                                                                                      "web_ui__Text__left",
+                                                                                      "web_ui__Text__subtitle",
+                                                                                      "web_ui__Text__text",
+                                                                                      "web_ui__Text__truncated"
+                                                                                    ],
+                                                                                    "attrs": [
+                                                                                      "data-testid"
+                                                                                    ],
+                                                                                    "text": true
+                                                                                  }
+                                                                                ]
+                                                                              },
+                                                                              {
+                                                                                "tag": "div",
+                                                                                "classes": [
+                                                                                  "web_ui__Chip__suffix"
+                                                                                ],
+                                                                                "attrs": [
+                                                                                  "data-testid"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "span",
+                                                                                    "classes": [
+                                                                                      "u-align-items-center",
+                                                                                      "u-flexbox"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "span",
+                                                                                        "classes": [
+                                                                                          "web_ui__Icon__icon"
+                                                                                        ],
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "svg",
+                                                                                            "attrs": [
+                                                                                              "aria-hidden",
+                                                                                              "fill",
+                                                                                              "height",
+                                                                                              "viewbox",
+                                                                                              "width"
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ],
+                                                                "many": true
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "u-align-items-center",
+                                                              "u-flex-wrap",
+                                                              "u-flexbox"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "classes": [
+                                                                  "u-margin-left-auto"
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "ul",
+                                                            "classes": [
+                                                              "VnmY7q_nav"
+                                                            ],
+                                                            "attrs": [
+                                                              "data-testid"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "li",
+                                                                "classes": [
+                                                                  "VnmY7q_nav-item"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "a",
+                                                                        "classes": [
+                                                                          "VnmY7q_nav-link",
+                                                                          "u-block",
+                                                                          "u-ellipsis"
+                                                                        ],
+                                                                        "attrs": [
+                                                                          "href"
+                                                                        ],
+                                                                        "text": true
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ],
+                                                                "many": true
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "u-align-items-center",
+                                                              "u-flexbox"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "span",
+                                                                "classes": [
+                                                                  "web_ui__Text__left",
+                                                                  "web_ui__Text__subtitle",
+                                                                  "web_ui__Text__text"
+                                                                ],
+                                                                "text": true
+                                                              },
+                                                              {
+                                                                "tag": "div"
+                                                              },
+                                                              {
+                                                                "tag": "button",
+                                                                "classes": [
+                                                                  "web_ui__Pressable__base"
+                                                                ],
+                                                                "attrs": [
+                                                                  "data-testid",
+                                                                  "type"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "span",
+                                                                    "classes": [
+                                                                      "u-align-items-center",
+                                                                      "u-flexbox"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "span",
+                                                                        "classes": [
+                                                                          "web_ui__Text__left",
+                                                                          "web_ui__Text__muted",
+                                                                          "web_ui__Text__subtitle",
+                                                                          "web_ui__Text__text"
+                                                                        ],
+                                                                        "text": true
+                                                                      },
+                                                                      {
+                                                                        "tag": "div"
+                                                                      },
+                                                                      {
+                                                                        "tag": "span",
+                                                                        "classes": [
+                                                                          "web_ui__Icon__icon"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "svg",
+                                                                            "attrs": [
+                                                                              "aria-hidden",
+                                                                              "fill",
+                                                                              "height",
+                                                                              "viewbox",
+                                                                              "width"
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "span",
+                                                            "attrs": [
+                                                              "data-testid"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "div",
+                                                                    "classes": [
+                                                                      "web_ui__Card__card"
+                                                                    ],
+                                                                    "attrs": [
+                                                                      "data-testid"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "div",
+                                                                        "classes": [
+                                                                          "JwBHQG_static-banner"
+                                                                        ],
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "div",
+                                                                            "classes": [
+                                                                              "u-padding-left-medium"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "div",
+                                                                                "id": ":id",
+                                                                                "classes": [
+                                                                                  "web_ui__Text__left",
+                                                                                  "web_ui__Text__subtitle",
+                                                                                  "web_ui__Text__text"
+                                                                                ],
+                                                                                "text": true
+                                                                              }
+                                                                            ]
+                                                                          },
+                                                                          {
+                                                                            "tag": "div",
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "button",
+                                                                                "classes": [
+                                                                                  "web_ui__Button__button",
+                                                                                  "web_ui__Button__flat",
+                                                                                  "web_ui__Button__medium"
+                                                                                ],
+                                                                                "attrs": [
+                                                                                  "aria-describedby",
+                                                                                  "aria-label",
+                                                                                  "type"
+                                                                                ],
+                                                                                "children": [
+                                                                                  {
+                                                                                    "tag": "span",
+                                                                                    "classes": [
+                                                                                      "web_ui__Button__content"
+                                                                                    ],
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "tag": "span",
+                                                                                        "classes": [
+                                                                                          "web_ui__Button__icon"
+                                                                                        ],
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "tag": "span",
+                                                                                            "classes": [
+                                                                                              "web_ui__Icon__icon"
+                                                                                            ],
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "tag": "svg",
+                                                                                                "attrs": [
+                                                                                                  "aria-hidden",
+                                                                                                  "fill",
+                                                                                                  "height",
+                                                                                                  "viewbox",
+                                                                                                  "width"
+                                                                                                ]
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "u-visually-hidden"
+                                                            ],
+                                                            "attrs": [
+                                                              "aria-live",
+                                                              "data-testid"
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "div",
+                                                            "classes": [
+                                                              "web_ui__Card__card"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "nav",
+                                                                "attrs": [
+                                                                  "data-testid"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "ul",
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "li",
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "a",
+                                                                            "attrs": [
+                                                                              "aria-current",
+                                                                              "aria-disabled",
+                                                                              "data-testid",
+                                                                              "href"
+                                                                            ],
+                                                                            "text": true
+                                                                          },
+                                                                          {
+                                                                            "tag": "span",
+                                                                            "classes": [
+                                                                              "web_ui__Icon__icon"
+                                                                            ],
+                                                                            "children": [
+                                                                              {
+                                                                                "tag": "svg",
+                                                                                "attrs": [
+                                                                                  "aria-hidden",
+                                                                                  "fill",
+                                                                                  "height",
+                                                                                  "viewbox",
+                                                                                  "width"
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ],
+                                                                        "many": true
+                                                                      },
+                                                                      {
+                                                                        "tag": "ul"
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "aside",
+                                                        "id": "sidebar"
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div"
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "u-ui-margin-top-auto"
+                        ],
+                        "children": [
+                          {
+                            "tag": "footer",
+                            "attrs": [
+                              "data-testid"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "tag": "ul",
+                                            "children": [
+                                              {
+                                                "tag": "li",
+                                                "many": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": [
+                                                      "href",
+                                                      "rel",
+                                                      "target"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "classes": [
+                                                          "web_ui__Image__image"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "img",
+                                                            "classes": [
+                                                              "web_ui__Image__content"
+                                                            ],
+                                                            "attrs": [
+                                                              "alt",
+                                                              "src"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ],
+                                            "many": true
+                                          }
+                                        ],
+                                        "many": true
+                                      },
+                                      {
+                                        "tag": "ul",
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": [
+                                                  "aria-busy",
+                                                  "aria-live"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "react-loading-skeleton"
+                                                    ],
+                                                    "text": true
+                                                  },
+                                                  {
+                                                    "tag": "br"
+                                                  }
+                                                ]
+                                              }
+                                            ],
+                                            "many": true
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

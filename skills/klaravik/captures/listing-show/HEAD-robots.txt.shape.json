@@ -1,0 +1,47 @@
+{
+  "operation": "HEAD /robots.txt",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.klaravik.dk",
+  "method": "HEAD",
+  "path": "/robots.txt",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/plain",
+      "headers": {
+        "accept-ranges": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-type": "text/plain",
+        "date": null,
+        "etag": null,
+        "last-modified": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "x-azure-ref": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-fd-int-roxy-purgeid": null,
+        "x-frame-options": null
+      },
+      "body": {
+        "kind": "empty"
+      }
+    }
+  ],
+  "seen": 40,
+  "aborted": 0
+}

@@ -1,0 +1,75 @@
+{
+  "operation": "GET /api/v2/banners",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": "core.vinted.dk",
+  "method": "GET",
+  "path": "/api/v2/banners",
+  "request": {
+    "headers": {
+      "accept": "application/json,text/plain,*/*,image/webp",
+      "cookie": null,
+      "locale": null,
+      "origin": null,
+      "priority": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-anon-id": null,
+      "x-csrf-token": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "access-control-expose-headers": null,
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-length": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "referrer-policy": null,
+        "server": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-content-type-options": null,
+        "x-envoy-upstream-service-time": null,
+        "x-frame-options": null,
+        "x-permitted-cross-domain-policies": null,
+        "x-request-id": null,
+        "x-runtime": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "_vinted_fr_session"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "banners": {
+              "type": "object",
+              "fields": {}
+            },
+            "code": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0
+}

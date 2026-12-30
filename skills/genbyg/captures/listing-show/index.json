@@ -1,0 +1,38 @@
+{
+  "task": "listing-show",
+  "startPath": "/:c1/:c2/:c3/:id/:slug",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /:c1/:c2/:c3/:id/:slug",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "genbyg.dk",
+      "path": "/:c1/:c2/:c3/:id/:slug",
+      "file": "GET-c1-c2-c3-id-slug.shape.json",
+      "pages": [
+        "/:c1/:c2/:c3/:id/:slug"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /rest/modal/campaign/",
+      "kind": "rest",
+      "effect": "read",
+      "html": true,
+      "method": "GET",
+      "host": "genbyg.dk",
+      "path": "/rest/modal/campaign/",
+      "file": "GET-rest-modal-campaign.shape.json",
+      "pages": [
+        "/:c1/:c2/:c3/:id/:slug"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

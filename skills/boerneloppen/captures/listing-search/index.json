@@ -1,0 +1,86 @@
+{
+  "task": "listing-search",
+  "startPath": "/webshop",
+  "write": false,
+  "sockets": [
+    {
+      "host": "io.truconversion.com",
+      "path": "/:id/",
+      "pages": [
+        "/webshop",
+        "/webshop/:id",
+        "/webshop/:id/:id"
+      ],
+      "sent": 6,
+      "received": 9,
+      "dropped": 0
+    }
+  ],
+  "operations": [
+    {
+      "operation": "GET /webshop",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.boerneloppen.dk",
+      "path": "/webshop",
+      "file": "GET-webshop.shape.json",
+      "pages": [
+        "/webshop"
+      ],
+      "seen": 7,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /gdpr/widgets/view",
+      "kind": "rest",
+      "effect": "read",
+      "html": true,
+      "method": "GET",
+      "host": "www.boerneloppen.dk",
+      "path": "/gdpr/widgets/view",
+      "file": "GET-gdpr-widgets-view.shape.json",
+      "pages": [
+        "/webshop",
+        "/webshop/:id",
+        "/webshop/:id/:id"
+      ],
+      "seen": 3,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /webshop/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.boerneloppen.dk",
+      "path": "/webshop/:id",
+      "file": "GET-webshop-id.shape.json",
+      "pages": [
+        "/webshop/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /webshop/:id/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.boerneloppen.dk",
+      "path": "/webshop/:id/:id",
+      "file": "GET-webshop-id-id.shape.json",
+      "pages": [
+        "/webshop/:id/:id"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

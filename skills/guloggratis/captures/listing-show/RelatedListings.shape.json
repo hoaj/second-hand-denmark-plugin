@@ -1,0 +1,210 @@
+{
+  "operation": "RelatedListings",
+  "kind": "graphql",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "api.guloggratis.dk",
+  "method": "POST",
+  "path": "/graphql",
+  "graphql": {
+    "operationName": "RelatedListings",
+    "operationType": "query",
+    "query": "# number literals were redacted to 0: write the real ones (or variables) back\nquery RelatedListings($id: UUID!, $pagination: PaginationInput!) {\n  relatedListings(listingId: $id, pagination: $pagination) {\n    items {\n      id\n      title\n      url\n      city\n      zipcode\n      price {\n        raw\n        text\n        __typename\n      }\n      originalPrice\n      isTransactionEnabled\n      auction {\n        ...ListingCardAuction\n        __typename\n      }\n      user {\n        ...ListingCardUser\n        __typename\n      }\n      isNew\n      images(take: 0) {\n        url(size: Listing320)\n        __typename\n      }\n      favoritesCount\n      __typename\n    }\n    pagination {\n      page\n      hasNext\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment ListingCardAuction on Auction {\n  id\n  startPrice\n  endsAt(dateFormat: ISO)\n  status\n  highestBidAmount\n  bidCount\n  __typename\n}\n\nfragment ListingCardUser on User {\n  id\n  isBusiness\n  displayName\n  __typename\n}",
+    "persisted": false
+  },
+  "request": {
+    "headers": {
+      "accept": "application/graphql-response+json,application/json;q=0.9",
+      "apollo-require-preflight": "true",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-client-idfa": null,
+      "x-client-type": null,
+      "x-client-version": null,
+      "x-features": null
+    },
+    "variables": {
+      "type": "object",
+      "fields": {
+        "id": {
+          "type": "string"
+        },
+        "pagination": {
+          "type": "object",
+          "fields": {
+            "perPage": {
+              "type": "number"
+            },
+            "page": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/graphql-response+json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-origin": null,
+        "access-control-expose-headers": null,
+        "alt-svc": null,
+        "cache-control": null,
+        "cf-cache-status": null,
+        "cf-ray": null,
+        "content-length": null,
+        "content-type": "application/graphql-response+json",
+        "date": null,
+        "etag": null,
+        "image-deployed": null,
+        "priority": null,
+        "server": null,
+        "server-timing": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-powered-by": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "data": {
+              "type": "object",
+              "fields": {
+                "relatedListings": {
+                  "type": "object",
+                  "fields": {
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string"
+                          },
+                          "city": {
+                            "type": "string"
+                          },
+                          "zipcode": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "price": {
+                            "type": "object",
+                            "fields": {
+                              "raw": {
+                                "type": "number"
+                              },
+                              "text": {
+                                "type": "string"
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "originalPrice": {
+                            "type": "union",
+                            "anyOf": [
+                              {
+                                "type": "null"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          "isTransactionEnabled": {
+                            "type": "boolean"
+                          },
+                          "auction": {
+                            "type": "null"
+                          },
+                          "user": {
+                            "type": "object",
+                            "fields": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "isBusiness": {
+                                "type": "boolean"
+                              },
+                              "displayName": {
+                                "type": "string"
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "isNew": {
+                            "type": "boolean"
+                          },
+                          "images": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "url": {
+                                  "type": "string"
+                                },
+                                "__typename": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "favoritesCount": {
+                            "type": "number"
+                          },
+                          "__typename": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "pagination": {
+                      "type": "object",
+                      "fields": {
+                        "page": {
+                          "type": "number"
+                        },
+                        "hasNext": {
+                          "type": "boolean"
+                        },
+                        "__typename": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "__typename": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

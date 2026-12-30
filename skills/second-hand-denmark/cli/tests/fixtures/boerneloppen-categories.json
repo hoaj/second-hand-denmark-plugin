@@ -1,0 +1,245 @@
+{
+  "site": "boerneloppen",
+  "categories": [
+    {
+      "id": "cykler-transport/cykler",
+      "name": "Cykler",
+      "parentId": "cykler-transport",
+      "count": null
+    },
+    {
+      "id": "cykler-transport/lobecykler",
+      "name": "Løbecykler",
+      "parentId": "cykler-transport",
+      "count": null
+    },
+    {
+      "id": "cykler-transport/lobehjul",
+      "name": "Løbehjul",
+      "parentId": "cykler-transport",
+      "count": null
+    },
+    {
+      "id": "cykler-transport/cykelhjelme",
+      "name": "Cykelhjelme",
+      "parentId": "cykler-transport",
+      "count": null
+    },
+    {
+      "id": "cykler-transport/cykelstole",
+      "name": "Cykelstole",
+      "parentId": "cykler-transport",
+      "count": null
+    },
+    {
+      "id": "cykler-transport/cykeltrailere",
+      "name": "Cykeltrailere",
+      "parentId": "cykler-transport",
+      "count": null
+    },
+    {
+      "id": "cykler-transport/andet",
+      "name": "Andet",
+      "parentId": "cykler-transport",
+      "count": null
+    },
+    {
+      "id": "toj",
+      "name": "Tøj",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "sko",
+      "name": "Sko",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "legetoj-boger",
+      "name": "Legetøj & bøger",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "babyudstyr",
+      "name": "Babyudstyr",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "bornevaerelset",
+      "name": "Børneværelset",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "cykler-transport",
+      "name": "Cykler & transport",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "sport-fritid",
+      "name": "Sport & fritid",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "mor-graviditet",
+      "name": "Mor & graviditet",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "tilbehor",
+      "name": "Tilbehør",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "diverse",
+      "name": "Diverse",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "sport-fritid/fodbold",
+      "name": "Fodbold",
+      "parentId": "sport-fritid",
+      "count": null
+    },
+    {
+      "id": "sport-fritid/gymnastik",
+      "name": "Gymnastik",
+      "parentId": "sport-fritid",
+      "count": null
+    },
+    {
+      "id": "sport-fritid/dans",
+      "name": "Dans",
+      "parentId": "sport-fritid",
+      "count": null
+    },
+    {
+      "id": "sport-fritid/svomning",
+      "name": "Svømning",
+      "parentId": "sport-fritid",
+      "count": null
+    },
+    {
+      "id": "sport-fritid/ski-vinter",
+      "name": "Ski & vinter",
+      "parentId": "sport-fritid",
+      "count": null
+    },
+    {
+      "id": "sport-fritid/ridning",
+      "name": "Ridning",
+      "parentId": "sport-fritid",
+      "count": null
+    },
+    {
+      "id": "sport-fritid/outdoor",
+      "name": "Outdoor",
+      "parentId": "sport-fritid",
+      "count": null
+    },
+    {
+      "id": "sport-fritid/andet-sport-fritid",
+      "name": "Andet sport & fritid",
+      "parentId": "sport-fritid",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/sanselegetoej",
+      "name": "Sanselegetøj",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/babylegetoj",
+      "name": "Babylegetøj",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/bamser",
+      "name": "Bamser",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/dukker-tilbehor",
+      "name": "Dukker & tilbehør",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/biler-koretojer",
+      "name": "Biler & køretøjer",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/lego-byggeklodser",
+      "name": "LEGO & byggeklodser",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/figurer",
+      "name": "Figurer",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/kreativt",
+      "name": "Kreativt",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/rolleleg",
+      "name": "Rolleleg",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/spil-puslespil",
+      "name": "Spil & puslespil",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/elektronisk-legetoj",
+      "name": "Elektronisk legetøj",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/udendors-legetoj",
+      "name": "Udendørs legetøj",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/musikinstrumenter",
+      "name": "Musikinstrumenter",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/andet-legetoj",
+      "name": "Andet legetøj",
+      "parentId": "legetoj-boger",
+      "count": null
+    },
+    {
+      "id": "legetoj-boger/boeger",
+      "name": "Bøger",
+      "parentId": "legetoj-boger",
+      "count": null
+    }
+  ]
+}

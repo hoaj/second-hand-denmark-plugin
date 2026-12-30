@@ -1,0 +1,47 @@
+{
+  "site": "genbyg",
+  "categories": [
+    {
+      "id": "vvs-koekken/brugt-koekken/koekkener",
+      "name": "Køkkener",
+      "parentId": "vvs-koekken/brugt-koekken",
+      "count": null
+    },
+    {
+      "id": "vvs-koekken/brugt-koekken/brugte-harde-hvidevarer",
+      "name": "Brugte Hårde Hvidevarer",
+      "parentId": "vvs-koekken/brugt-koekken",
+      "count": null
+    },
+    {
+      "id": "vvs-koekken/brugt-koekken/skabslager",
+      "name": "Skabslåger",
+      "parentId": "vvs-koekken/brugt-koekken",
+      "count": null
+    },
+    {
+      "id": "vvs-koekken/brugt-koekken/haengsler-til-koekkenskabe-og-lager",
+      "name": "Hængsler til Køkkenskabe og Låger",
+      "parentId": "vvs-koekken/brugt-koekken",
+      "count": null
+    },
+    {
+      "id": "lamper-og-brugte-elartikler/lamper-belysning/brugte-lamper",
+      "name": "Brugte Lamper",
+      "parentId": "lamper-og-brugte-elartikler/lamper-belysning",
+      "count": null
+    },
+    {
+      "id": "lamper-og-brugte-elartikler/lamper-belysning/nye-lamper",
+      "name": "Nye Lamper",
+      "parentId": "lamper-og-brugte-elartikler/lamper-belysning",
+      "count": null
+    },
+    {
+      "id": "lamper-og-brugte-elartikler/lamper-belysning/lysarmaturer",
+      "name": "Lysarmaturer",
+      "parentId": "lamper-og-brugte-elartikler/lamper-belysning",
+      "count": null
+    }
+  ]
+}
