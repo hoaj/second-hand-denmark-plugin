@@ -6,7 +6,7 @@ export default defineSite({
   plugin: "second-hand-denmark",
   skill: "boerneloppen",
   repo: "hoaj/second-hand-denmark-plugin",
-  version: "0.2.0",
+  version: "0.2.1",
   generatedWith: "0.37.0",
   origin: "https://www.boerneloppen.dk",
   graphqlPath: "/graphql",

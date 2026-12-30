@@ -2,7 +2,7 @@
 name: boerneloppen
 description: "Use when the user wants to find used children's things (clothes, shoes, toys, prams, bikes) in Børneloppen's webshop (boerneloppen.dk), the stand-rental flea market chain with 16 stores: search listings by text, category, store, clothing size and price, show one listing (price, description, store, images, size, the stand's expiry), or list the webshop's categories and subcategories."
 ---
-<!-- version: 0.2.0 -->
+<!-- version: 0.2.1 -->
 
 # boerneloppen
 

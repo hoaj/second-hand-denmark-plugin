@@ -22,7 +22,7 @@ const COMMANDS: Record<string, { flags: FlagSpec; does: string }> = {
       "min-price": "lowest price in whole kroner",
       "max-price": "highest price in whole kroner",
       sort: "relevance (default, the sites interleaved), newest, price-asc or price-desc",
-      sites: "comma-separated site skills to search (default all)",
+      sites: "comma-separated site skills to search (default all but vinted, which only runs when named)",
       location: "a Danish town, village or postcode: narrows Facebook (centred on it), DBA, Gul og Gratis and Bilbasen (its region)",
       page: "1-based page, passed to every site",
     },

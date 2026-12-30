@@ -2,7 +2,7 @@
 name: facebook-marketplace
 description: "Use when the user wants to search second-hand listings on Facebook Marketplace (facebook.com/marketplace) near any Danish town, village or postcode, by words, category, price, radius, condition and age, read one listing in full (price, description, condition, photos, place, sold or not), or list its categories and the Danish places it searches from. Read-only, signed out, Danish listings only, up to about 100 results a search."
 ---
-<!-- version: 0.2.0 -->
+<!-- version: 0.2.1 -->
 
 # facebook-marketplace
 

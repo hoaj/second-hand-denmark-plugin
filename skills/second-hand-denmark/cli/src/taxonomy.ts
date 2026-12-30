@@ -24,6 +24,9 @@ export const SITES = [
 ] as const;
 export type SiteName = (typeof SITES)[number];
 
+/** Sites searched only when --sites names them: Vinted's Denmark-only check leaves few listings and takes about 20 s. */
+export const OPT_IN_SITES: readonly SiteName[] = ["vinted"];
+
 /** A mapping that means: the whole site, no --category. */
 export const WHOLE_SITE = "*";
 /** The sites that refuse a search with neither --category nor --query: their WHOLE_SITE keys need --query. */
@@ -371,8 +374,6 @@ export const CATEGORIES: Category[] = [
       dba: "mobility:car",
       guloggratis: "biler-og-koeretoejer/personbiler",
       bilbasen: "Car",
-      dab: "koretojer-1",
-      klaravik: "koretojer/lette-koretojer",
     },
   },
   {
@@ -382,8 +383,6 @@ export const CATEGORIES: Category[] = [
       dba: "mobility:van",
       guloggratis: "biler-og-koeretoejer/varebiler",
       bilbasen: "Van",
-      dab: "koretojer-1",
-      klaravik: "koretojer/lette-koretojer",
     },
   },
   {
@@ -416,7 +415,6 @@ export const CATEGORIES: Category[] = [
     sites: {
       dba: "mobility:boat",
       guloggratis: "baade-og-tilbehor/baade",
-      klaravik: "koretojer/bade-og-maritimt-udstyr",
     },
   },
   {

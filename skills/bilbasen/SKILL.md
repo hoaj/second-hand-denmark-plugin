@@ -2,7 +2,7 @@
 name: bilbasen
 description: "Use when the user wants to search used cars, vans, buses, trucks or motorhomes for sale on Bilbasen (bilbasen.dk), Denmark's largest car marketplace, by words, vehicle type, make, model, price, year, kilometres, fuel, region or distance and seller type (private sellers by default), read one listing in full (year, km, fuel, gear, equipment), or list its vehicle types, makes and models. Danish listings only. Read-only, no login."
 ---
-<!-- version: 0.2.0 -->
+<!-- version: 0.2.1 -->
 
 # bilbasen
 

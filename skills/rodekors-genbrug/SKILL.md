@@ -2,7 +2,7 @@
 name: rodekors-genbrug
 description: "Use when the user wants to find second-hand items in Røde Kors Genbrug's national webshop (rodekorsgenbrug.dk, the Danish Red Cross charity shops online): search listings by text, category, price, condition, shop and delivery, sorted by relevance, newest or price; show one listing with its description, condition, shop and pictures; or list the webshop's categories."
 ---
-<!-- version: 0.2.0 -->
+<!-- version: 0.2.1 -->
 
 # rodekors-genbrug
 

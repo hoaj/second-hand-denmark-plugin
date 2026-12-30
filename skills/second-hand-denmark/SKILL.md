@@ -2,7 +2,7 @@
 name: second-hand-denmark
 description: "Use when the user wants to find a used item, car, motorcycle or boat across Danish second-hand sites at once (DBA, Gul og Gratis, Facebook Marketplace, Vinted, Bilbasen, Sellpy, Røde Kors Genbrug, Børneloppen, Genbyg, Auktionshuset dab, Klaravik), from private sellers in Denmark, by one shared Danish category, words, price and town, sorted by newest or price, or wants one listing from any of them in full. Read-only, no login."
 ---
-<!-- version: 0.2.0 -->
+<!-- version: 0.2.1 -->
 
 # second-hand-denmark
 
@@ -15,7 +15,7 @@ description: "Use when the user wants to find a used item, car, motorcycle or bo
 | Command | Flags | Does |
 |---|---|---|
 | `shd categories` | | The shared categories: `key`, Danish `name`, and each site's own category id (`null`: not on that site, `"*"`: the whole site, searched without a category; Genbyg and Børneloppen then need `--query`) |
-| `shd search` | `--category <key>` a key from `categories`, required<br>`[--query <text>]` free text<br>`[--min-price <kr>]` `[--max-price <kr>]` whole kroner<br>`[--sort relevance\|newest\|price-asc\|price-desc]` default relevance<br>`[--sites dba,vinted,...]` only these sites<br>`[--location <place>]` any Danish town, village or postcode (`Viby, Aarhus` when names repeat)<br>`[--page <n>]` passed to every site | Every site that has the category at once, each with its own category id; private sellers and listings in Denmark only; the listings merged |
+| `shd search` | `--category <key>` a key from `categories`, required<br>`[--query <text>]` free text<br>`[--min-price <kr>]` `[--max-price <kr>]` whole kroner<br>`[--sort relevance\|newest\|price-asc\|price-desc]` default relevance<br>`[--sites dba,vinted,...]` only these sites (Vinted runs only when named here)<br>`[--location <place>]` any Danish town, village or postcode (`Viby, Aarhus` when names repeat)<br>`[--page <n>]` passed to every site | Every site that has the category at once, each with its own category id; private sellers and listings in Denmark only; the listings merged |
 | `shd show` | `--site <skill>` `--id <id or url>` from a search listing | One listing in full: description, condition, images, category, attributes, sold |
 | `shd sites` | | Each site skill: what it covers and its limits, its version, whether its binary is installed |
 | `shd check` | | Asks every site whether each mapped category id still exists |
@@ -44,13 +44,13 @@ Run `shd sites` for the full notes. In short:
 - **dba**: DBA's Markedspladsen, the largest, with given-away and wanted items too, and its vehicles (cars, motorcycles, scooters, ATVs, boats, caravans, motorhomes). No property.
 - **guloggratis**: Gul og Gratis, all categories, vehicles and boats included.
 - **facebook-marketplace**: read signed out, about 100 listings around the place from several page loads a few seconds apart (about 20 s). No vehicle category. Facebook shows a sign-in wall to an address that asks often, so search it sparingly (`--sites` without it for repeated searches).
-- **vinted**: clothes, kids' things, books, home, electronics; no furniture or vehicles. Each listing that may be Danish is checked on its own page, so a page holds 0 to 12 listings and clothes give few. vinted.dk allows about 15 listing pages a minute: don't repeat a search that includes Vinted within a minute.
+- **vinted**: searched only when `--sites` names it. Clothes, kids' things, books, home, electronics; no furniture or vehicles. Each listing that may be Danish is checked on its own page, so a page holds 0 to 12 listings and clothes give few. vinted.dk allows about 15 listing pages a minute: don't repeat a search that includes Vinted within a minute.
 - **bilbasen**: used cars, vans and motorhomes (`biler`, `varebiler`, `autocampere`), no leasing; most of Bilbasen is dealers', so private sellers are few. No motorcycles, caravans or boats.
 - **sellpy**: one business reseller, mostly clothes, ships everything.
 - **rodekors-genbrug**: Red Cross charity shops' webshop; furniture is mostly collected at the shop.
 - **boerneloppen**: children's goods only, from 16 stores; items sell within days.
 - **genbyg**: one business seller of reclaimed building materials in Kastrup.
-- **dab** and **klaravik**: auctions (businesses' surplus and bankruptcies; machines and tools). `priceDKK` is the current bid, not the final price; dab's is without the buyer's fee and VAT. Lots end within days and are mostly collected.
+- **dab** and **klaravik**: auctions (businesses' surplus and bankruptcies; machines and tools). `priceDKK` is the current bid, not the final price; dab's is without the buyer's fee and VAT. Lots end within days and are mostly collected. Not in the vehicle keys, which hold private sellers only: use the site skill directly for auction cars, vans or boats.
 
 ## When it fails
 
