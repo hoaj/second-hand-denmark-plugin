@@ -2,7 +2,7 @@
 name: dba
 description: "Use when the user wants to search second-hand listings on DBA (dba.dk), Denmark's largest marketplace: Markedspladsen by words, category, price, region, condition, seller type and listing type (for sale, given away, wanted), and its used cars, motorcycles, scooters, boats, caravans, motorhomes and machinery by make, year, kilometres and fuel; private sellers by default; read one listing in full, or list its categories. Read-only, no login."
 ---
-<!-- version: 0.2.1 -->
+<!-- version: 0.2.2 -->
 
 # dba
 

@@ -2,7 +2,7 @@
 name: guloggratis
 description: "Use when the user wants to search second-hand listings on Gul og Gratis (guloggratis.dk), Denmark's classifieds site, by words, category, price, area, postcode, distance from an address or seller type (private sellers unless asked otherwise, listings in Denmark only), read one listing in full, or list its categories and areas. Read-only, no login."
 ---
-<!-- version: 0.2.1 -->
+<!-- version: 0.2.2 -->
 
 # guloggratis
 

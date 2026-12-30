@@ -2,7 +2,7 @@
 name: second-hand-denmark
 description: "Use when the user wants to find a used item, car, motorcycle or boat across Danish second-hand sites at once (DBA, Gul og Gratis, Facebook Marketplace, Vinted, Bilbasen, Sellpy, Røde Kors Genbrug, Børneloppen, Genbyg, Auktionshuset dab, Klaravik), from private sellers in Denmark, by one shared Danish category, words, price and town, sorted by newest or price, or wants one listing from any of them in full. Read-only, no login."
 ---
-<!-- version: 0.2.1 -->
+<!-- version: 0.2.2 -->
 
 # second-hand-denmark
 

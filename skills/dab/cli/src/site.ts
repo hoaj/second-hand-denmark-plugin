@@ -7,7 +7,7 @@ export default defineSite({
   plugin: "second-hand-denmark",
   skill: "dab",
   repo: "hoaj/second-hand-denmark-plugin",
-  version: "0.2.1",
+  version: "0.2.2",
   generatedWith: "0.37.0",
   origin: "https://www.auktionshuset.dk",
   graphqlPath: "/graphql",

@@ -2,7 +2,7 @@
 name: sellpy
 description: "Use when the user wants to find second-hand clothes, shoes, home goods, toys, books or beauty products on Sellpy (sellpy.dk), the Danish online second-hand shop: search listings by text, category, price, brand, size, colour, condition or segment, sorted by relevance, newest or price; show one listing with its photos, measurements and price drop; or list Sellpy's category tree with item counts."
 ---
-<!-- version: 0.2.1 -->
+<!-- version: 0.2.2 -->
 
 # sellpy
 

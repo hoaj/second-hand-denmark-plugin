@@ -2,7 +2,7 @@
 name: vinted
 description: "Use when the user wants to search second-hand clothes, shoes, kids' things, books, home and electronics on Vinted (vinted.dk) by words, category, price, condition and brand, read one Vinted listing in full, or list Vinted's categories. Only listings from sellers in Denmark, private sellers by default. Read-only, no login."
 ---
-<!-- version: 0.2.1 -->
+<!-- version: 0.2.2 -->
 
 # vinted
 
