@@ -2,7 +2,7 @@
 name: klaravik
 description: "Use when the user wants to search Klaravik (klaravik.dk), the Danish online auction house for used machines, tools and vehicles (construction, farming, forestry, lifts, cars and trucks, workshop gear and Torvet's mixed lots), by words, category, region, reserve status and current bid, look up recently sold auctions and what they went for, read one auction in full (specs, condition, place, VAT, reserve, end time), or list its categories with counts. Read-only, no login."
 ---
-<!-- version: 0.1.0 -->
+<!-- version: 0.2.0 -->
 
 # klaravik
 

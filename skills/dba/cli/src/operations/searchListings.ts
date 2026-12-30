@@ -35,7 +35,8 @@ export default defineOperation({
     category: z.string().optional(),
     sub_category: z.string().optional(),
     product_category: z.string().optional(),
-    location: z.string().optional(),
+    // A region or town id; `listing search` sends DBA's twelve Danish regions when none is named.
+    location: z.array(z.string()).optional(),
     price_from: z.string().optional(),
     price_to: z.string().optional(),
     condition: z.string().optional(),

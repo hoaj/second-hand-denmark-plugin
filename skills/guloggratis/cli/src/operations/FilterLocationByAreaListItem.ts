@@ -1,5 +1,6 @@
 // From captures/listing-search/FilterLocationByAreaListItem.shape.json: the area column of the
-// search page. The values are the slugs the search's `area` filter takes (regions and their towns).
+// search page. The values are the slugs the search's `area` filter takes (countries, regions and their
+// towns); a country's countryCode tells Danish areas (DK, GL, FO) from foreign ones.
 import { z } from "zod";
 import { defineOperation } from "../runtime/operation";
 
@@ -11,7 +12,7 @@ export default defineOperation({
   graphql: `query FilterLocationByAreaListItem($filterQuery: SearchFiltersInput!) {
   filterAreasGrouped(filterQuery: $filterQuery) {
     countries {
-      country { value title count }
+      country { countryCode value title count }
       regions {
         region { value title count }
         cities { value title count }
@@ -25,7 +26,7 @@ export default defineOperation({
   response: z.object({
     data: z.object({
       filterAreasGrouped: z.object({
-        countries: z.array(z.object({ country: area, regions: z.array(z.object({ region: area, cities: z.array(area) })) })),
+        countries: z.array(z.object({ country: area.extend({ countryCode: z.string().min(1) }), regions: z.array(z.object({ region: area, cities: z.array(area) })) })),
       }),
     }),
   }),

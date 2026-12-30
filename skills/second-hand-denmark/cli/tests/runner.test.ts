@@ -10,20 +10,20 @@ test("from source, the skills dir is the plugin's skills/ folder", () => {
   expect(skillsDir()).toBe(join(import.meta.dir, "..", "..", ".."));
 });
 
-test("an installed binary wins", async () => {
+test("from source, the skill's main.ts runs with bun, even where a binary is installed", async () => {
   const dir = skills();
   mkdirSync(join(dir, "dba", "bin"), { recursive: true });
   mkdirSync(join(dir, "dba", "cli", "src"), { recursive: true });
   writeFileSync(join(dir, "dba", "cli", "src", "main.ts"), "");
   writeFileSync(binaryPath("dba", dir), "");
-  expect(await commandFor("dba", dir)).toEqual([binaryPath("dba", dir)]);
+  expect(await commandFor("dba", dir)).toEqual([process.execPath, join(dir, "dba", "cli", "src", "main.ts")]);
 });
 
-test("without a binary, from source, it runs the skill's main.ts with bun", async () => {
+test("an installed binary runs when the skill has no source", async () => {
   const dir = skills();
-  mkdirSync(join(dir, "dba", "cli", "src"), { recursive: true });
-  writeFileSync(join(dir, "dba", "cli", "src", "main.ts"), "");
-  expect(await commandFor("dba", dir)).toEqual([process.execPath, join(dir, "dba", "cli", "src", "main.ts")]);
+  mkdirSync(join(dir, "dba", "bin"), { recursive: true });
+  writeFileSync(binaryPath("dba", dir), "");
+  expect(await commandFor("dba", dir)).toEqual([binaryPath("dba", dir)]);
 });
 
 test("with neither, install.sh fetches the binary once", async () => {

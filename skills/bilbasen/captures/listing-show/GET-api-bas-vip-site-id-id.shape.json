@@ -1,0 +1,101 @@
+{
+  "operation": "GET /api/bas-vip-site/:id/:id",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.bilbasen.dk",
+  "method": "GET",
+  "path": "/api/bas-vip-site/:id/:id",
+  "request": {
+    "headers": {
+      "accept": "application/json",
+      "content-type": "application/json",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "alt-svc": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "server": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-frame-options": null,
+        "x-powered-by": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "partners": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "layoutType": {
+                    "type": "string"
+                  },
+                  "position": {
+                    "type": "string"
+                  },
+                  "heading": {
+                    "type": "string"
+                  },
+                  "provider": {
+                    "type": "string"
+                  },
+                  "textLines": {
+                    "type": "array"
+                  },
+                  "action": {
+                    "type": "object",
+                    "fields": {
+                      "rel": {
+                        "type": "string"
+                      },
+                      "href": {
+                        "type": "string"
+                      },
+                      "caption": {
+                        "type": "string"
+                      },
+                      "gaTrackingText": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "logo": {
+                    "type": "object",
+                    "fields": {
+                      "url": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "requiresBridgeTracking": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

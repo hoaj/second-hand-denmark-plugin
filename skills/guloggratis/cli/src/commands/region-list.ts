@@ -5,7 +5,7 @@ import { AREA_QUERY, SITE, areas } from "../lib/guloggratis";
 
 export default defineCommand({
   name: "region list",
-  summary: "Every area `listing search --region` takes: the country, its regions and their towns, with listing counts",
+  summary: "Every area `listing search --region` takes: Denmark (and Færøerne and Grønland when they have listings), its regions and their towns, with listing counts; areas abroad are left out",
   args: z.object({}),
   uses: [FilterLocationByAreaListItem],
   output: z.object({

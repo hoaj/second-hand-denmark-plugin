@@ -2,6 +2,7 @@ import { z } from "zod";
 import { defineCommand, inputFailure } from "../runtime/command";
 import getListing from "../operations/getListing";
 import { isoFromSeconds, kroner, listingUrl } from "../lib/relay";
+import { isDanishListingPage } from "../lib/places";
 
 /** The listing id from an id or a Marketplace URL (`/marketplace/item/<id>/`). */
 function listingId(input: string): string | undefined {
@@ -35,6 +36,9 @@ export default defineCommand({
     if (!id) inputFailure("--id must be a Marketplace listing id (digits) or its URL (https://www.facebook.com/marketplace/item/<id>/).");
     const { listing: l } = await call(getListing, { id: id! });
     if (!l) inputFailure(`No public Marketplace listing ${id}: it does not exist, was removed, or is not shown to signed-out visitors.`);
+    // Denmark only: the page names the listing's place ("Sønderborg, Danmark", "Toftlund, Tønder"; "Malmö, M" in Sweden)
+    // and its city page.
+    if (!isDanishListingPage(l!.location_text?.text, l!.location_vanity_or_id)) inputFailure(`Marketplace listing ${id} is not in Denmark (or does not say where it is): this skill shows Danish listings only.`);
     const attrs = (l!.attribute_data ?? []).flatMap((a) => {
       const value = a.label || a.value;
       return a.attribute_name && value ? [{ name: a.attribute_name, value }] : [];

@@ -56,17 +56,36 @@ export function title(raw: string, fields: { slug: string; value: string | null 
 }
 
 type Area = { value: string; title: string; count: number | null };
-type AreaTree = { countries: { country: Area; regions: { region: Area; cities: Area[] }[] }[] };
+type AreaTree = { countries: { country: Area & { countryCode: string }; regions: { region: Area; cities: Area[] }[] }[] };
 
-/** Every area the search's --region takes, as `region list` prints it: countries, their regions, then their towns. */
+/** Færøerne and Grønland count as Danish; every other country's listings are left out. */
+const DANISH = new Set(["DK", "FO", "GL"]);
+const isDanish = (c: { country: { countryCode: string } }) => DANISH.has(c.country.countryCode.toUpperCase());
+
+/** Every area the search's --region takes, as `region list` prints it: the Danish countries, their regions, then their towns. */
 export const areas = (t: AreaTree) =>
-  t.countries.flatMap(({ country, regions }) => [
+  t.countries.filter(isDanish).flatMap(({ country, regions }) => [
     { id: country.value, name: country.title, parentId: null, count: country.count },
     ...regions.flatMap(({ region, cities }) => [
       { id: region.value, name: region.title, parentId: country.value, count: region.count },
       ...cities.map((c) => ({ id: c.value, name: c.title, parentId: region.value, count: c.count })),
     ]),
   ]);
+
+/** The country slugs the search's `area` filter takes, Danish (the default area) or foreign. */
+export const countries = (t: AreaTree, danish: boolean) => t.countries.filter((c) => isDanish(c) === danish).map((c) => c.country.value);
+
+/**
+ * Whether a listing's postcode can be Danish: four digits 0800-9990 (Grønland's 39xx included) or
+ * Færøerne's three digits 100-970. The site's country tag alone is not enough: it tags a listing at
+ * 25358 Horst (Germany) Grønland and one at 000003730 Saint-Jean-de-Losne (France) Danmark.
+ * A listing with no postcode can't be told this way and passes.
+ */
+export function danishZipcode(zip: string | null) {
+  if (zip == null) return true;
+  const n = Number(zip);
+  return /^\d{4}$/.test(zip) ? n >= 800 && n <= 9990 : /^\d{3}$/.test(zip) && n >= 100 && n <= 970;
+}
 
 /** The filter query the area list needs: the same as the site's search page sends with no filter. */
 export const AREA_QUERY = { filterQuery: { sorting: "Relevancy", weapons: true, categoryFields: [] } };

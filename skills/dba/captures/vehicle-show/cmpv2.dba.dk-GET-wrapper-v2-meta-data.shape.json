@@ -1,0 +1,114 @@
+{
+  "operation": "GET /wrapper/v2/meta-data",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": "cmpv2.dba.dk",
+  "method": "GET",
+  "path": "/wrapper/v2/meta-data",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "hasCsp": {
+          "type": "string"
+        },
+        "accountId": {
+          "type": "string"
+        },
+        "env": {
+          "type": "string"
+        },
+        "metadata": {
+          "type": "string"
+        },
+        "propertyId": {
+          "type": "string"
+        },
+        "scriptVersion": {
+          "type": "string"
+        },
+        "scriptType": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-headers": null,
+        "access-control-allow-methods": null,
+        "access-control-allow-origin": null,
+        "age": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-type": "application/json",
+        "date": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-powered-by": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "gdpr": {
+              "type": "object",
+              "fields": {
+                "additionsChangeDate": {
+                  "type": "string",
+                  "format": "datetime"
+                },
+                "getMessageAlways": {
+                  "type": "boolean"
+                },
+                "legalBasisChangeDate": {
+                  "type": "string",
+                  "format": "datetime"
+                },
+                "sample": {
+                  "type": "boolean"
+                },
+                "version": {
+                  "type": "number"
+                },
+                "_id": {
+                  "type": "string"
+                },
+                "applies": {
+                  "type": "boolean"
+                },
+                "sampleRate": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0
+}

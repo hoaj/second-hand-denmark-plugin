@@ -5,109 +5,109 @@
       "id": "4340",
       "name": "Ridning",
       "parentId": "4332",
-      "count": 221725
+      "count": 221694
     },
     {
       "id": "4333",
       "name": "Cykling",
       "parentId": "4332",
-      "count": 188153
+      "count": 188246
     },
     {
       "id": "4334",
       "name": "Fitness, løb og yoga",
       "parentId": "4332",
-      "count": 101266
+      "count": 101206
     },
     {
       "id": "4335",
       "name": "Udendørssport",
       "parentId": "4332",
-      "count": 98480
+      "count": 98510
     },
     {
       "id": "4344",
       "name": "Vintersport",
       "parentId": "4332",
-      "count": 64695
+      "count": 64634
     },
     {
       "id": "4336",
       "name": "Vandsport",
       "parentId": "4332",
-      "count": 62887
+      "count": 62871
     },
     {
       "id": "4337",
       "name": "Holdsport",
       "parentId": "4332",
-      "count": 56983
+      "count": 57040
     },
     {
       "id": "4341",
       "name": "Skateboards og løbehjul",
       "parentId": "4332",
-      "count": 54480
+      "count": 54503
     },
     {
       "id": "4342",
       "name": "Boksning og kampsport",
       "parentId": "4332",
-      "count": 27407
+      "count": 27378
     },
     {
       "id": "4343",
       "name": "Selskabssport og havespil",
       "parentId": "4332",
-      "count": 24250
+      "count": 24260
     },
     {
       "id": "4338",
       "name": "Ketsjersport",
       "parentId": "4332",
-      "count": 17607
+      "count": 17638
     },
     {
       "id": "4339",
       "name": "Golf",
       "parentId": "4332",
-      "count": 11613
+      "count": 11585
     },
     {
       "id": "1904",
       "name": "Kvinder",
       "parentId": null,
-      "count": 72466
+      "count": 48337
     },
     {
       "id": "1193",
       "name": "Børn",
       "parentId": null,
-      "count": 29324
+      "count": 22768
     },
     {
       "id": "5",
       "name": "Mænd",
       "parentId": null,
-      "count": 14713
+      "count": 8758
     },
     {
       "id": "2309",
       "name": "Bøger og medier",
       "parentId": null,
-      "count": 8067
+      "count": 5196
     },
     {
       "id": "1918",
       "name": "Bolig",
       "parentId": null,
-      "count": 5396
+      "count": 3934
     },
     {
       "id": "2994",
       "name": "Elektronik",
       "parentId": null,
-      "count": 2902
+      "count": 1792
     },
     {
       "id": "4824",
@@ -125,433 +125,433 @@
       "id": "1195",
       "name": "Tøj til piger",
       "parentId": "1193",
-      "count": 65232
+      "count": 23815
     },
     {
       "id": "1194",
       "name": "Tøj til drenge",
       "parentId": "1193",
-      "count": 58879
+      "count": 22273
     },
     {
       "id": "1499",
       "name": "Legetøj",
       "parentId": "1193",
-      "count": 34035
-    },
-    {
-      "id": "1498",
-      "name": "Møbler og indretning",
-      "parentId": "1193",
-      "count": 1950
+      "count": 10301
     },
     {
       "id": "3296",
       "name": "Søvn og sengetøj",
       "parentId": "1193",
-      "count": 1944
+      "count": 773
     },
     {
       "id": "1496",
       "name": "Klapvogne, bæreseler og autostole",
       "parentId": "1193",
-      "count": 1725
+      "count": 749
+    },
+    {
+      "id": "1498",
+      "name": "Møbler og indretning",
+      "parentId": "1193",
+      "count": 728
     },
     {
       "id": "3432",
       "name": "Amning og madning",
       "parentId": "1193",
-      "count": 1587
+      "count": 672
     },
     {
       "id": "3393",
       "name": "Badning og bleskift",
       "parentId": "1193",
-      "count": 758
+      "count": 308
     },
     {
       "id": "1502",
       "name": "Andre artikler til børn",
       "parentId": "1193",
-      "count": 644
+      "count": 273
     },
     {
       "id": "1501",
       "name": "Skoleartikler",
       "parentId": "1193",
-      "count": 552
-    },
-    {
-      "id": "3427",
-      "name": "Børnesikring og sikkerhedsudstyr",
-      "parentId": "1193",
-      "count": 162
+      "count": 199
     },
     {
       "id": "3419",
       "name": "Sundhed og graviditet",
       "parentId": "1193",
-      "count": 156
+      "count": 64
+    },
+    {
+      "id": "3427",
+      "name": "Børnesikring og sikkerhedsudstyr",
+      "parentId": "1193",
+      "count": 41
     },
     {
       "id": "4",
       "name": "Tøj",
       "parentId": "1904",
-      "count": 170494
-    },
-    {
-      "id": "1187",
-      "name": "Tilbehør",
-      "parentId": "1904",
-      "count": 16971
+      "count": 69329
     },
     {
       "id": "16",
       "name": "Sko",
       "parentId": "1904",
-      "count": 16070
+      "count": 6928
+    },
+    {
+      "id": "1187",
+      "name": "Tilbehør",
+      "parentId": "1904",
+      "count": 6315
     },
     {
       "id": "19",
       "name": "Tasker",
       "parentId": "1904",
-      "count": 7569
+      "count": 3165
     },
     {
       "id": "146",
       "name": "Skønhed",
       "parentId": "1904",
-      "count": 6370
+      "count": 2329
     },
     {
       "id": "2050",
       "name": "Tøj",
       "parentId": "5",
-      "count": 197414
+      "count": 95493
     },
     {
       "id": "1231",
       "name": "Sko",
       "parentId": "5",
-      "count": 26944
+      "count": 12597
     },
     {
       "id": "82",
       "name": "Tilbehør",
       "parentId": "5",
-      "count": 21476
+      "count": 10416
     },
     {
       "id": "139",
       "name": "Personlig pleje",
       "parentId": "5",
-      "count": 2929
+      "count": 1361
     },
     {
       "id": "3002",
       "name": "Videospil og konsoller",
       "parentId": "2994",
-      "count": 497817
+      "count": 497591
     },
     {
       "id": "3565",
       "name": "Mobiltelefoner og kommunikation",
       "parentId": "2994",
-      "count": 465781
+      "count": 465821
     },
     {
       "id": "2995",
       "name": "Andre enheder og tilbehør",
       "parentId": "2994",
-      "count": 326447
+      "count": 326563
     },
     {
       "id": "3564",
       "name": "Computere og tilbehør",
       "parentId": "2994",
-      "count": 260674
+      "count": 260634
     },
     {
       "id": "3566",
       "name": "Lyd, hovedtelefoner og hi-fi",
       "parentId": "2994",
-      "count": 157319
+      "count": 157337
     },
     {
       "id": "3569",
       "name": "Elektronik til skønhed og personlig pleje",
       "parentId": "2994",
-      "count": 139505
+      "count": 139500
     },
     {
       "id": "3004",
       "name": "Wearables",
       "parentId": "2994",
-      "count": 96335
+      "count": 96337
     },
     {
       "id": "3054",
       "name": "Kameraer og tilbehør",
       "parentId": "2994",
-      "count": 84748
+      "count": 84781
     },
     {
       "id": "3568",
       "name": "TV og hjemmebiograf",
       "parentId": "2994",
-      "count": 35340
+      "count": 35331
     },
     {
       "id": "3567",
       "name": "Tablets, e-læsere og tilbehør",
       "parentId": "2994",
-      "count": 33356
+      "count": 33366
     },
     {
       "id": "3823",
       "name": "Dekorativt tilbehør",
       "parentId": "1934",
-      "count": 422044
+      "count": 422039
     },
     {
       "id": "1935",
       "name": "Stearinlys og duft til hjemmet",
       "parentId": "1934",
-      "count": 342568
+      "count": 342573
     },
     {
       "id": "3846",
       "name": "Vægdekoration",
       "parentId": "1934",
-      "count": 258415
+      "count": 258184
     },
     {
       "id": "1939",
       "name": "Opbevaring og organisering",
       "parentId": "1934",
-      "count": 232500
+      "count": 232438
     },
     {
       "id": "3834",
       "name": "Belysning",
       "parentId": "1934",
-      "count": 232400
+      "count": 232433
     },
     {
       "id": "1940",
       "name": "Vaser",
       "parentId": "1934",
-      "count": 203942
+      "count": 203900
     },
     {
       "id": "3822",
       "name": "Skulpturer og figurer",
       "parentId": "1934",
-      "count": 180383
+      "count": 180306
     },
     {
       "id": "1937",
       "name": "Billed- og fotorammer",
       "parentId": "1934",
-      "count": 131909
+      "count": 131892
     },
     {
       "id": "3830",
       "name": "Kunstige planter og blomster",
       "parentId": "1934",
-      "count": 48285
+      "count": 48288
     },
     {
       "id": "1936",
       "name": "Ure",
       "parentId": "1934",
-      "count": 34631
+      "count": 34606
     },
     {
       "id": "1941",
       "name": "Udstillingshylder",
       "parentId": "1934",
-      "count": 28866
+      "count": 28851
     },
     {
       "id": "1938",
       "name": "Spejle",
       "parentId": "1934",
-      "count": 24806
+      "count": 24807
     },
     {
       "id": "3833",
       "name": "Pejsetilbehør",
       "parentId": "1934",
-      "count": 2826
+      "count": 2824
     },
     {
       "id": "1934",
       "name": "Tilbehør til hjemmet",
       "parentId": "1918",
-      "count": 131967
+      "count": 71974
     },
     {
       "id": "1920",
       "name": "Bordservice",
       "parentId": "1918",
-      "count": 62171
+      "count": 34954
     },
     {
       "id": "1919",
       "name": "Tekstiler",
       "parentId": "1918",
-      "count": 42097
+      "count": 23320
     },
     {
       "id": "2915",
       "name": "Fester og højtider",
       "parentId": "1918",
-      "count": 35479
+      "count": 16684
     },
     {
       "id": "5106",
       "name": "Kæledyr",
       "parentId": "1918",
-      "count": 25334
+      "count": 13261
     },
     {
       "id": "3811",
       "name": "Værktøj og gør-det-selv",
       "parentId": "1918",
-      "count": 21702
+      "count": 11566
     },
     {
       "id": "3477",
       "name": "Køkkenredskaber",
       "parentId": "1918",
-      "count": 15076
+      "count": 8555
     },
     {
       "id": "3474",
       "name": "Små husholdningsmaskiner",
       "parentId": "1918",
-      "count": 11152
+      "count": 6144
     },
     {
       "id": "5428",
       "name": "Kontorartikler",
       "parentId": "1918",
-      "count": 10675
+      "count": 5804
     },
     {
       "id": "3478",
       "name": "Husholdningsbrug",
       "parentId": "1918",
-      "count": 8196
+      "count": 4353
     },
     {
       "id": "3476",
       "name": "Køkkengrej og bageudstyr",
       "parentId": "1918",
-      "count": 6924
+      "count": 3816
     },
     {
       "id": "3812",
       "name": "Have og udendørs",
       "parentId": "1918",
-      "count": 5816
+      "count": 3277
     },
     {
       "id": "2312",
       "name": "Bøger",
       "parentId": "2309",
-      "count": 151851
+      "count": 69369
     },
     {
       "id": "3036",
       "name": "Musik",
       "parentId": "2309",
-      "count": 19833
+      "count": 8312
     },
     {
       "id": "3037",
       "name": "Video",
       "parentId": "2309",
-      "count": 13361
+      "count": 5062
     },
     {
       "id": "5424",
       "name": "Magasiner",
       "parentId": "2309",
-      "count": 4875
+      "count": 2213
     },
     {
       "id": "4874",
       "name": "Samlekort",
       "parentId": "4824",
-      "count": 119018
+      "count": 74303
     },
     {
       "id": "5151",
       "name": "Krea og håndarbejde",
       "parentId": "4824",
-      "count": 41752
+      "count": 27982
     },
     {
       "id": "4882",
       "name": "Puslespil",
       "parentId": "4824",
-      "count": 25388
+      "count": 17262
     },
     {
       "id": "4881",
       "name": "Brætspil",
       "parentId": "4824",
-      "count": 20123
+      "count": 13579
     },
     {
       "id": "4901",
       "name": "Samleobjekter",
       "parentId": "4824",
-      "count": 15414
+      "count": 10086
     },
     {
       "id": "4895",
       "name": "Mønter og pengesedler",
       "parentId": "4824",
-      "count": 6353
+      "count": 4129
     },
     {
       "id": "4906",
       "name": "Opbevaring af samleobjekter",
       "parentId": "4824",
-      "count": 4782
+      "count": 3315
     },
     {
       "id": "4894",
       "name": "Postkort",
       "parentId": "4824",
-      "count": 4396
+      "count": 3203
     },
     {
       "id": "4888",
       "name": "Frimærker",
       "parentId": "4824",
-      "count": 3968
+      "count": 2647
     },
     {
       "id": "4825",
       "name": "Musikinstrumenter og udstyr",
       "parentId": "4824",
-      "count": 3963
+      "count": 2474
     },
     {
       "id": "4883",
       "name": "Bræt- og miniaturespil",
       "parentId": "4824",
-      "count": 1553
+      "count": 910
     },
     {
       "id": "4916",
       "name": "Tilbehør til gaming",
       "parentId": "4824",
-      "count": 1257
+      "count": 799
     }
   ]
 }

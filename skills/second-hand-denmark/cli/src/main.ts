@@ -14,19 +14,19 @@ const EXIT = { ok: 0, bug: 1, input: 2, broken: 3 } as const;
 
 type FlagSpec = Record<string, string>;
 const COMMANDS: Record<string, { flags: FlagSpec; does: string }> = {
-  categories: { flags: {}, does: "The uniform categories: key, Danish name, and each site's category id (null: not on that site; \"*\": the whole site, searched with --query only)" },
+  categories: { flags: {}, does: "The uniform categories: key, Danish name, and each site's category id (null: not on that site; \"*\": the whole site, searched without a category; Genbyg and Børneloppen then need --query)" },
   search: {
     flags: {
-      query: "free text (needed unless --category is given)",
-      category: "a key from `categories`",
+      category: "a key from `categories` (required)",
+      query: "free text (optional)",
       "min-price": "lowest price in whole kroner",
       "max-price": "highest price in whole kroner",
       sort: "relevance (default, the sites interleaved), newest, price-asc or price-desc",
       sites: "comma-separated site skills to search (default all)",
-      location: "a city (København, Aarhus, Odense, Aalborg and 17 more): narrows Facebook, DBA and Gul og Gratis",
+      location: "a Danish town, village or postcode: narrows Facebook (centred on it), DBA, Gul og Gratis and Bilbasen (its region)",
       page: "1-based page, passed to every site",
     },
-    does: "Search every site at once and merge the listings",
+    does: "Search every site that has the category at once, private sellers and listings in Denmark only, and merge the listings",
   },
   show: { flags: { site: "the site skill a listing came from", id: "the listing's id or URL" }, does: "One listing in full, from its site's `listing show`" },
   sites: { flags: {}, does: "Each site skill: what it covers and its limits, its version, and whether its binary is installed" },
@@ -107,8 +107,8 @@ export async function run(argv: string[], runner: Run = runSite): Promise<Outcom
         code: EXIT.ok,
       };
     case "search": {
-      if (!f.query && !f.category) throw new InputError("give --query, --category or both; `categories` lists the category keys");
-      if (f.category && !CATEGORIES.some((c) => c.key === f.category)) {
+      if (!f.category) throw new InputError(`give --category, one of: ${CATEGORIES.map((c) => c.key).join(", ")}`);
+      if (!CATEGORIES.some((c) => c.key === f.category)) {
         throw new InputError(`unknown --category "${f.category}"; keys: ${CATEGORIES.map((c) => c.key).join(", ")}`);
       }
       const sort = (f.sort ?? "relevance") as Sort;

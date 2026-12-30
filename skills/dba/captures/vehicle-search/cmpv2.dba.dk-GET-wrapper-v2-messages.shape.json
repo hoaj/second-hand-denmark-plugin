@@ -1,0 +1,490 @@
+{
+  "operation": "GET /wrapper/v2/messages",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "xhr",
+  "host": "cmpv2.dba.dk",
+  "method": "GET",
+  "path": "/wrapper/v2/messages",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "hasCsp": {
+          "type": "string"
+        },
+        "env": {
+          "type": "string"
+        },
+        "body": {
+          "type": "string"
+        },
+        "localState": {
+          "type": "string"
+        },
+        "metadata": {
+          "type": "string"
+        },
+        "nonKeyedLocalState": {
+          "type": "string"
+        },
+        "ch": {
+          "type": "string"
+        },
+        "scriptVersion": {
+          "type": "string"
+        },
+        "scriptType": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-headers": null,
+        "access-control-allow-methods": null,
+        "access-control-allow-origin": null,
+        "age": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-powered-by": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "propertyId": {
+              "type": "number"
+            },
+            "propertyPriorityData": {
+              "type": "object",
+              "fields": {
+                "stage_message_limit": {
+                  "type": "number"
+                },
+                "site_id": {
+                  "type": "number"
+                },
+                "public_campaign_type_priority": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "multi_campaign_enabled": {
+                  "type": "boolean"
+                },
+                "stage_campaign_type_priority": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "public_message_limit": {
+                  "type": "number"
+                }
+              }
+            },
+            "campaigns": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "type": {
+                    "type": "string"
+                  },
+                  "message": {
+                    "type": "object",
+                    "fields": {
+                      "message_json": {
+                        "type": "object",
+                        "fields": {
+                          "message_json_string": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          },
+                          "settings": {
+                            "type": "object",
+                            "fields": {
+                              "languages": {
+                                "type": "object",
+                                "fields": {
+                                  "EN": {
+                                    "type": "object",
+                                    "fields": {
+                                      "iframeTitle": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "DA": {
+                                    "type": "object",
+                                    "fields": {
+                                      "iframeTitle": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "iframeTitle": {
+                                "type": "string"
+                              },
+                              "vendorList": {
+                                "type": "string"
+                              },
+                              "selectedLanguage": {
+                                "type": "string"
+                              },
+                              "useStacks": {
+                                "type": "boolean"
+                              },
+                              "consentOnlyStacks": {
+                                "type": "boolean"
+                              },
+                              "defaultLanguage": {
+                                "type": "string"
+                              },
+                              "veilOpacity": {
+                                "type": "number"
+                              },
+                              "showVeil": {
+                                "type": "boolean"
+                              },
+                              "width": {
+                                "type": "object",
+                                "fields": {
+                                  "type": {
+                                    "type": "string"
+                                  },
+                                  "value": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "lockScroll": {
+                                "type": "boolean"
+                              },
+                              "supportedLanguages": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                }
+                              },
+                              "padding": {
+                                "type": "object",
+                                "fields": {
+                                  "paddingLeft": {
+                                    "type": "number"
+                                  },
+                                  "paddingRight": {
+                                    "type": "number"
+                                  },
+                                  "paddingTop": {
+                                    "type": "number"
+                                  },
+                                  "paddingBottom": {
+                                    "type": "number"
+                                  }
+                                }
+                              },
+                              "useSafeArea": {
+                                "type": "boolean"
+                              },
+                              "border": {
+                                "type": "object",
+                                "fields": {
+                                  "borderWidth": {
+                                    "type": "number"
+                                  },
+                                  "borderColor": {
+                                    "type": "string"
+                                  },
+                                  "borderTopLeftRadius": {
+                                    "type": "number"
+                                  },
+                                  "borderTopRightRadius": {
+                                    "type": "number"
+                                  },
+                                  "borderBottomLeftRadius": {
+                                    "type": "number"
+                                  },
+                                  "borderBottomRightRadius": {
+                                    "type": "number"
+                                  },
+                                  "borderStyle": {
+                                    "type": "string"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "signature": {
+                            "type": "array",
+                            "items": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      },
+                      "message_choice": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "fields": {
+                            "choice_id": {
+                              "type": "number"
+                            },
+                            "type": {
+                              "type": "number"
+                            },
+                            "iframe_url": {
+                              "type": "null"
+                            },
+                            "button_text": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      },
+                      "site_id": {
+                        "type": "number"
+                      },
+                      "language": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "messageMetaData": {
+                    "type": "object",
+                    "fields": {
+                      "messageId": {
+                        "type": "number"
+                      },
+                      "prtnUUID": {
+                        "type": "string"
+                      },
+                      "msgDescription": {
+                        "type": "string"
+                      },
+                      "bucket": {
+                        "type": "number"
+                      },
+                      "categoryId": {
+                        "type": "number"
+                      },
+                      "subCategoryId": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "actions": {
+                    "type": "array"
+                  },
+                  "cookies": {
+                    "type": "array"
+                  },
+                  "euconsent": {
+                    "type": "string"
+                  },
+                  "grants": {
+                    "type": "record",
+                    "values": {
+                      "type": "object",
+                      "fields": {
+                        "vendorGrant": {
+                          "type": "boolean"
+                        },
+                        "purposeGrants": {
+                          "type": "record",
+                          "values": {
+                            "type": "boolean"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "addtlConsent": {
+                    "type": "string"
+                  },
+                  "customVendorsResponse": {
+                    "type": "object",
+                    "fields": {
+                      "consentedVendors": {
+                        "type": "array"
+                      },
+                      "consentedPurposes": {
+                        "type": "array"
+                      },
+                      "legIntPurposes": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "fields": {
+                            "_id": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "childPmId": {
+                    "type": "null"
+                  },
+                  "hasLocalData": {
+                    "type": "boolean"
+                  },
+                  "dateCreated": {
+                    "type": "string",
+                    "format": "datetime"
+                  },
+                  "expirationDate": {
+                    "type": "string",
+                    "format": "datetime"
+                  },
+                  "consentStatus": {
+                    "type": "object",
+                    "fields": {
+                      "rejectedAny": {
+                        "type": "boolean"
+                      },
+                      "rejectedLI": {
+                        "type": "boolean"
+                      },
+                      "consentedAll": {
+                        "type": "boolean"
+                      },
+                      "granularStatus": {
+                        "type": "object",
+                        "fields": {
+                          "vendorConsent": {
+                            "type": "string"
+                          },
+                          "vendorLegInt": {
+                            "type": "string"
+                          },
+                          "purposeConsent": {
+                            "type": "string"
+                          },
+                          "purposeLegInt": {
+                            "type": "string"
+                          },
+                          "previousOptInAll": {
+                            "type": "boolean"
+                          },
+                          "defaultConsent": {
+                            "type": "boolean"
+                          }
+                        }
+                      },
+                      "hasConsentData": {
+                        "type": "boolean"
+                      },
+                      "consentedToAny": {
+                        "type": "boolean"
+                      }
+                    }
+                  }
+                },
+                "optional": [
+                  "actions",
+                  "addtlConsent",
+                  "childPmId",
+                  "consentStatus",
+                  "cookies",
+                  "customVendorsResponse",
+                  "dateCreated",
+                  "euconsent",
+                  "expirationDate",
+                  "grants",
+                  "hasLocalData",
+                  "message",
+                  "messageMetaData",
+                  "url"
+                ]
+              }
+            },
+            "errors": {
+              "type": "array"
+            },
+            "localState": {
+              "type": "string"
+            },
+            "nonKeyedLocalState": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "htmlInJson": [
+        {
+          "path": "campaigns[].message.message_json.settings.languages.EN.iframeTitle",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true
+            }
+          ]
+        },
+        {
+          "path": "campaigns[].message.message_json.settings.languages.DA.iframeTitle",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true
+            }
+          ]
+        },
+        {
+          "path": "campaigns[].message.message_json.settings.iframeTitle",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

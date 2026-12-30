@@ -1,8 +1,8 @@
 // `search`: runs every site skill in scope at once, each with its own category id, and merges the listings.
 import { z } from "zod";
 import { failureReason, type Run } from "./runner";
-import { PLACES, findPlace, type Place } from "./sites";
-import { SITES, WHOLE_SITE, siteCategory, type SiteName } from "./taxonomy";
+import { MIXED_SITES, PRIVATE_FLAG_SITES, findPlace, type Place } from "./sites";
+import { SITES, WHOLE_SITE, WHOLE_SITE_NEEDS_QUERY, siteCategory, type SiteName } from "./taxonomy";
 
 export const SORTS = ["relevance", "newest", "price-asc", "price-desc"] as const;
 export type Sort = (typeof SORTS)[number];
@@ -24,7 +24,8 @@ export const Listing = z.object({
   shipping: nullish(z.boolean()),
 });
 export type Listing = z.infer<typeof Listing>;
-const SearchOutput = z.object({ total: nullish(z.number()), listings: z.array(Listing) });
+// Facebook adds `note` when a sign-in wall cut a run short.
+const SearchOutput = z.object({ total: nullish(z.number()), listings: z.array(Listing), note: z.string().optional() });
 
 export type SiteListing = { site: SiteName } & Listing;
 export type SiteStatus = {
@@ -37,7 +38,7 @@ export type SiteStatus = {
 };
 export type SearchOptions = {
   query?: string;
-  category?: string;
+  category: string;
   minPrice?: number;
   maxPrice?: number;
   sort: Sort;
@@ -46,29 +47,30 @@ export type SearchOptions = {
   page: number;
 };
 
-/** The argv for one site, or why it is skipped; `note` is said in the site's reason when it ran. */
-export function planSite(site: SiteName, o: SearchOptions): { args: string[]; note: string | null } | { skip: string } {
+/** The argv for one site, or why it is skipped; `notes` are said in the site's reason when it ran. */
+export function planSite(site: SiteName, o: SearchOptions): { args: string[]; notes: string[] } | { skip: string } {
   const args = ["listing", "search"];
-  if (o.category) {
-    const id = siteCategory(o.category, site);
-    if (id === null) return { skip: "category not on this site" };
-    if (id === WHOLE_SITE) {
-      if (!o.query) return { skip: "the whole site is this category, with no single category id: give --query to search it" };
-    } else args.push("--category", id);
-  }
-  if (site === "facebook-marketplace" && o.page > 1) return { skip: "Facebook has one page of results" };
+  const notes: string[] = [];
+  const id = siteCategory(o.category, site);
+  if (id === null) return { skip: "category not on this site" };
+  if (id !== WHOLE_SITE) args.push("--category", id);
+  else if (!o.query && WHOLE_SITE_NEEDS_QUERY.includes(site)) return { skip: "the whole site is this category, with no single category id: give --query to search it" };
   if (o.query) args.push("--query", o.query);
   if (o.minPrice !== undefined) args.push("--min-price", String(o.minPrice));
   if (o.maxPrice !== undefined) args.push("--max-price", String(o.maxPrice));
   args.push("--sort", o.sort, "--page", String(o.page));
-  let note: string | null = null;
+  if (PRIVATE_FLAG_SITES.includes(site)) args.push("--seller", "private");
+  if (site === "facebook-marketplace") notes.push("Facebook cannot tell private sellers from businesses: some listings may be dealers'");
   if (o.location) {
-    if (site === "facebook-marketplace") args.push("--location", o.location.facebook);
-    else if (site === "dba") args.push("--region", o.location.dba);
+    if (site === "facebook-marketplace") {
+      if (!o.location.facebook) return { skip: `Facebook has no city page near ${o.location.name} to search from` };
+      args.push("--location", o.location.input);
+    } else if (site === "dba") args.push("--region", o.location.dba);
     else if (site === "guloggratis") args.push("--region", o.location.guloggratis);
-    else note = "--location not applied: this site has no location filter";
-  }
-  return { args, note };
+    else if (site === "bilbasen") args.push("--region", o.location.bilbasen);
+    else notes.push("--location not applied: this site has no location filter");
+  } else if (site === "facebook-marketplace") notes.push("centred on København: give --location for another place");
+  return { args, notes };
 }
 
 async function searchSite(run: Run, site: SiteName, o: SearchOptions, timeoutMs: number): Promise<{ status: SiteStatus; listings: Listing[] }> {
@@ -96,8 +98,11 @@ async function searchSite(run: Run, site: SiteName, o: SearchOptions, timeoutMs:
     const where = why ? ` (${why.path.join(".")}: ${why.message})` : "";
     return none("failed", `unexpected output${where}`, 0);
   }
-  const { total, listings } = parsed.data;
-  return { status: { site, status: "ok", reason: plan.note, total, count: listings.length, exitCode: 0 }, listings };
+  const { total, note } = parsed.data;
+  // Private sellers only: the site's own filter decides, and a listing it marks as a business's is dropped anyway.
+  const listings = MIXED_SITES.includes(site) ? parsed.data.listings.filter((l) => l.sellerType !== "business") : parsed.data.listings;
+  const notes = note ? [...plan.notes, note] : plan.notes;
+  return { status: { site, status: "ok", reason: notes.join("; ") || null, total, count: listings.length, exitCode: 0 }, listings };
 }
 
 /** One list from each site's own order: the first of every site, then the second of every site, and so on. */
@@ -134,7 +139,7 @@ export async function search(run: Run, o: SearchOptions, timeoutMs = SITE_TIMEOU
   const results = await Promise.all(o.sites.map((site) => searchSite(run, site, o, timeoutMs)));
   return {
     query: o.query ?? null,
-    category: o.category ?? null,
+    category: o.category,
     sort: o.sort,
     sites: results.map((r) => r.status),
     listings: merge(
@@ -156,7 +161,7 @@ export function parseSites(value: string | undefined): SiteName[] {
 export function parseLocation(value: string | undefined): Place | undefined {
   if (value === undefined) return undefined;
   const place = findPlace(value);
-  if (!place) throw new InputError(`unknown --location "${value}"; one of: ${PLACES.map((p) => p.name).join(", ")}`);
+  if (!place) throw new InputError(`unknown --location "${value}": give a Danish town, village or postcode (facebook-marketplace's \`location list --query <part of the name>\` lists them; "Viby, Aarhus" when names repeat)`);
   return place;
 }
 

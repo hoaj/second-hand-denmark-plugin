@@ -15,6 +15,8 @@ const detail = z.object({
   listing_price: z.object({ amount: z.string().nullable(), currency: z.string().nullable() }).nullable(),
   redacted_description: z.object({ text: z.string().nullable() }).nullable().optional(),
   location_text: z.object({ text: z.string().nullable() }).nullable().optional(),
+  /** The listing's Facebook city page: its id, or "copenhagen". */
+  location_vanity_or_id: z.string().nullable().optional(),
   creation_time: z.number().nullable().optional(),
   listing_photos: z.array(z.object({ image: z.object({ uri: z.string() }).nullable() })),
   is_sold: z.boolean().nullable().optional(),

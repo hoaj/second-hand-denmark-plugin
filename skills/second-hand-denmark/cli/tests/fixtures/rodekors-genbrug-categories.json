@@ -5,7 +5,7 @@
       "id": "294961578158",
       "name": "Accessories til damer",
       "parentId": null,
-      "count": 334
+      "count": 343
     },
     {
       "id": "294988153006",
@@ -23,7 +23,7 @@
       "id": "666177798524",
       "name": "All",
       "parentId": null,
-      "count": 21516
+      "count": 21511
     },
     {
       "id": "635909472587",
@@ -59,13 +59,13 @@
       "id": "603224211787",
       "name": "Boligtilbehør",
       "parentId": null,
-      "count": 6508
+      "count": 6505
     },
     {
       "id": "294970228910",
       "name": "Borde",
       "parentId": null,
-      "count": 306
+      "count": 304
     },
     {
       "id": "295589740718",
@@ -83,7 +83,7 @@
       "id": "294961741998",
       "name": "Bukser til damer",
       "parentId": null,
-      "count": 1839
+      "count": 1836
     },
     {
       "id": "294988284078",
@@ -125,7 +125,7 @@
       "id": "295221100718",
       "name": "Bøger",
       "parentId": null,
-      "count": 832
+      "count": 830
     },
     {
       "id": "670232347004",
@@ -155,7 +155,7 @@
       "id": "294962135214",
       "name": "Dame",
       "parentId": null,
-      "count": 12882
+      "count": 12886
     },
     {
       "id": "704206537084",
@@ -167,7 +167,7 @@
       "id": "684795822460",
       "name": "Dametøj under 100 kr. – billigt genbrugstøj til kvinder",
       "parentId": null,
-      "count": 8831
+      "count": 8824
     },
     {
       "id": "705833730428",
@@ -185,13 +185,13 @@
       "id": "631002333515",
       "name": "Efterårstøj",
       "parentId": null,
-      "count": 3672
+      "count": 3661
     },
     {
       "id": "294960660654",
       "name": "Elektronik",
       "parentId": null,
-      "count": 257
+      "count": 261
     },
     {
       "id": "621559316811",
@@ -203,7 +203,7 @@
       "id": "678154764668",
       "name": "Festtøj til jul og nytår",
       "parentId": null,
-      "count": 1839
+      "count": 1837
     },
     {
       "id": "635478966603",
@@ -221,7 +221,7 @@
       "id": "635909931339",
       "name": "Galla- og festkjoler til damer",
       "parentId": null,
-      "count": 347
+      "count": 346
     },
     {
       "id": "639096160587",
@@ -233,13 +233,13 @@
       "id": "639166316875",
       "name": "Gaver til bogelskeren",
       "parentId": null,
-      "count": 834
+      "count": 832
     },
     {
       "id": "639165858123",
       "name": "Gaver til boligentusiasten",
       "parentId": null,
-      "count": 4114
+      "count": 4112
     },
     {
       "id": "639097667915",
@@ -251,19 +251,19 @@
       "id": "639097373003",
       "name": "Gaver til ham",
       "parentId": null,
-      "count": 1025
+      "count": 1023
     },
     {
       "id": "639097536843",
       "name": "Gaver til hende",
       "parentId": null,
-      "count": 2142
+      "count": 2127
     },
     {
       "id": "677134041468",
       "name": "Gaver til jul",
       "parentId": null,
-      "count": 3550
+      "count": 3533
     },
     {
       "id": "639097045323",
@@ -275,19 +275,19 @@
       "id": "639165333835",
       "name": "Gaver til kunstelskeren",
       "parentId": null,
-      "count": 439
+      "count": 440
     },
     {
       "id": "639166120267",
       "name": "Gaver til madelskeren",
       "parentId": null,
-      "count": 1096
+      "count": 1095
     },
     {
       "id": "603223884107",
       "name": "Genbrugsmøbler",
       "parentId": null,
-      "count": 1041
+      "count": 1035
     },
     {
       "id": "675938500988",
@@ -311,7 +311,7 @@
       "id": "295221231790",
       "name": "Hobby- og fritidsudstyr",
       "parentId": null,
-      "count": 523
+      "count": 517
     },
     {
       "id": "294970392750",
@@ -323,13 +323,13 @@
       "id": "294970491054",
       "name": "Indretning",
       "parentId": null,
-      "count": 7888
+      "count": 7879
     },
     {
       "id": "635479556427",
       "name": "Jakker til damer",
       "parentId": null,
-      "count": 758
+      "count": 757
     },
     {
       "id": "635909177675",
@@ -371,13 +371,13 @@
       "id": "294961807534",
       "name": "Kjoler til damer",
       "parentId": null,
-      "count": 3128
+      "count": 3132
     },
     {
       "id": "670772330876",
       "name": "Klar til studiestart",
       "parentId": null,
-      "count": 3326
+      "count": 3306
     },
     {
       "id": "670773412220",
@@ -401,25 +401,25 @@
       "id": "294960758958",
       "name": "Kunstgenstande",
       "parentId": null,
-      "count": 439
+      "count": 440
     },
     {
       "id": "683600052604",
       "name": "Køb 3 betal for 2",
       "parentId": null,
-      "count": 6474
+      "count": 6464
     },
     {
       "id": "294960791726",
       "name": "Køkkentilbehør",
       "parentId": null,
-      "count": 1095
+      "count": 1094
     },
     {
       "id": "294960300206",
       "name": "Lamper",
       "parentId": null,
-      "count": 282
+      "count": 281
     },
     {
       "id": "704209518972",
@@ -443,7 +443,7 @@
       "id": "295221199022",
       "name": "Musik og film",
       "parentId": null,
-      "count": 192
+      "count": 190
     },
     {
       "id": "677218419068",
@@ -455,13 +455,13 @@
       "id": "635909964107",
       "name": "Nederdele til damer",
       "parentId": null,
-      "count": 1240
+      "count": 1241
     },
     {
       "id": "294960693422",
       "name": "Pyntegenstande",
       "parentId": null,
-      "count": 2238
+      "count": 2247
     },
     {
       "id": "666412155260",
@@ -509,19 +509,19 @@
       "id": "685782040956",
       "name": "Røde Kors Butikker I Midtjylland",
       "parentId": null,
-      "count": 2114
+      "count": 2122
     },
     {
       "id": "685782008188",
       "name": "Røde Kors Butikker I Nordjylland",
       "parentId": null,
-      "count": 848
+      "count": 854
     },
     {
       "id": "685782565244",
       "name": "Røde Kors Butikker I Nordsjælland",
       "parentId": null,
-      "count": 2751
+      "count": 2764
     },
     {
       "id": "685782434172",
@@ -533,19 +533,19 @@
       "id": "685782106492",
       "name": "Røde Kors Butikker I Sydjylland / Region Syd",
       "parentId": null,
-      "count": 1650
+      "count": 1648
     },
     {
       "id": "685782139260",
       "name": "Røde Kors Butikker På Fyn",
       "parentId": null,
-      "count": 697
+      "count": 694
     },
     {
       "id": "685782335868",
       "name": "Røde Kors Butikker På Sjælland Og Omegn",
       "parentId": null,
-      "count": 912
+      "count": 899
     },
     {
       "id": "605079470411",
@@ -623,7 +623,7 @@
       "id": "680661778812",
       "name": "Røde Kors Hinnerup",
       "parentId": null,
-      "count": null
+      "count": 184
     },
     {
       "id": "666437845372",
@@ -635,13 +635,13 @@
       "id": "295751352494",
       "name": "Røde Kors Holstebro",
       "parentId": null,
-      "count": 732
+      "count": 731
     },
     {
       "id": "612996022603",
       "name": "Røde Kors Horsens",
       "parentId": null,
-      "count": 473
+      "count": 476
     },
     {
       "id": "675445014908",
@@ -671,7 +671,7 @@
       "id": "669457940860",
       "name": "Røde Kors Kolding",
       "parentId": null,
-      "count": 619
+      "count": 617
     },
     {
       "id": "672598753660",
@@ -713,7 +713,7 @@
       "id": "612727030091",
       "name": "Røde Kors Nærum",
       "parentId": null,
-      "count": 1978
+      "count": 1993
     },
     {
       "id": "701919887740",
@@ -731,7 +731,7 @@
       "id": "295532495022",
       "name": "Røde Kors Odense - Bellinge",
       "parentId": null,
-      "count": 430
+      "count": 427
     },
     {
       "id": "677087707516",
@@ -755,7 +755,7 @@
       "id": "670834262396",
       "name": "Røde Kors Roskilde",
       "parentId": null,
-      "count": 283
+      "count": 280
     },
     {
       "id": "677381767548",
@@ -779,7 +779,7 @@
       "id": "294972227758",
       "name": "Røde Kors Sorø",
       "parentId": null,
-      "count": 233
+      "count": 231
     },
     {
       "id": "678446432636",
@@ -821,7 +821,7 @@
       "id": "628803109195",
       "name": "Røde Kors Virum",
       "parentId": null,
-      "count": 244
+      "count": 242
     },
     {
       "id": "636953952587",
@@ -869,13 +869,13 @@
       "id": "599729209675",
       "name": "Shop i lokale butikker",
       "parentId": null,
-      "count": 7888
+      "count": 7879
     },
     {
       "id": "635910029643",
       "name": "Shorts til damer",
       "parentId": null,
-      "count": 183
+      "count": null
     },
     {
       "id": "635910095179",
@@ -905,7 +905,7 @@
       "id": "294961905838",
       "name": "Skjorter til damer",
       "parentId": null,
-      "count": 636
+      "count": 639
     },
     {
       "id": "294988349614",
@@ -917,7 +917,7 @@
       "id": "294961774766",
       "name": "Sko og støvler til damer",
       "parentId": null,
-      "count": 426
+      "count": 425
     },
     {
       "id": "295082328238",
@@ -947,7 +947,7 @@
       "id": "682320200060",
       "name": "Sommertøj",
       "parentId": null,
-      "count": 4695
+      "count": 4694
     },
     {
       "id": "294960595118",
@@ -977,13 +977,13 @@
       "id": "294970261678",
       "name": "Stole og skamler",
       "parentId": null,
-      "count": 314
+      "count": 311
     },
     {
       "id": "635970060619",
       "name": "Striktrøjer til damer",
       "parentId": null,
-      "count": 413
+      "count": 409
     },
     {
       "id": "635970093387",
@@ -995,7 +995,7 @@
       "id": "295598751918",
       "name": "Studentertøj",
       "parentId": null,
-      "count": 704
+      "count": 703
     },
     {
       "id": "294961938606",
@@ -1037,7 +1037,7 @@
       "id": "602337870155",
       "name": "Tøj",
       "parentId": null,
-      "count": 13269
+      "count": 13274
     },
     {
       "id": "601848676683",
@@ -1049,7 +1049,7 @@
       "id": "685029818748",
       "name": "Tøj til sommeraftener",
       "parentId": null,
-      "count": 4695
+      "count": 4694
     },
     {
       "id": "670216978812",
@@ -1097,7 +1097,7 @@
       "id": "676854235516",
       "name": "Vintertøj",
       "parentId": null,
-      "count": 3596
+      "count": 3589
     },
     {
       "id": "704219283836",
