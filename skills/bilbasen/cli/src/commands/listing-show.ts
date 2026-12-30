@@ -2,7 +2,7 @@ import { z } from "zod";
 import { defineCommand, inputFailure } from "../runtime/command";
 import { Failure } from "../runtime/envelope";
 import getListing from "../operations/getListing";
-import { redactContact } from "../lib/redact";
+import { redactDescription } from "../lib/redact";
 
 // Bilbasen's names for the countries it places a listing in that count as Danish.
 const DANISH = new Set(["denmark", "danmark", "faroe islands", "færøerne", "greenland", "grønland"]);
@@ -71,8 +71,8 @@ export default defineCommand({
       title: [v.make, v.model, v.variant].filter(Boolean).join(" ").trim(),
       // prc.amt is in øre; a listing with no cash price has none.
       priceDKK: a.prc?.amt ? Math.round(a.prc.amt / 100) : null,
-      // The seller's own words, without the phone numbers and e-mail addresses they often hold.
-      description: l.description?.trim() ? redactContact(l.description.trim()) : null,
+      // The seller's own words, without the phone numbers, e-mail addresses, number plates and chassis numbers they often hold.
+      description: l.description?.trim() ? redactDescription(l.description.trim()) : null,
       condition: null,
       location: town,
       publishedAt: a.cdt ? new Date(a.cdt * 1000).toISOString() : null,

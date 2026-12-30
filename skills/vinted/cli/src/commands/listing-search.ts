@@ -15,6 +15,8 @@ const CONDITION = { "new-with-tags": "6", new: "1", "very-good": "2", good: "3",
 const PER_PAGE = 12;
 // Vinted reports at most 960 hits for any search (total_entries), and pages no further.
 const CAP = 960;
+/** 1 to 2 s between two item pages, so a page's checks are spread out rather than one burst (a test sets it to nothing). */
+export const itemPause = { wait: (): Promise<void> => Bun.sleep(1000 + Math.random() * 1000) };
 
 const kroner = z.coerce.number().int().nonnegative();
 
@@ -92,6 +94,7 @@ export default defineCommand({
     // One item page at a time, in the search's order, so a refusal stops the checking before more requests are spent on it.
     const danish: boolean[] = [];
     for (const i of candidates) {
+      if (danish.length > 0) await itemPause.wait();
       try {
         danish.push((await call(getItem, { id: String(i.id) })).ld.offers.priceCurrency === "DKK");
       } catch (e) {

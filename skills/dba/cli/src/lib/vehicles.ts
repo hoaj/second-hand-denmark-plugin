@@ -18,6 +18,8 @@ export type Vehicle = {
    * are asked for. Boats: some 100 of a Danish broker's boats lie abroad.
    */
   inDenmark?: { param: "motor_ad_location"; value: string };
+  /** A type that is part of another's search, narrowed by its registration class: vans are cars registered as Varebil. */
+  registrationClass?: string[];
 };
 
 const CAR: Seller = { param: "dealer_segment", private: "3", business: "2" };
@@ -26,6 +28,8 @@ const CARAVAN: Seller = { param: "caravan_dealer_segment", private: "3", busines
 
 export const VEHICLES: Vehicle[] = [
   { id: "mobility:car", name: "Biler", searchKey: "SEARCH_ID_CAR_USED", seller: CAR, makeParam: "variant" },
+  // The car search's Kategori: 2 Varebil inkl. moms, 8 Varebil ex. moms (1 is Personbil).
+  { id: "mobility:van", name: "Varebiler", searchKey: "SEARCH_ID_CAR_USED", seller: CAR, makeParam: "variant", registrationClass: ["2", "8"] },
   { id: "mobility:mc", name: "Motorcykler", searchKey: "SEARCH_ID_MC_USED", seller: MOTOR, makeParam: "make" },
   { id: "mobility:scooter", name: "Scootere og knallerter", searchKey: "SEARCH_ID_MC_SCOOTER", seller: MOTOR, makeParam: "make" },
   { id: "mobility:atv", name: "ATV", searchKey: "SEARCH_ID_MC_ATV", seller: MOTOR, makeParam: "make" },

@@ -1,6 +1,6 @@
 // listing search's own rules: sellers in Denmark only, private sellers by default. A fake call stands in for Vinted.
 import { expect, test } from "bun:test";
-import listingSearch from "../src/commands/listing-search";
+import listingSearch, { itemPause } from "../src/commands/listing-search";
 import { Failure } from "../src/runtime/envelope";
 
 type Item = { id: number; amount: string; business: boolean; currency: string; promoted?: boolean; gone?: boolean };
@@ -17,9 +17,15 @@ const ITEMS: Item[] = [
   { id: 7, amount: "90.00", business: false, currency: "DKK", promoted: true },
 ];
 
+// No real waiting: each pause between item pages is logged among the pages opened.
+const realPause = itemPause.wait;
+let events: string[] = [];
+itemPause.wait = async () => void events.push("pause");
+
 // refuseFrom: the item page from which on Vinted answers 429 (the runtime's network failure after its retries).
 function run(args: Record<string, unknown>, refuseFrom?: string) {
   const opened: string[] = [];
+  events = [];
   const notes: string[] = [];
   let refusing = false;
   const searched: any[] = [];
@@ -42,6 +48,7 @@ function run(args: Record<string, unknown>, refuseFrom?: string) {
     }
     if (op.name === "GET /items/:id") {
       opened.push(vars.id);
+      events.push(`open ${vars.id}`);
       if (vars.id === refuseFrom) refusing = true;
       if (refusing) throw new Failure("network", "https://www.vinted.dk isn't responding (HTTP 429).");
       const item = ITEMS.find((i) => String(i.id) === vars.id)!;
@@ -51,7 +58,7 @@ function run(args: Record<string, unknown>, refuseFrom?: string) {
     throw new Error(`unexpected ${op.name}`);
   };
   const result = listingSearch.run(listingSearch.args.parse(args), { call, session: { ids: {} }, note: (m: string) => notes.push(m) } as any) as Promise<any>;
-  return { opened, searched, notes, result };
+  return { opened, searched, notes, result, events: () => events };
 }
 
 test("only Danish private sellers by default; whole-kroner prices are the only ones opened", async () => {
@@ -95,4 +102,15 @@ test("a 429 before any listing is checked as Danish is a network failure, not an
   const { opened, result } = run({ query: "jakke" }, "1");
   await expect(result).rejects.toMatchObject({ kind: "network", message: expect.stringMatching(/429.*wait about a minute/i) });
   expect(opened).toEqual(["1"]);
+});
+
+test("item pages are opened 1 to 2 s apart, none before the first, and none waited for after a 429", async () => {
+  const { events, result } = run({ query: "jakke", seller: "all" }, "6");
+  await result;
+  expect(events()).toEqual(["open 1", "pause", "open 3", "pause", "open 4", "pause", "open 6"]);
+  const start = performance.now();
+  await realPause();
+  const took = performance.now() - start;
+  expect(took).toBeGreaterThanOrEqual(990);
+  expect(took).toBeLessThan(2100);
 });

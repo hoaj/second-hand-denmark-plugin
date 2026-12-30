@@ -33,20 +33,16 @@ function logBands(count: number, from: number, to?: number): Band[] {
  * Price bands for the searches after the first, at most `count`, each one more ordinary search, none overlapping the
  * others. `prices` are the first search's. Sorted by relevance or newest, the bands cover [min, max] cut at those prices'
  * quantiles. Sorted by price, the first search already holds the cheapest (or dearest) listings: the bands cover the
- * range above (below) the prices it showed. When the prices give fewer than two cuts (all equal, or all free), the bands
+ * range from the dearest (cheapest) price it showed on. When the prices give fewer than two cuts (all equal, or all free), the bands
  * are cut at log-spaced prices instead.
  */
 export function priceBands(prices: number[], count: number, min?: number, max?: number, sort: string = "relevance"): Band[] {
   const lo = min ?? 0;
   const inRange = prices.filter((p) => p >= lo && (max === undefined || p <= max));
-  if (sort === "price-asc" && inRange.length) {
-    const from = Math.max(...inRange) + 1;
-    return max !== undefined && from > max ? [] : logBands(count, from, max);
-  }
-  if (sort === "price-desc" && inRange.length) {
-    const to = Math.min(...inRange) - 1;
-    return to < lo ? [] : logBands(count, lo, to);
-  }
+  // From the last price it showed on, not past it: more listings may share that price than it had room for (many free
+  // ones at 0). The ones it showed come again and are dropped as repeats.
+  if (sort === "price-asc" && inRange.length) return logBands(count, Math.max(...inRange), max);
+  if (sort === "price-desc" && inRange.length) return logBands(count, lo, Math.min(...inRange));
   const sorted = inRange.filter((p) => p > lo).sort((a, b) => a - b);
   const cuts: number[] = [];
   for (let i = 1; i < count && sorted.length; i++) {

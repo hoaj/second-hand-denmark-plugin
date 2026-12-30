@@ -73,6 +73,7 @@ describe("planSite", () => {
       return "args" in plan ? plan.args[plan.args.indexOf("--category") + 1] : plan.skip;
     };
     expect(cat("dba", "biler")).toBe("mobility:car");
+    expect(cat("dba", "varebiler")).toBe("mobility:van");
     expect(cat("bilbasen", "biler")).toBe("Car");
     expect(cat("guloggratis", "biler")).toBe("biler-og-koeretoejer/personbiler");
     expect(cat("dba", "baade")).toBe("mobility:boat");
@@ -113,7 +114,7 @@ describe("planSite", () => {
 
 describe("--location", () => {
   test("any Danish town, village or postcode, in any spelling", () => {
-    expect(findPlace("Sønderborg")).toMatchObject({ name: "Sønderborg", dba: "0.200008", guloggratis: "sydjylland,soenderjylland", postcode: 6400 });
+    expect(findPlace("Sønderborg")).toMatchObject({ name: "Sønderborg", dba: "0.200008", guloggratis: "sydjylland,soenderjylland,vestogmidtjylland", postcode: 6400 });
     expect(findPlace("soenderborg")?.name).toBe("Sønderborg");
     expect(findPlace("2100")).toMatchObject({ dba: "0.200001", postcode: 2100 });
     expect(findPlace("Rønne")).toMatchObject({ dba: "0.200010", guloggratis: "bornholm", bilbasen: "bornholm" });
@@ -127,7 +128,19 @@ describe("--location", () => {
     expect(kbh).toMatchObject({ dba: "0.200001", bilbasen: "københavn" });
     expect(kbh.postcode).toBeGreaterThanOrEqual(1000);
     expect(kbh.postcode).toBeLessThan(2500);
-    expect(findPlace("Aarhus")).toMatchObject({ dba: "0.200006", guloggratis: "oestjylland" });
+    expect(findPlace("Aarhus")).toMatchObject({ dba: "0.200006", guloggratis: "oestjylland,vestogmidtjylland,sydjylland" });
+  });
+
+  test("a DBA region gets every Gul og Gratis area that files its towns", () => {
+    const areas = (place: string) => findPlace(place)!.guloggratis.split(",");
+    expect(areas("Silkeborg")).toEqual(expect.arrayContaining(["oestjylland", "vestogmidtjylland"]));
+    expect(areas("Kjellerup")).toContain("vestogmidtjylland");
+    expect(areas("Hedensted")).toContain("sydjylland");
+    for (const town of ["Greve", "Hedehusene", "Solrød Strand", "Karlslunde"]) expect(areas(town)).toEqual(expect.arrayContaining(["koebnhavnogomegn", "midtogoetsjaelland"]));
+    expect(areas("Værløse")).toContain("nordsjaelland");
+    expect(areas("Hørsholm")).toContain("koebnhavnogomegn");
+    expect(areas("Herlufmagle")).toContain("sydsjaellandlollandfalstermoen");
+    expect(areas("Tarm")).toContain("vestogmidtjylland");
   });
 
   test("Bilbasen's region runs, where they differ from DBA's", () => {

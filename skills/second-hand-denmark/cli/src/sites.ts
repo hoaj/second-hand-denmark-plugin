@@ -116,17 +116,18 @@ const DBA_RUNS: readonly [from: number, region: string][] = [
 /**
  * Gul og Gratis' areas for each DBA region (its --region takes several, comma-separated, as one OR). Gul og Gratis
  * has its own coarser regions that overlap (Hovedstaden and København og omegn; Midt- og Østsjælland reaches from
- * Hedehusene to Holbæk and Køge), so a DBA region gets every area that holds its towns, as sampled 2026-12-30.
+ * Hedehusene and Greve to Holbæk and Køge), so a DBA region gets every area that holds its towns: each area's newest
+ * listings in six categories (about 4,700, read 2026-12-30), their postcodes put in DBA's regions.
  */
 const GULOGGRATIS: Record<string, string> = {
-  "0.200001": "koebnhavnogomegn,hovedstanden",
-  "0.200002": "nordsjaelland,hovedstanden",
-  "0.200003": "vestsjaelland,midtogoetsjaelland",
+  "0.200001": "koebnhavnogomegn,hovedstanden,midtogoetsjaelland,nordsjaelland", // Greve, Hedehusene; Værløse
+  "0.200002": "nordsjaelland,hovedstanden,koebnhavnogomegn", // Hørsholm, Farum, Allerød
+  "0.200003": "vestsjaelland,midtogoetsjaelland,sydsjaellandlollandfalstermoen", // Herlufmagle
   "0.200004": "sydsjaellandlollandfalstermoen,midtogoetsjaelland",
   "0.200005": "nordjylland",
-  "0.200006": "oestjylland",
+  "0.200006": "oestjylland,vestogmidtjylland,sydjylland", // Silkeborg, Kjellerup; Hedensted
   "0.200007": "vestogmidtjylland,nordvestjylland",
-  "0.200008": "sydjylland,soenderjylland",
+  "0.200008": "sydjylland,soenderjylland,vestogmidtjylland", // Tarm
   "0.200009": "fyn",
   "0.200010": "bornholm",
 };

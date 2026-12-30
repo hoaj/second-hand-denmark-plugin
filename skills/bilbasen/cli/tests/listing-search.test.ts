@@ -4,7 +4,7 @@ import { expect, test } from "bun:test";
 import listingSearch from "../src/commands/listing-search";
 import listingShow from "../src/commands/listing-show";
 import { Failure } from "../src/runtime/envelope";
-import { redactContact } from "../src/lib/redact";
+import { redactContact, redactDescription } from "../src/lib/redact";
 
 const FILTERS = [
   {
@@ -116,15 +116,39 @@ test("phone numbers and e-mail addresses in a description are removed; prices, k
   expect(redactContact("kan vi kontaktes på tlf. 12 34 56 78 eller 8765-4321.")).toBe("kan vi kontaktes på tlf. [telefon fjernet] eller [telefon fjernet].");
   expect(redactContact("Ring +45 2012 3456, 004587654321 eller +4511223344")).toBe("Ring [telefon fjernet], [telefon fjernet] eller [telefon fjernet]");
   expect(redactContact("Skriv til a.b+bil@mail.dk")).toBe("Skriv til [e-mail fjernet]");
-  const kept = "Pris 45.000 kr, kørt 123.456 km, serviceret 2015-2018 og den 2026.11.10, garanti til 29.03.2029 eller 10-11-2026, stelnr. 123456789";
+  const kept = "Pris 45.000 kr, kørt 123.456 km, serviceret 2015-2018 og den 2026.11.10, garanti til 29.03.2029 eller 10-11-2026";
   expect(redactContact(kept)).toBe(kept);
 });
 
-test("listing show gives the description without the seller's phone number", async () => {
+test("a description loses number plates, chassis numbers and the lines that name them; prices, km, years and dates stay", () => {
+  const text = [
+    "Bilen er fri for pant/gæld (zx 40 004), plader ZX-40-004 eller ZX.40.004 og AB 12 345",
+    "Stel WVWZZZ1JZXW000001 er tjekket, også wvwzzz1jzxw000002",
+    "Pris 45.000 kr eller kr 44.500, kørt 123.456 km, ved km 112.100 ny motor, serviceret 2015-2018, synet 29.03.2029",
+    "Før 50.000 nu 45.000 kr, PRIS NU 45.000, pris nu 44 500 kr",
+    "stelnr. 123456789",
+    "Registreringsnummer: oplyses ved henvendelse",
+    "Reg.nr. CD 67 890",
+    "VIN: på billedet",
+    "Plads til vin og vand",
+  ].join("\n");
+  expect(redactDescription(text)).toBe(
+    [
+      "Bilen er fri for pant/gæld ([reg.nr. fjernet]), plader [reg.nr. fjernet] eller [reg.nr. fjernet] og [reg.nr. fjernet]",
+      "Stel [stelnummer fjernet] er tjekket, også [stelnummer fjernet]",
+      "Pris 45.000 kr eller kr 44.500, kørt 123.456 km, ved km 112.100 ny motor, serviceret 2015-2018, synet 29.03.2029",
+      "Før 50.000 nu 45.000 kr, PRIS NU 45.000, pris nu 44 500 kr",
+      "Plads til vin og vand",
+    ].join("\n"),
+  );
+  expect(redactDescription("Reg.nr. AB 12 345")).toBeNull();
+});
+
+test("listing show gives the description without the seller's phone number, plate or chassis number", async () => {
   const answer = {
-    listing: { externalId: 1, canonicalUrl: "https://www.bilbasen.dk/brugt/bil/vw/golf/x/1", description: " Pæn bil. Ring 12 34 56 78 ", vehicle: { make: "VW", model: "Golf", details: [] }, media: { images: [] }, seller: { type: "Private" } },
+    listing: { externalId: 1, canonicalUrl: "https://www.bilbasen.dk/brugt/bil/vw/golf/x/1", description: " Pæn bil. Ring 12 34 56 78\nFri for gæld (ab 12 345)\nStelnummer: WVWZZZ1JZXW000001 ", vehicle: { make: "VW", model: "Golf", details: [] }, media: { images: [] }, seller: { type: "Private" } },
     tracking: { gtm: { dataLayer: { a: { t: "OFFERED" }, l: { l1: { n: "Denmark" } } } } },
   };
   const out = (await listingShow.run(listingShow.args.parse({ id: "1" }), { call: async () => answer, session: { ids: {} }, note() {} } as any)) as any;
-  expect(out.description).toBe("Pæn bil. Ring [telefon fjernet]");
+  expect(out.description).toBe("Pæn bil. Ring [telefon fjernet]\nFri for gæld ([reg.nr. fjernet])");
 });

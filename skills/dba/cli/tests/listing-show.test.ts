@@ -45,6 +45,25 @@ test("a marketplace description loses phone numbers too", async () => {
   expect((await show("https://www.dba.dk/recommerce/forsale/item/26848335", page)).description).toBe("RING PÅ TLF [telefon fjernet] FOR NÆRMERE AFTALE");
 });
 
+test("a plate in lower case or with hyphens or dots is redacted; amounts after kr, ca or km and words ending in two letters stay", () => {
+  const lines = [
+    "fri for pant/gæld (zx 40 004)",
+    "Plader ZX-40-004 og ZX.40.004 følger med, ab12345 også, Xy 98 765 ligeså",
+    "Pris kr 12.500 eller KR 12.500, ca 12 000 km, km 15.900, kr. 9.995, Ca. 25.000",
+    "Kørt 15.900 km, sælges for 45.000 kr i 8600 Silkeborg, DK-8600, synet 12.07.2025, årgang 2015-2018",
+    "Før 15.000 nu 12.500 kr, PRIS NU 12.500, pris nu 12 500 kr, de 12.500 kr",
+    "stel wvwzzz1jzxw000001 tjekket",
+  ];
+  expect(redactDescription(lines)!.split("\n")).toEqual([
+    "fri for pant/gæld ([reg.nr. fjernet])",
+    "Plader [reg.nr. fjernet] og [reg.nr. fjernet] følger med, [reg.nr. fjernet] også, [reg.nr. fjernet] ligeså",
+    "Pris kr 12.500 eller KR 12.500, ca 12 000 km, km 15.900, kr. 9.995, Ca. 25.000",
+    "Kørt 15.900 km, sælges for 45.000 kr i 8600 Silkeborg, DK-8600, synet 12.07.2025, årgang 2015-2018",
+    "Før 15.000 nu 12.500 kr, PRIS NU 12.500, pris nu 12 500 kr, de 12.500 kr",
+    "stel [stelnummer fjernet] tjekket",
+  ]);
+});
+
 test("phone numbers in every grouping, e-mails, plates and VINs are redacted; prices, years, dates, mileage and spans with a unit stay", () => {
   const lines = [
     "Kontakt: 30 00 00 04",

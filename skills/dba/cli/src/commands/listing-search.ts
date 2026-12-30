@@ -47,7 +47,7 @@ export default defineCommand({
     category: z
       .string()
       .optional()
-      .describe("a category id as `category list` prints it: marketplace 0.78, 1.78.7756, 2.78.7756.8374; vehicles mobility:car, mobility:mc, mobility:boat, ..."),
+      .describe("a category id as `category list` prints it: marketplace 0.78, 1.78.7756, 2.78.7756.8374; vehicles mobility:car, mobility:van, mobility:mc, mobility:boat, ..."),
     minPrice: kroner.optional().describe("lowest price in whole kroner"),
     maxPrice: kroner.optional().describe("highest price in whole kroner"),
     sort: z.enum(["relevance", "newest", "price-asc", "price-desc"]).default("relevance").describe("relevance (default), newest, price-asc or price-desc"),
@@ -99,6 +99,7 @@ export default defineCommand({
       };
       if (args.seller !== "all") vars[vehicle.seller.param] = vehicle.seller[args.seller];
       if (vehicle.inDenmark) vars[vehicle.inDenmark.param] = vehicle.inDenmark.value;
+      if (vehicle.registrationClass) vars.registration_class = vehicle.registrationClass;
       if (args.make || args.fuel) {
         // Makes and fuels are ids the answer's own filter trees name: ask for one listing of the type to read them.
         const all = await call(searchVehicles, { searchKey: vehicle.searchKey, rows: "1" });

@@ -61,6 +61,15 @@ test("a boat search asks for private sellers, Danish regions and boats lying in 
   expect(sent[0]!.vars.location).toHaveLength(12);
 });
 
+test("vans are the car search narrowed to DBA's two van registration classes", async () => {
+  const { sent, result } = run({ category: "mobility:van" });
+  await result;
+  expect(sent[0]!.vars).toMatchObject({ searchKey: "SEARCH_ID_CAR_USED", dealer_segment: "3", registration_class: ["2", "8"] });
+  const car = run({ category: "mobility:car" });
+  await car.result;
+  expect(car.sent[0]!.vars.registration_class).toBeUndefined();
+});
+
 test("cars and caravans use their own seller filters", async () => {
   const car = run({ category: "mobility:car", seller: "business" });
   await car.result;

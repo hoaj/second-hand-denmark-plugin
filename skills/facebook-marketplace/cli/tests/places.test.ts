@@ -113,14 +113,18 @@ describe("priceBands", () => {
     expect(priceBands([500, 500], 4, 500, 500)).toEqual([]);
   });
 
-  test("sorted by price: the bands cover the range beyond what the first search showed", () => {
+  test("sorted by price: the bands cover the range from the last price the first search showed, that price included", () => {
     const asc = priceBands(Array(24).fill(500), 6, 500, 3000, "price-asc");
-    expect(asc[0]!.min).toBe(501);
+    expect(asc[0]!.min).toBe(500);
     expect(asc[asc.length - 1]!.max).toBe(3000);
     expect(asc.length).toBeGreaterThan(1);
-    expect(priceBands(Array(24).fill(3000), 6, 500, 3000, "price-asc")).toEqual([]);
+    expect(priceBands(Array(24).fill(3000), 6, 500, 3000, "price-asc")).toEqual([{ min: 3000, max: 3000 }]);
     const desc = priceBands([9000, 8000, 7000], 4, undefined, undefined, "price-desc");
     expect(desc[0]!.min).toBeUndefined();
-    expect(desc[desc.length - 1]!.max).toBe(6999);
+    expect(desc[desc.length - 1]!.max).toBe(7000);
+    // 24 free items first: more free ones may follow, so the first band starts at 0 (no minimum).
+    const free = priceBands(Array(24).fill(0), 4, undefined, undefined, "price-asc");
+    expect(free[0]!.min).toBeUndefined();
+    expect(free[0]!.max).toBeGreaterThanOrEqual(0);
   });
 });

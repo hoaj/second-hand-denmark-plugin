@@ -379,7 +379,7 @@ export const CATEGORIES: Category[] = [
     key: "varebiler",
     name: "Varebiler",
     sites: {
-      dba: "mobility:car",
+      dba: "mobility:van",
       guloggratis: "biler-og-koeretoejer/varebiler",
       bilbasen: "Van",
       dab: "koretojer-1",
