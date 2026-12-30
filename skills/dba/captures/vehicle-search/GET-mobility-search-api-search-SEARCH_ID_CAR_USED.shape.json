@@ -1,0 +1,632 @@
+{
+  "operation": "GET /mobility/search/api/search/SEARCH_ID_CAR_USED",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.dba.dk",
+  "method": "GET",
+  "path": "/mobility/search/api/search/SEARCH_ID_CAR_USED",
+  "request": {
+    "headers": {
+      "accept": "application/json",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "q": {
+          "type": "string"
+        },
+        "rows": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "alt-svc": null,
+        "backend": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-dns-prefetch-control": null,
+        "x-frame-options": null,
+        "x-podium-hybrid-support": null,
+        "x-served-by": null,
+        "x-timer": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "docs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "type": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "main_search_key": {
+                    "type": "string"
+                  },
+                  "heading": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "string"
+                  },
+                  "image": {
+                    "type": "object",
+                    "fields": {
+                      "url": {
+                        "type": "string"
+                      },
+                      "path": {
+                        "type": "string"
+                      },
+                      "height": {
+                        "type": "number"
+                      },
+                      "width": {
+                        "type": "number"
+                      },
+                      "aspect_ratio": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "flags": {
+                    "type": "array"
+                  },
+                  "timestamp": {
+                    "type": "number"
+                  },
+                  "coordinates": {
+                    "type": "object",
+                    "fields": {
+                      "lat": {
+                        "type": "number"
+                      },
+                      "lon": {
+                        "type": "number"
+                      },
+                      "accuracy": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "ad_type": {
+                    "type": "number"
+                  },
+                  "labels": {
+                    "type": "array"
+                  },
+                  "canonical_url": {
+                    "type": "string"
+                  },
+                  "extras": {
+                    "type": "array"
+                  },
+                  "price": {
+                    "type": "object",
+                    "fields": {
+                      "amount": {
+                        "type": "number"
+                      },
+                      "currency_code": {
+                        "type": "string"
+                      },
+                      "price_unit": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "org_id": {
+                    "type": "string",
+                    "format": "numeric"
+                  },
+                  "year": {
+                    "type": "number"
+                  },
+                  "mileage": {
+                    "type": "number"
+                  },
+                  "mileage_unit": {
+                    "type": "string"
+                  },
+                  "dealer_segment": {
+                    "type": "string"
+                  },
+                  "service_documents": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "regno": {
+                    "type": "string"
+                  },
+                  "make": {
+                    "type": "string"
+                  },
+                  "series": {
+                    "type": "string"
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "model_specification": {
+                    "type": "string"
+                  },
+                  "transmission": {
+                    "type": "string"
+                  },
+                  "fuel": {
+                    "type": "string"
+                  },
+                  "registration_class": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "value": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "facade_title": {
+                    "type": "string"
+                  },
+                  "chassis_number": {
+                    "type": "string"
+                  },
+                  "sales_form": {
+                    "type": "number"
+                  },
+                  "used_car_of_the_year": {
+                    "type": "array"
+                  },
+                  "image_urls": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "ad_id": {
+                    "type": "number"
+                  },
+                  "organisation_name": {
+                    "type": "string"
+                  },
+                  "volume": {
+                    "type": "number"
+                  },
+                  "dealer_group_id": {
+                    "type": "string"
+                  },
+                  "driving_range": {
+                    "type": "number"
+                  }
+                },
+                "optional": [
+                  "chassis_number",
+                  "dealer_group_id",
+                  "driving_range",
+                  "image",
+                  "model_specification",
+                  "organisation_name",
+                  "regno",
+                  "volume"
+                ]
+              }
+            },
+            "filters": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "display_name": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "filter_items": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "display_name": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "string"
+                        },
+                        "hits": {
+                          "type": "number"
+                        },
+                        "selected": {
+                          "type": "boolean"
+                        },
+                        "filter_items": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "display_name": {
+                                "type": "string"
+                              },
+                              "name": {
+                                "type": "string"
+                              },
+                              "value": {
+                                "type": "string"
+                              },
+                              "hits": {
+                                "type": "number"
+                              },
+                              "filter_items": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "fields": {
+                                    "display_name": {
+                                      "type": "string"
+                                    },
+                                    "name": {
+                                      "type": "string"
+                                    },
+                                    "value": {
+                                      "type": "string"
+                                    },
+                                    "hits": {
+                                      "type": "number"
+                                    },
+                                    "filter_items": {
+                                      "type": "array"
+                                    },
+                                    "selected": {
+                                      "type": "boolean"
+                                    }
+                                  }
+                                }
+                              },
+                              "selected": {
+                                "type": "boolean"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "optional": [
+                        "filter_items"
+                      ]
+                    }
+                  },
+                  "value": {
+                    "type": "string"
+                  },
+                  "gs_value": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "item_display_count": {
+                    "type": "number"
+                  },
+                  "min_value": {
+                    "type": "number"
+                  },
+                  "max_value": {
+                    "type": "number"
+                  },
+                  "step": {
+                    "type": "number"
+                  },
+                  "unit": {
+                    "type": "string"
+                  },
+                  "name_from": {
+                    "type": "string"
+                  },
+                  "name_to": {
+                    "type": "string"
+                  },
+                  "is_year": {
+                    "type": "boolean"
+                  }
+                },
+                "optional": [
+                  "gs_value",
+                  "is_year",
+                  "item_display_count",
+                  "max_value",
+                  "min_value",
+                  "name_from",
+                  "name_to",
+                  "step",
+                  "unit",
+                  "value"
+                ]
+              }
+            },
+            "metadata": {
+              "type": "object",
+              "fields": {
+                "params": {
+                  "type": "object",
+                  "fields": {
+                    "q": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "search_key": {
+                  "type": "string"
+                },
+                "selected_filters": {
+                  "type": "array"
+                },
+                "num_results": {
+                  "type": "number"
+                },
+                "quest_time": {
+                  "type": "number"
+                },
+                "solr_time": {
+                  "type": "number"
+                },
+                "solr_elapsed_time": {
+                  "type": "number"
+                },
+                "result_size": {
+                  "type": "object",
+                  "fields": {
+                    "match_count": {
+                      "type": "number"
+                    },
+                    "group_count": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "paging": {
+                  "type": "object",
+                  "fields": {
+                    "param": {
+                      "type": "string"
+                    },
+                    "current": {
+                      "type": "number"
+                    },
+                    "last": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "title": {
+                  "type": "string"
+                },
+                "is_savable_search": {
+                  "type": "boolean"
+                },
+                "search_key_description": {
+                  "type": "string"
+                },
+                "vertical": {
+                  "type": "string"
+                },
+                "vertical_description": {
+                  "type": "string"
+                },
+                "sort": {
+                  "type": "string"
+                },
+                "descriptions": {
+                  "type": "object",
+                  "fields": {
+                    "title": {
+                      "type": "string"
+                    },
+                    "heading": {
+                      "type": "string"
+                    },
+                    "saved_search": {
+                      "type": "string"
+                    },
+                    "search_key": {
+                      "type": "string"
+                    },
+                    "vertical": {
+                      "type": "string"
+                    },
+                    "canonical_search_params": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "uuid": {
+                  "type": "string"
+                },
+                "tracking": {
+                  "type": "object",
+                  "fields": {
+                    "object": {
+                      "type": "object",
+                      "fields": {
+                        "filters": {
+                          "type": "object",
+                          "fields": {
+                            "query": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "selectionFilters": {
+                          "type": "array"
+                        },
+                        "sortingType": {
+                          "type": "string"
+                        },
+                        "numItems": {
+                          "type": "number"
+                        },
+                        "pageNumber": {
+                          "type": "number"
+                        },
+                        "layout": {
+                          "type": "string"
+                        },
+                        "type": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "searchFeatures": {
+                          "type": "array"
+                        },
+                        "searchUuid": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "vertical": {
+                      "type": "object",
+                      "fields": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "subVertical": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "experiments": {
+                      "type": "array"
+                    }
+                  }
+                },
+                "guided_search": {
+                  "type": "object",
+                  "fields": {
+                    "suggestions": {
+                      "type": "array"
+                    },
+                    "tracking": {
+                      "type": "object",
+                      "fields": {
+                        "search": {
+                          "type": "record",
+                          "values": {
+                            "type": "union",
+                            "anyOf": [
+                              {
+                                "type": "array"
+                              },
+                              {
+                                "type": "string"
+                              }
+                            ]
+                          }
+                        },
+                        "vertical": {
+                          "type": "object",
+                          "fields": {
+                            "name": {
+                              "type": "string"
+                            },
+                            "subVertical": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "intent": {
+                          "type": "string"
+                        },
+                        "type": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "actions": {
+                  "type": "array"
+                },
+                "is_end_of_paging": {
+                  "type": "boolean"
+                },
+                "timestamp": {
+                  "type": "number"
+                }
+              }
+            },
+            "vector_tuning": {
+              "type": "object",
+              "fields": {
+                "query_mode": {
+                  "type": "string"
+                },
+                "requested_query_mode": {
+                  "type": "string"
+                },
+                "semantic_status": {
+                  "type": "string"
+                },
+                "personalisation": {
+                  "type": "boolean"
+                },
+                "lexical_reference_floor": {
+                  "type": "number"
+                }
+              }
+            },
+            "semantic_status": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

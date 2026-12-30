@@ -1,9 +1,12 @@
 // From captures/listing-search/GET-marketplace-location-search.shape.json and captures/category-list/
 // GET-marketplace-location-category.shape.json: a search (`/marketplace/<city>/search?query=`) and a category
 // (`/marketplace/<city>/<slug>?query=`) are the same page, whose HTML carries the first 24 results as Relay preloaded
-// JSON (marketplace_search.feed_units) and the search's own variables (buyLocation, the centre Facebook used). Signed
-// out the page sends no request for more, so there is no next page. Seller names and ids sit in the same JSON: the
-// schema below never reads them.
+// JSON (marketplace_search.feed_units) and the search's own variables (buyLocation, the centre Facebook used). A search
+// that ran out ends its feed with a "no results" unit (noResults); page_info.has_next_page is true even then, and a feed
+// of fewer than 24 can still have more. Signed out the page sends no request for more and a login dialog covers the
+// rest, so the command gets more by running several such searches. Seller names and ids sit in the same JSON: the
+// schema below never reads them. Each listing's reverse geocode (city, state, city page) tells whether it is in
+// Denmark (lib/places.ts).
 import { z } from "zod";
 import { defineOperation } from "../runtime/operation";
 import { valuesOf } from "../lib/relay";
@@ -14,7 +17,19 @@ const listing = z.object({
   listing_price: z.object({ amount: z.string().nullable(), formatted_amount: z.string().nullable() }).nullable(),
   primary_listing_photo: z.object({ image: z.object({ uri: z.string() }).nullable() }).nullable().optional(),
   creation_time: z.number().nullable().optional(),
-  location: z.object({ reverse_geocode: z.object({ city: z.string().nullable().optional() }).nullable().optional() }).nullable().optional(),
+  location: z
+    .object({
+      reverse_geocode: z
+        .object({
+          city: z.string().nullable().optional(),
+          state: z.string().nullable().optional(),
+          city_page: z.object({ id: z.string().nullable().optional(), display_name: z.string().nullable().optional() }).nullable().optional(),
+        })
+        .nullable()
+        .optional(),
+    })
+    .nullable()
+    .optional(),
   delivery_types: z.array(z.string()).nullable().optional(),
 });
 

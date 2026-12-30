@@ -1,0 +1,141 @@
+{
+  "task": "listing-search",
+  "startPath": "/brugt/bil",
+  "write": false,
+  "allowRead": [
+    "/api/search/by-request",
+    "token.awswaf.com"
+  ],
+  "operations": [
+    {
+      "operation": "GET /brugt/bil",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.bilbasen.dk",
+      "path": "/brugt/bil",
+      "file": "GET-brugt-bil.shape.json",
+      "pages": [
+        "/brugt/bil"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /wrapper/v2/meta-data",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "cmpv2.bilbasen.dk",
+      "path": "/wrapper/v2/meta-data",
+      "file": "cmpv2.bilbasen.dk-GET-wrapper-v2-meta-data.shape.json",
+      "pages": [
+        "/brugt/bil"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /wrapper/v2/messages",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "cmpv2.bilbasen.dk",
+      "path": "/wrapper/v2/messages",
+      "file": "cmpv2.bilbasen.dk-GET-wrapper-v2-messages.shape.json",
+      "pages": [
+        "/brugt/bil"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "POST /wrapper/v2/pv-data",
+      "kind": "rest",
+      "effect": "write",
+      "method": "POST",
+      "host": "cmpv2.bilbasen.dk",
+      "path": "/wrapper/v2/pv-data",
+      "file": "cmpv2.bilbasen.dk-POST-wrapper-v2-pv-data.shape.json",
+      "pages": [
+        "/brugt/bil"
+      ],
+      "seen": 1,
+      "aborted": 1
+    },
+    {
+      "operation": "GET /privacy-manager/index.html",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "cmpv2.bilbasen.dk",
+      "path": "/privacy-manager/index.html",
+      "file": "cmpv2.bilbasen.dk-GET-privacy-manager-index.html.shape.json",
+      "pages": [
+        "/brugt/bil"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /mms/v2/message",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "cmpv2.bilbasen.dk",
+      "path": "/mms/v2/message",
+      "file": "cmpv2.bilbasen.dk-GET-mms-v2-message.shape.json",
+      "pages": [
+        "/brugt/bil"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /:id/tcfv2/privacy-manager/privacy-manager-view",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "cmpv2.bilbasen.dk",
+      "path": "/:id/tcfv2/privacy-manager/privacy-manager-view",
+      "file": "cmpv2.bilbasen.dk-GET-id-tcfv2-privacy-manager-privacy-manager-view.shape.json",
+      "pages": [
+        "/brugt/bil"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /:id/tcfv2/:id/v3/:id",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "cmpv2.bilbasen.dk",
+      "path": "/:id/tcfv2/:id/v3/:id",
+      "file": "cmpv2.bilbasen.dk-GET-id-tcfv2-id-v3-id.shape.json",
+      "pages": [
+        "/brugt/bil"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "POST /api/search/by-request",
+      "kind": "rest",
+      "effect": "write",
+      "allowedRead": true,
+      "method": "POST",
+      "host": "www.bilbasen.dk",
+      "path": "/api/search/by-request",
+      "file": "POST-api-search-by-request.shape.json",
+      "pages": [
+        "/brugt/bil"
+      ],
+      "seen": 1,
+      "aborted": 0
+    }
+  ]
+}

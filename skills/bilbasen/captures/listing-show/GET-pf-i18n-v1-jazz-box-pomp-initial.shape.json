@@ -1,0 +1,339 @@
+{
+  "operation": "GET /pf/i18n/v1/jazz-box/pomp-initial",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.bilbasen.dk",
+  "method": "GET",
+  "path": "/pf/i18n/v1/jazz-box/pomp-initial",
+  "request": {
+    "headers": {
+      "accept": "application/json",
+      "content-type": "application/json",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "adId": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "alt-svc": null,
+        "backend": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-translation": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "loanParams": {
+              "type": "object",
+              "fields": {
+                "purchasePrice": {
+                  "type": "object",
+                  "fields": {
+                    "min": {
+                      "type": "number"
+                    },
+                    "max": {
+                      "type": "number"
+                    },
+                    "default": {
+                      "type": "number"
+                    },
+                    "step": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "downPayment": {
+                  "type": "object",
+                  "fields": {
+                    "min": {
+                      "type": "number"
+                    },
+                    "max": {
+                      "type": "number"
+                    },
+                    "default": {
+                      "type": "number"
+                    },
+                    "step": {
+                      "type": "number"
+                    }
+                  }
+                },
+                "loanTerm": {
+                  "type": "object",
+                  "fields": {
+                    "min": {
+                      "type": "number"
+                    },
+                    "max": {
+                      "type": "number"
+                    },
+                    "default": {
+                      "type": "number"
+                    },
+                    "step": {
+                      "type": "number"
+                    }
+                  }
+                }
+              }
+            },
+            "offers": {
+              "type": "object",
+              "fields": {
+                "loan": {
+                  "type": "object",
+                  "fields": {
+                    "productId": {
+                      "type": "number"
+                    },
+                    "partnerName": {
+                      "type": "string"
+                    },
+                    "details": {
+                      "type": "object",
+                      "fields": {
+                        "fees": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "amount": {
+                                "type": "object",
+                                "fields": {
+                                  "percent": {
+                                    "type": "string",
+                                    "format": "numeric"
+                                  },
+                                  "kind": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "interval": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "interestRates": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "minAmount": {
+                                "type": "null"
+                              },
+                              "maxAmount": {
+                                "type": "null"
+                              },
+                              "minLoanToValue": {
+                                "type": "string"
+                              },
+                              "maxLoanToValue": {
+                                "type": "string",
+                                "format": "numeric"
+                              },
+                              "nominalRate": {
+                                "type": "string",
+                                "format": "numeric"
+                              }
+                            }
+                          }
+                        },
+                        "maxTerm": {
+                          "type": "null"
+                        },
+                        "unsecured": {
+                          "type": "boolean"
+                        }
+                      }
+                    },
+                    "cost": {
+                      "type": "object",
+                      "fields": {
+                        "effectiveRate": {
+                          "type": "number"
+                        },
+                        "monthlyCost": {
+                          "type": "number"
+                        },
+                        "totalCost": {
+                          "type": "number"
+                        },
+                        "financeCharge": {
+                          "type": "number"
+                        },
+                        "nominalRate": {
+                          "type": "number"
+                        },
+                        "borrowingRate": {
+                          "type": "number"
+                        }
+                      }
+                    }
+                  }
+                },
+                "insurance": {
+                  "type": "object",
+                  "fields": {
+                    "productId": {
+                      "type": "number"
+                    },
+                    "partnerName": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            },
+            "adData": {
+              "type": "object",
+              "fields": {
+                "price": {
+                  "type": "number"
+                },
+                "currencyCodeISO": {
+                  "type": "string"
+                }
+              }
+            },
+            "itemCategory": {
+              "type": "string"
+            },
+            "adType": {
+              "type": "string"
+            },
+            "language": {
+              "type": "object",
+              "fields": {
+                "insurance": {
+                  "type": "object",
+                  "fields": {
+                    "longTitle": {
+                      "type": "string"
+                    },
+                    "shortTitle": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "primaryCTA": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "loanWidget": {
+                  "type": "object",
+                  "fields": {
+                    "static": {
+                      "type": "object",
+                      "fields": {
+                        "title": {
+                          "type": "string"
+                        },
+                        "primaryCTA": {
+                          "type": "string"
+                        },
+                        "warningText": {
+                          "type": "string"
+                        },
+                        "sliderLabels": {
+                          "type": "object",
+                          "fields": {
+                            "purchasePrice": {
+                              "type": "string"
+                            },
+                            "downPayment": {
+                              "type": "string"
+                            },
+                            "loanTerm": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "dynamic": {
+                      "type": "object",
+                      "fields": {
+                        "monthlyCost": {
+                          "type": "string"
+                        },
+                        "finePrint": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "fallback": {
+                      "type": "object",
+                      "fields": {
+                        "monthlyCost": {
+                          "type": "string"
+                        },
+                        "finePrint": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "links": {
+              "type": "object",
+              "fields": {
+                "insurance": {
+                  "type": "object",
+                  "fields": {
+                    "marketplace": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "loanWidget": {
+                  "type": "object",
+                  "fields": {
+                    "marketplace": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 3,
+  "aborted": 0
+}

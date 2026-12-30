@@ -2,7 +2,7 @@
 name: genbyg
 description: "Use when the user wants used or reclaimed building materials from Genbyg (genbyg.dk), the Kastrup webshop for doors, windows, bricks, timber, floors, sanitaryware, lamps and door handles from demolition: search its stock by words or category with width, height and thickness in cm, sort by newest or price, read one listing with its specifications, images and stock, or list its categories. Read-only, no login."
 ---
-<!-- version: 0.1.0 -->
+<!-- version: 0.2.0 -->
 
 # genbyg
 

@@ -1,5 +1,6 @@
 // From captures/listing-show/GET-items-id.shape.json: the item page is server-rendered, with a schema.org
 // Product in JSON-LD. /items/:id answers 307 to /items/:id-<slug> on the same host.
+// About 1.7 MB a page, and www.vinted.dk answers about 15 of them in a burst, then 429 for about a minute.
 import { z } from "zod";
 import { defineOperation } from "../runtime/operation";
 
@@ -31,12 +32,13 @@ export default defineOperation({
     ld: z.object({
       name: z.string().min(1),
       description: z.string().nullish(),
-      offers: z
-        .object({
-          availability: z.string().nullish(),
-          itemCondition: z.string().nullish(),
-        })
-        .nullish(),
+      offers: z.object({
+        availability: z.string().nullish(),
+        itemCondition: z.string().nullish(),
+        // The seller's own currency, which is their Vinted country's: DKK only for a seller in Denmark
+        // (Vinted's Danish site), SEK, PLN, EUR... for the others. The only sign of the seller's country Vinted shows.
+        priceCurrency: z.string().regex(/^[A-Z]{3}$/),
+      }),
       category: z.string().nullish(),
       // The brand row on the page is a menu, not a plain attribute: its name comes from here ("" when none).
       brand: z.object({ name: z.string().nullish() }).nullish(),

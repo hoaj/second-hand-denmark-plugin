@@ -1,0 +1,559 @@
+{
+  "operation": "GET /:id/tcfv2/privacy-manager/privacy-manager-view",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "cmpv2.dba.dk",
+  "method": "GET",
+  "path": "/:id/tcfv2/privacy-manager/privacy-manager-view",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "siteId": {
+          "type": "string"
+        },
+        "vendorListId": {
+          "type": "string"
+        },
+        "consentLanguage": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-credentials": null,
+        "access-control-allow-headers": null,
+        "access-control-allow-methods": null,
+        "access-control-allow-origin": null,
+        "age": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "stacks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "_id": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "childCategories": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            },
+            "categories": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "_id": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "iabId": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ]
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "friendlyDescription": {
+                    "type": "string"
+                  },
+                  "disclosureOnly": {
+                    "type": "boolean"
+                  },
+                  "requireConsent": {
+                    "type": "boolean"
+                  },
+                  "requiringConsentVendors": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "vendorId": {
+                          "type": "string"
+                        },
+                        "vendorType": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "policyUrl": {
+                          "type": "string"
+                        },
+                        "cookies": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "name": {
+                                "type": "string"
+                              },
+                              "cookieLifeSpan": {
+                                "type": "string"
+                              },
+                              "domain": {
+                                "type": "string"
+                              },
+                              "categoryId": {
+                                "type": "string"
+                              },
+                              "optOut": {
+                                "type": "boolean"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "optional": [
+                        "policyUrl"
+                      ]
+                    }
+                  },
+                  "legIntVendors": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "vendorId": {
+                          "type": "string"
+                        },
+                        "vendorType": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "policyUrl": {
+                          "type": "string"
+                        },
+                        "cookies": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "name": {
+                                "type": "string"
+                              },
+                              "cookieLifeSpan": {
+                                "type": "string"
+                              },
+                              "domain": {
+                                "type": "string"
+                              },
+                              "categoryId": {
+                                "type": "string"
+                              },
+                              "optOut": {
+                                "type": "boolean"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "disclosureOnlyVendors": {
+                    "type": "array"
+                  },
+                  "doNotAllowVendors": {
+                    "type": "object",
+                    "fields": {}
+                  }
+                }
+              }
+            },
+            "specialPurposes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "_id": {
+                    "type": "string"
+                  },
+                  "iabId": {
+                    "type": "number"
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "vendors": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "policyUrl": {
+                          "type": "string"
+                        }
+                      },
+                      "optional": [
+                        "policyUrl"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "features": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "_id": {
+                    "type": "string"
+                  },
+                  "iabId": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "vendors": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "policyUrl": {
+                          "type": "string"
+                        }
+                      },
+                      "optional": [
+                        "policyUrl"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "standardText": {
+              "type": "object",
+              "fields": {
+                "features": {
+                  "type": "string"
+                }
+              }
+            },
+            "specialFeatures": {
+              "type": "array"
+            },
+            "vendors": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "vendorId": {
+                    "type": "string"
+                  },
+                  "iabId": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ]
+                  },
+                  "vendorType": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "policyUrl": {
+                    "type": "string"
+                  },
+                  "legIntCategories": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "iabId": {
+                          "type": "number"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "retention": {
+                          "type": "union",
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  "consentCategories": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "iabId": {
+                          "type": "number"
+                        },
+                        "retention": {
+                          "type": "union",
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ]
+                        }
+                      },
+                      "optional": [
+                        "iabId",
+                        "retention"
+                      ]
+                    }
+                  },
+                  "disclosureOnlyCategories": {
+                    "type": "array"
+                  },
+                  "iabFeatures": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "iabSpecialFeatures": {
+                    "type": "array"
+                  },
+                  "iabDataCategories": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "description": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "cookies": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "cookieLifeSpan": {
+                          "type": "string"
+                        },
+                        "domain": {
+                          "type": "string"
+                        },
+                        "categoryId": {
+                          "type": "string"
+                        },
+                        "optOut": {
+                          "type": "boolean"
+                        },
+                        "specialPurposeId": {
+                          "type": "string"
+                        },
+                        "isSdk": {
+                          "type": "boolean"
+                        },
+                        "sdkUse": {
+                          "type": "string"
+                        }
+                      },
+                      "optional": [
+                        "categoryId",
+                        "domain",
+                        "isSdk",
+                        "sdkUse",
+                        "specialPurposeId"
+                      ]
+                    }
+                  },
+                  "iabSpecialPurposes": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "cookieHeader": {
+                    "type": "string"
+                  },
+                  "legIntUrl": {
+                    "type": "string"
+                  },
+                  "iabSpecialPurposesObjs": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "retention": {
+                          "type": "union",
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ]
+                        }
+                      },
+                      "optional": [
+                        "retention"
+                      ]
+                    }
+                  }
+                },
+                "optional": [
+                  "cookieHeader",
+                  "iabSpecialPurposesObjs",
+                  "legIntUrl"
+                ]
+              }
+            },
+            "defaultConsentDisclosure": {
+              "type": "string"
+            },
+            "onlyCustom": {
+              "type": "boolean"
+            },
+            "iabVendorCount": {
+              "type": "number"
+            },
+            "allVendorCount": {
+              "type": "number"
+            }
+          }
+        }
+      },
+      "htmlInJson": [
+        {
+          "path": "stacks[].description",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true
+            }
+          ]
+        },
+        {
+          "path": "categories[].description",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true
+            }
+          ]
+        },
+        {
+          "path": "categories[].friendlyDescription",
+          "outline": [
+            {
+              "tag": "p",
+              "text": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seen": 2,
+  "aborted": 0
+}

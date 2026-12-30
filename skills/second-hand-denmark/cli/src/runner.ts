@@ -1,5 +1,6 @@
 // Runs a site skill's CLI as a subprocess: its installed binary (skills/<skill>/bin/<skill>), fetched once with its
-// install.sh when missing, or from source (`bun skills/<skill>/cli/src/main.ts`) when this wrapper runs from source.
+// install.sh when missing; when this wrapper runs from source, the skill's own source (`bun skills/<skill>/cli/src/main.ts`),
+// so the wrapper and the sites are the same checkout even where an older binary is installed.
 import { existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 
@@ -36,11 +37,11 @@ function install(skill: string, dir: string): Promise<void> {
 
 /** The argv that starts the skill's CLI. */
 export async function commandFor(skill: string, dir = skillsDir()): Promise<string[]> {
-  const bin = binaryPath(skill, dir);
-  if (existsSync(bin)) return [bin];
   const src = join(dir, skill, "cli", "src", "main.ts");
   // From source, process.execPath is bun itself.
   if (!isCompiled() && existsSync(src)) return [process.execPath, src];
+  const bin = binaryPath(skill, dir);
+  if (existsSync(bin)) return [bin];
   if (!existsSync(join(dir, skill, "install.sh"))) throw new Error(`skill ${skill} is not in ${dir}`);
   await install(skill, dir);
   if (!existsSync(bin)) throw new Error(`install.sh did not produce ${bin}`);

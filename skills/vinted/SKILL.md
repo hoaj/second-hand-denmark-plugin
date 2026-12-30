@@ -1,8 +1,8 @@
 ---
 name: vinted
-description: "Use when the user wants to search second-hand clothes, shoes, kids' things, books, home and electronics on Vinted (vinted.dk) by words, category, price, condition and brand, read one Vinted listing in full, or list Vinted's categories. Vinted mixes in listings from other countries that ship to Denmark. Read-only, no login."
+description: "Use when the user wants to search second-hand clothes, shoes, kids' things, books, home and electronics on Vinted (vinted.dk) by words, category, price, condition and brand, read one Vinted listing in full, or list Vinted's categories. Only listings from sellers in Denmark, private sellers by default. Read-only, no login."
 ---
-<!-- version: 0.1.0 -->
+<!-- version: 0.2.0 -->
 
 # vinted
 
@@ -17,8 +17,8 @@ description: "Use when the user wants to search second-hand clothes, shoes, kids
 | Command | Flags | Does |
 |---|---|---|
 | `vinted category list` | `[--parent <parent>]` a category id as this command prints it, to list its children | Vinted's categories with rough listing counts: the top level, or one category's children with --parent |
-| `vinted listing search` | `[--query <query>]` free text (optional when --category is given)<br>`[--category <category>]` a category id as `category list` prints it (1918 is Bolig)<br>`[--min-price <n>]` lowest price in whole kroner<br>`[--max-price <n>]` highest price in whole kroner<br>`[--sort <relevance\|newest\|price-asc\|price-desc>]` relevance (default), newest, price-asc or price-desc<br>`[--page <n>]` 1-based page; Vinted stops at page 40<br>`[--condition <new-with-tags\|new\|very-good\|good\|satisfactory>]` new-with-tags, new (without tags), very-good, good or satisfactory<br>`[--brand <brand>]` a brand's name (as Vinted spells it, any case: Zara, H&M) or its Vinted brand id | Search Vinted (vinted.dk, other countries' listings mixed in) by text, category, price, condition and brand; 24 listings a page, at most 960 hits |
-| `vinted listing show` | `--id <id>` the listing's id or its Vinted URL, as `listing search` lists them | One Vinted listing: title, price in kroner, description, condition, images, category, attributes and whether it is sold |
+| `vinted listing search` | `[--query <query>]` free text (optional when --category is given)<br>`[--category <category>]` a category id as `category list` prints it (1918 is Bolig)<br>`[--min-price <n>]` lowest price in whole kroner<br>`[--max-price <n>]` highest price in whole kroner<br>`[--sort <relevance\|newest\|price-asc\|price-desc>]` relevance (default), newest, price-asc or price-desc<br>`[--page <n>]` 1-based page; Vinted stops at page 80<br>`[--condition <new-with-tags\|new\|very-good\|good\|satisfactory>]` new-with-tags, new (without tags), very-good, good or satisfactory<br>`[--brand <brand>]` a brand's name (as Vinted spells it, any case: Zara, H&M) or its Vinted brand id<br>`[--seller <private\|business\|all>]` private (default), business (Vinted Pro) or all | Search Vinted (vinted.dk) by text, category, price, condition, brand and seller type, sellers in Denmark only; up to 12 listings a page |
+| `vinted listing show` | `--id <id>` the listing's id or its Vinted URL, as `listing search` lists them | One Vinted listing from a seller in Denmark: title, price in kroner, description, condition, images, category, attributes and whether it is sold |
 <!-- commands:end -->
 
 Built-ins: `help` (commands, flags, exit codes as JSON; `<command> --help` prints one command's flags), `check [--op <name>] [--writes]`, `doctor` and `version`. Global flags: `--account <id>`, `--confirm`.
@@ -36,6 +36,7 @@ A failure is `{"error": {"kind", "message", "next", ...}}` with a fixed exit cod
 | 2 | input | Fix the flags (see `vinted help`) |
 | 2, error lists accounts | input | Ask the user which account, then pass `--account <id>` on this and later calls |
 | 3 | drift | Stop. Offer to file it with `second-hand-denmark-feedback`, passing the envelope. File only on a yes |
+| 5, message has `HTTP 429` | network | Vinted refuses for about a minute after about 15 listing pages (paging or `listing show` right after a search). Wait about 60 s, then run the same command once more; if it fails again, tell the user the site isn't responding, and stop |
 | 5 | network | Tell the user the site isn't responding, and stop |
 | 5, error has `blocked` | network | Tell the user the site refused the request as automated traffic, and stop; do not retry to find out. Ask the user whether it happens every time; if so, offer a bug report with `second-hand-denmark-feedback` (the site blocks the CLI). File only on a yes |
 | 5, `blocked` is `sign-in-wall` | network | Tell the user the site showed its sign-in page instead, as it does to busy signed-out visitors, and stop; do not retry now or work around it. Try again in a few hours; offer a bug report only if it still happens after a day |
@@ -48,11 +49,12 @@ On Drift the site has changed away from what the CLI understands. Stop the task 
 
 - Anything the Commands table does not list: offer a feature request instead of improvising, except what the lines at the end of this list name, which the user always does on the site.
 - Bulk scraping or automated polling of the site.
-- Anything about the seller: the CLI returns no seller name, login, profile or rating, only whether the seller is private or a business (in search results). Buying, making an offer, messaging a seller and favourites are done on the site.
-- Finding listings near the user or only from Denmark: Vinted has no location filter, and its Danish site mixes in listings from other countries (Poland, Sweden, France...) that ship here, priced in kroner after conversion. `location` is always null, and so is `shipping` (most listings ship, some are pick-up only, and the search does not say which).
-- More than 960 hits for one search (40 pages of 24): Vinted stops there, and `total` is null when a search reaches that cap; narrow the search instead.
+- Anything about the seller: the CLI returns no seller name, login, profile or rating, only whether the seller is private or a business (Vinted Pro). `listing search` returns private sellers unless `--seller business` or `--seller all` is given. Buying, making an offer, messaging a seller and favourites are done on the site.
+- Listings from sellers outside Denmark: Vinted's Danish site mixes in other countries' listings (Poland, Sweden, Finland...), most of them in many searches, and has no country filter. The CLI leaves them out: a listing counts as Danish when its own page prices it in kroner, as Vinted prices every listing in its seller's currency. `listing show` refuses a listing from abroad (exit 2). A Danish listing priced with øre (49,95 kr.) is left out too.
+- Finding listings near the user: no place is known beyond Denmark, so `location` is always null, and so is `shipping` (most listings ship, some are pick-up only, and the search does not say which).
+- Many listings a page, or paging fast: each search page looks at 12 of Vinted's listings and opens the page of every one that may be Danish to check, so a page holds 0 to 12 listings (few for clothes, where most are foreign) and `hasMore` says whether Vinted has more. `total` is always null (Vinted's count includes other countries). Vinted answers about 15 listing pages in a burst, then refuses for about a minute, so the next page right after one is often refused. A search checks the listings one at a time: when Vinted refuses partway, it keeps the ones already checked and says on stderr how many were not checked (left out, never let through); wait about a minute and run the same page again for those. Refused before any listing was kept, it fails with HTTP 429 (see When it fails). Vinted stops at page 80.
 - When a listing was published: `publishedAt` is always null. Search results carry no date, and `listing show` has only the site's relative upload time, as the attribute "Uploadet" ("3 min siden").
-- Exact category counts: `category list`'s counts are Vinted's rough facet counts (a child may count more than its parent; null where Vinted says 0). A leaf category and an unknown id both list no children.
+- Exact category counts: `category list`'s counts are Vinted's rough facet counts, other countries' listings included (a child may count more than its parent; null where Vinted says 0). A leaf category and an unknown id both list no children.
 - Size, colour and material filters, and brands Vinted does not offer for the search's words or category (`--brand` by name matches only those; pass a Vinted brand id otherwise).
 - Listings outside Vinted: other Danish second-hand sites are other skills of this plugin.
 <!-- never:start -->

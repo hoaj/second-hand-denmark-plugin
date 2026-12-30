@@ -1,0 +1,116 @@
+{
+  "operation": "GET /mobility/item/podium-resource/:id/:id",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.dba.dk",
+  "method": "GET",
+  "path": "/mobility/item/podium-resource/:id/:id",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "adId": {
+          "type": "string"
+        },
+        "adViewType": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "variant": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "alt-svc": null,
+        "backend": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "etag": null,
+        "link": null,
+        "podlet-version": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "via": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-dns-prefetch-control": null,
+        "x-frame-options": null,
+        "x-powered-by": null,
+        "x-served-by": null,
+        "x-timer": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "itemId": {
+                    "type": "number"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "metadata": {
+                    "type": "string"
+                  },
+                  "srText": {
+                    "type": "string"
+                  },
+                  "price": {
+                    "type": "string"
+                  },
+                  "imageUrl": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "fetchMore": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "hasConsent": {
+              "type": "boolean"
+            },
+            "isPersonal": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

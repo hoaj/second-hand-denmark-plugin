@@ -1,0 +1,342 @@
+{
+  "operation": "POST /api/sda-publicapi/sda",
+  "kind": "rest",
+  "effect": "write",
+  "resourceType": "fetch",
+  "host": "www.bilbasen.dk",
+  "method": "POST",
+  "path": "/api/sda-publicapi/sda",
+  "request": {
+    "headers": {
+      "accept": "application/json",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null,
+      "x-ebay-correlationid": null
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "dataLayer": {
+            "type": "object",
+            "fields": {
+              "p": {
+                "type": "object",
+                "fields": {
+                  "t": {
+                    "type": "string"
+                  },
+                  "pl": {
+                    "type": "string"
+                  }
+                }
+              },
+              "a": {
+                "type": "object",
+                "fields": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "t": {
+                    "type": "string"
+                  },
+                  "cdt": {
+                    "type": "number"
+                  },
+                  "age": {
+                    "type": "number"
+                  },
+                  "lpdt": {
+                    "type": "number"
+                  },
+                  "dl": {
+                    "type": "number"
+                  },
+                  "i": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "ic": {
+                    "type": "number"
+                  },
+                  "prc": {
+                    "type": "object",
+                    "fields": {
+                      "amt": {
+                        "type": "number"
+                      },
+                      "cur": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "ftr": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "u": {
+                    "type": "object",
+                    "fields": {
+                      "li": {
+                        "type": "boolean"
+                      },
+                      "huid": {
+                        "type": "string"
+                      },
+                      "hue": {
+                        "type": "string"
+                      },
+                      "ppid": {
+                        "type": "string"
+                      },
+                      "at": {
+                        "type": "string"
+                      },
+                      "tg": {
+                        "type": "object",
+                        "fields": {
+                          "stg": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "roles": {
+                        "type": "array"
+                      },
+                      "nemid": {
+                        "type": "boolean"
+                      },
+                      "eid": {
+                        "type": "boolean"
+                      }
+                    }
+                  },
+                  "attr": {
+                    "type": "record",
+                    "values": {
+                      "type": "string"
+                    }
+                  },
+                  "syiId": {
+                    "type": "string"
+                  }
+                }
+              },
+              "c": {
+                "type": "object",
+                "fields": {
+                  "l1": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "n": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "l2": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "n": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "l3": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "n": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "l4": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "n": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "c": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "n": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "l": {
+                "type": "object",
+                "fields": {
+                  "c": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "n": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "l1": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "n": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "l2": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "n": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "l3": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "n": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "l4": {
+                    "type": "object",
+                    "fields": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "n": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "ltlng": {
+                    "type": "string"
+                  },
+                  "pcid": {
+                    "type": "string",
+                    "format": "numeric"
+                  }
+                }
+              },
+              "d": {
+                "type": "object",
+                "fields": {
+                  "ck": {
+                    "type": "string"
+                  },
+                  "ua": {
+                    "type": "string"
+                  },
+                  "ref": {
+                    "type": "string"
+                  }
+                }
+              },
+              "u": {
+                "type": "object",
+                "fields": {
+                  "li": {
+                    "type": "boolean"
+                  },
+                  "ppid": {
+                    "type": "string"
+                  },
+                  "at": {
+                    "type": "string"
+                  },
+                  "tg": {
+                    "type": "object",
+                    "fields": {
+                      "stg": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "roles": {
+                    "type": "array"
+                  },
+                  "nemid": {
+                    "type": "boolean"
+                  },
+                  "eid": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          },
+          "pagination": {
+            "type": "object",
+            "fields": {
+              "listingOffset": {
+                "type": "number"
+              },
+              "listingCount": {
+                "type": "number"
+              },
+              "listingColumns": {
+                "type": "number"
+              }
+            }
+          },
+          "supportedAds": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "fields": {
+                "adType": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "responses": [],
+  "seen": 1,
+  "aborted": 1
+}

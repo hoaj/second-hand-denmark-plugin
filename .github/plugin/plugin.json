@@ -1,7 +1,7 @@
 {
   "name": "second-hand-denmark",
   "description": "Search Denmark's second-hand marketplaces (DBA, Gul og Gratis, Vinted, Facebook Marketplace and more), one CLI skill per site plus one search across them all.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "hoaj"
   },
@@ -10,6 +10,7 @@
     "second-hand-denmark"
   ],
   "skills": [
+    "./skills/bilbasen",
     "./skills/boerneloppen",
     "./skills/dab",
     "./skills/dba",

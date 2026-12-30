@@ -1,0 +1,135 @@
+{
+  "operation": "GET /mms/v2/message",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "cmpv2.bilbasen.dk",
+  "method": "GET",
+  "path": "/mms/v2/message",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "query": {
+      "type": "object",
+      "fields": {
+        "message_id": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "access-control-allow-methods": null,
+        "access-control-allow-origin": null,
+        "content-type": "application/json",
+        "date": null,
+        "referrer-policy": null,
+        "strict-transport-security": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-content-type-options": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "id": {
+              "type": "number"
+            },
+            "site_id": {
+              "type": "number"
+            },
+            "status": {
+              "type": "number"
+            },
+            "public_id": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "message_schema_version": {
+              "type": "number"
+            },
+            "message_json": {
+              "type": "string"
+            },
+            "created_at": {
+              "type": "number"
+            },
+            "updated_at": {
+              "type": "null"
+            },
+            "deleted_at": {
+              "type": "null"
+            },
+            "message_type": {
+              "type": "number"
+            },
+            "message_url": {
+              "type": "string"
+            },
+            "message_category_id": {
+              "type": "number"
+            },
+            "message_sub_category_id": {
+              "type": "number"
+            },
+            "message_settings": {
+              "type": "string"
+            },
+            "compliance_json": {
+              "type": "null"
+            },
+            "msg_metadata": {
+              "type": "null"
+            },
+            "message_html": {
+              "type": "null"
+            },
+            "message_ciphered_html": {
+              "type": "null"
+            },
+            "message_choice": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "choice_id": {
+                    "type": "number"
+                  },
+                  "type": {
+                    "type": "number"
+                  },
+                  "iframe_url": {
+                    "type": "null"
+                  },
+                  "button_text": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

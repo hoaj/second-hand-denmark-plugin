@@ -1,0 +1,41 @@
+{
+  "site": "bilbasen",
+  "categories": [
+    {
+      "id": "Car",
+      "name": "Personbil",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "Van",
+      "name": "Varebil inkl. moms",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "VanExcludingVat",
+      "name": "Varebil ekskl. moms",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "Bus",
+      "name": "Bus",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "Truck",
+      "name": "Lastbil",
+      "parentId": null,
+      "count": null
+    },
+    {
+      "id": "Autocamper",
+      "name": "Autocamper",
+      "parentId": null,
+      "count": null
+    }
+  ]
+}

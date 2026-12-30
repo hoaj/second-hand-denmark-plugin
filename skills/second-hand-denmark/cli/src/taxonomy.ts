@@ -4,8 +4,9 @@
 // The rule: the deepest category that covers the whole key, even when it also holds more (Facebook's "apparel" for
 // every clothes key); when a site splits the key with no category above it but the site's root (Vinted and Sellpy
 // keep shoes under women, men and children), null. WHOLE_SITE is for a site whose whole catalogue is the key but has
-// no single category for it (Genbyg sells only building materials): the search then sends no --category and needs
-// --query. Genbyg ids must be leaves: Genbyg refuses a category with subcategories when no --query is given.
+// no single category for it (Genbyg sells only building materials): the search then sends no --category, and Genbyg
+// and Børneloppen need --query for it (WHOLE_SITE_NEEDS_QUERY). Genbyg ids must be leaves: Genbyg refuses a category
+// with subcategories when no --query is given.
 
 /** Every site skill the wrapper searches, in the order relevance interleaves them. */
 export const SITES = [
@@ -13,6 +14,7 @@ export const SITES = [
   "guloggratis",
   "facebook-marketplace",
   "vinted",
+  "bilbasen",
   "sellpy",
   "rodekors-genbrug",
   "boerneloppen",
@@ -22,8 +24,10 @@ export const SITES = [
 ] as const;
 export type SiteName = (typeof SITES)[number];
 
-/** A mapping that means: the whole site, no --category (needs --query). */
+/** A mapping that means: the whole site, no --category. */
 export const WHOLE_SITE = "*";
+/** The sites that refuse a search with neither --category nor --query: their WHOLE_SITE keys need --query. */
+export const WHOLE_SITE_NEEDS_QUERY: readonly SiteName[] = ["genbyg", "boerneloppen"];
 
 export type Category = { key: string; name: string; sites: Partial<Record<SiteName, string | null>> };
 
@@ -361,6 +365,78 @@ export const CATEGORIES: Category[] = [
     },
   },
   {
+    key: "biler",
+    name: "Biler",
+    sites: {
+      dba: "mobility:car",
+      guloggratis: "biler-og-koeretoejer/personbiler",
+      bilbasen: "Car",
+      dab: "koretojer-1",
+      klaravik: "koretojer/lette-koretojer",
+    },
+  },
+  {
+    key: "varebiler",
+    name: "Varebiler",
+    sites: {
+      dba: "mobility:car",
+      guloggratis: "biler-og-koeretoejer/varebiler",
+      bilbasen: "Van",
+      dab: "koretojer-1",
+      klaravik: "koretojer/lette-koretojer",
+    },
+  },
+  {
+    key: "mc",
+    name: "Motorcykler",
+    sites: {
+      dba: "mobility:mc",
+      guloggratis: "biler-og-koeretoejer/motorcykler",
+    },
+  },
+  {
+    key: "knallerter",
+    name: "Knallerter og scootere",
+    sites: {
+      dba: "mobility:scooter",
+      guloggratis: "biler-og-koeretoejer/knallerter-og-scootere",
+    },
+  },
+  {
+    key: "atv",
+    name: "ATV",
+    sites: {
+      dba: "mobility:atv",
+      guloggratis: "biler-og-koeretoejer/crosser-atv-og-gokart",
+    },
+  },
+  {
+    key: "baade",
+    name: "Både",
+    sites: {
+      dba: "mobility:boat",
+      guloggratis: "baade-og-tilbehor/baade",
+      klaravik: "koretojer/bade-og-maritimt-udstyr",
+    },
+  },
+  {
+    key: "campingvogne",
+    name: "Campingvogne",
+    sites: {
+      dba: "mobility:caravan",
+      guloggratis: "camping/campingvogne",
+    },
+  },
+  {
+    key: "autocampere",
+    name: "Autocampere",
+    sites: {
+      dba: "mobility:motorhome",
+      guloggratis: "camping/autocampere",
+      bilbasen: "Autocamper",
+    },
+  },
+  {
     key: "bil-tilbehoer",
     name: "Bil-, MC- og bådudstyr",
     sites: {
@@ -428,6 +504,7 @@ const FACEBOOK_PARENTS: Record<string, string> = {
 export function parentOf(site: SiteName, id: string): string | null {
   switch (site) {
     case "dba": {
+      if (id.startsWith("mobility:")) return null; // vehicle types: top level, no children
       // 0.<cat> top, 1.<cat>.<sub>, 2.<cat>.<sub>.<product>: the first digit is the level.
       const parts = id.split(".");
       return parts[0] === "0" ? null : [String(Number(parts[0]) - 1), ...parts.slice(1, -1)].join(".");
@@ -445,7 +522,7 @@ export function parentOf(site: SiteName, id: string): string | null {
     case "dab":
       return null; // flat lists
     default: {
-      // URL paths: guloggratis, boerneloppen, genbyg, klaravik
+      // URL paths: guloggratis, boerneloppen, genbyg, klaravik; bilbasen's type/make/model
       const i = id.lastIndexOf("/");
       return i < 0 ? null : id.slice(0, i);
     }

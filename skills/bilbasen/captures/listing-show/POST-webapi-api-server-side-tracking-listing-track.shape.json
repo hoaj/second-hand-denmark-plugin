@@ -1,0 +1,44 @@
+{
+  "operation": "POST /webapi/api/server-side-tracking/listing/track",
+  "kind": "rest",
+  "effect": "write",
+  "resourceType": "fetch",
+  "host": "www.bilbasen.dk",
+  "method": "POST",
+  "path": "/webapi/api/server-side-tracking/listing/track",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "cache-control": null,
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "pragma": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "ListingId": {
+            "type": "number"
+          },
+          "Action": {
+            "type": "string"
+          },
+          "Location": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "responses": [],
+  "seen": 1,
+  "aborted": 1
+}

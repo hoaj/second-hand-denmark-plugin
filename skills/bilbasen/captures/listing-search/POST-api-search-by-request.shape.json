@@ -1,0 +1,1016 @@
+{
+  "operation": "POST /api/search/by-request",
+  "kind": "rest",
+  "effect": "write",
+  "allowedRead": true,
+  "resourceType": "fetch",
+  "host": "www.bilbasen.dk",
+  "method": "POST",
+  "path": "/api/search/by-request",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "user-agent": null
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "selectedFilters": {
+            "type": "object",
+            "fields": {
+              "Ownership": {
+                "type": "object",
+                "fields": {
+                  "value": {
+                    "type": "object",
+                    "fields": {
+                      "value": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "Category": {
+                "type": "object",
+                "fields": {
+                  "value": {
+                    "type": "object",
+                    "fields": {
+                      "value": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              },
+              "SellerTypes": {
+                "type": "object",
+                "fields": {
+                  "values": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "value": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selectedSorting": {
+            "type": "object",
+            "fields": {
+              "sortBy": {
+                "type": "string"
+              },
+              "sortOrder": {
+                "type": "string"
+              }
+            }
+          },
+          "pageSize": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "alt-svc": null,
+        "content-encoding": null,
+        "content-type": "application/json",
+        "date": null,
+        "server": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-frame-options": null,
+        "x-powered-by": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "listings": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "externalId": {
+                    "type": "number"
+                  },
+                  "uri": {
+                    "type": "string"
+                  },
+                  "media": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "mediaType": {
+                          "type": "string"
+                        },
+                        "url": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "price": {
+                    "type": "object",
+                    "fields": {
+                      "price": {
+                        "type": "number"
+                      },
+                      "displayPrice": {
+                        "type": "string"
+                      },
+                      "unit": {
+                        "type": "string"
+                      },
+                      "priceType": {
+                        "type": "string"
+                      },
+                      "originalPrice": {
+                        "type": "number"
+                      }
+                    },
+                    "optional": [
+                      "originalPrice"
+                    ]
+                  },
+                  "make": {
+                    "type": "string"
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "variant": {
+                    "type": "string"
+                  },
+                  "doors": {
+                    "type": "number"
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "location": {
+                    "type": "object",
+                    "fields": {
+                      "lat": {
+                        "type": "number"
+                      },
+                      "lon": {
+                        "type": "number"
+                      },
+                      "zipCode": {
+                        "type": "number"
+                      },
+                      "city": {
+                        "type": "string"
+                      },
+                      "region": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "details": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "displayText": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "features": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "isFavorite": {
+                    "type": "boolean"
+                  },
+                  "sellerType": {
+                    "type": "string"
+                  },
+                  "saleType": {
+                    "type": "string"
+                  },
+                  "properties": {
+                    "type": "object",
+                    "fields": {
+                      "firstregistrationdate": {
+                        "type": "object",
+                        "fields": {
+                          "displayTextLong": {
+                            "type": "string"
+                          },
+                          "displayTextShort": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "mileage": {
+                        "type": "object",
+                        "fields": {
+                          "displayTextLong": {
+                            "type": "string"
+                          },
+                          "displayTextShort": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "kml": {
+                        "type": "object",
+                        "fields": {
+                          "displayTextLong": {
+                            "type": "string"
+                          },
+                          "displayTextShort": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "hk": {
+                        "type": "object",
+                        "fields": {
+                          "displayTextLong": {
+                            "type": "string"
+                          },
+                          "displayTextShort": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "moth": {
+                        "type": "object",
+                        "fields": {
+                          "displayTextLong": {
+                            "type": "string"
+                          },
+                          "displayTextShort": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "trailer": {
+                        "type": "object",
+                        "fields": {
+                          "displayTextLong": {
+                            "type": "string"
+                          },
+                          "displayTextShort": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "kmt": {
+                        "type": "object",
+                        "fields": {
+                          "displayTextLong": {
+                            "type": "string"
+                          },
+                          "displayTextShort": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "geartype": {
+                        "type": "object",
+                        "fields": {
+                          "displayTextLong": {
+                            "type": "string"
+                          },
+                          "displayTextShort": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "fueltype": {
+                        "type": "object",
+                        "fields": {
+                          "displayTextLong": {
+                            "type": "string"
+                          },
+                          "displayTextShort": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "electricmotorrange": {
+                        "type": "object",
+                        "fields": {
+                          "displayTextLong": {
+                            "type": "string"
+                          },
+                          "displayTextShort": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "batterycapacity": {
+                        "type": "object",
+                        "fields": {
+                          "displayTextLong": {
+                            "type": "string"
+                          },
+                          "displayTextShort": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "optional": [
+                      "batterycapacity",
+                      "electricmotorrange",
+                      "kml",
+                      "trailer"
+                    ]
+                  }
+                }
+              }
+            },
+            "filterOptions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "type": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "key": {
+                    "type": "string"
+                  },
+                  "filterOptions": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "type": {
+                          "type": "string"
+                        },
+                        "renderType": {
+                          "type": "string"
+                        },
+                        "key": {
+                          "type": "string"
+                        },
+                        "optionValues": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "name": {
+                                "type": "string"
+                              },
+                              "value": {
+                                "type": "string"
+                              },
+                              "isSelected": {
+                                "type": "boolean"
+                              },
+                              "isDefault": {
+                                "type": "boolean"
+                              },
+                              "rank": {
+                                "type": "number"
+                              }
+                            },
+                            "optional": [
+                              "isDefault",
+                              "isSelected",
+                              "rank"
+                            ]
+                          }
+                        },
+                        "clearOnChange": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "placeholdertext": {
+                          "type": "string"
+                        },
+                        "dependantOptionValues": {
+                          "type": "array"
+                        },
+                        "minValue": {
+                          "type": "number"
+                        },
+                        "maxValue": {
+                          "type": "number"
+                        },
+                        "step": {
+                          "type": "number"
+                        },
+                        "unit": {
+                          "type": "string"
+                        },
+                        "placeholderTextFrom": {
+                          "type": "string"
+                        },
+                        "placeholderTextTo": {
+                          "type": "string"
+                        },
+                        "filterOptions": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "type": {
+                                "type": "string"
+                              },
+                              "title": {
+                                "type": "string"
+                              },
+                              "key": {
+                                "type": "string"
+                              },
+                              "filterOptions": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "fields": {
+                                    "type": {
+                                      "type": "string"
+                                    },
+                                    "subtitle": {
+                                      "type": "string"
+                                    },
+                                    "key": {
+                                      "type": "string"
+                                    },
+                                    "optionValues": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "fields": {
+                                          "name": {
+                                            "type": "string"
+                                          },
+                                          "value": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "minValue": {
+                                      "type": "number"
+                                    },
+                                    "maxValue": {
+                                      "type": "number"
+                                    },
+                                    "clearOnChange": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string"
+                                      }
+                                    },
+                                    "renderType": {
+                                      "type": "string"
+                                    },
+                                    "unit": {
+                                      "type": "string"
+                                    },
+                                    "dependentOn": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "string"
+                                      }
+                                    },
+                                    "placeholdertext": {
+                                      "type": "string"
+                                    },
+                                    "title": {
+                                      "type": "string"
+                                    },
+                                    "step": {
+                                      "type": "number"
+                                    },
+                                    "placeholderTextFrom": {
+                                      "type": "string"
+                                    },
+                                    "placeholderTextTo": {
+                                      "type": "string"
+                                    },
+                                    "selectionGroup": {
+                                      "type": "object",
+                                      "fields": {
+                                        "allOptionsTitle": {
+                                          "type": "string"
+                                        },
+                                        "selectionSummaryTitle": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "optional": [
+                                    "clearOnChange",
+                                    "dependentOn",
+                                    "maxValue",
+                                    "minValue",
+                                    "placeholderTextFrom",
+                                    "placeholderTextTo",
+                                    "placeholdertext",
+                                    "renderType",
+                                    "selectionGroup",
+                                    "step",
+                                    "subtitle",
+                                    "title",
+                                    "unit"
+                                  ]
+                                }
+                              }
+                            },
+                            "optional": [
+                              "title"
+                            ]
+                          }
+                        }
+                      },
+                      "optional": [
+                        "clearOnChange",
+                        "dependantOptionValues",
+                        "filterOptions",
+                        "maxValue",
+                        "minValue",
+                        "optionValues",
+                        "placeholderTextFrom",
+                        "placeholderTextTo",
+                        "placeholdertext",
+                        "renderType",
+                        "step",
+                        "title",
+                        "unit"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "sortOptions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "sortBy": {
+                    "type": "string"
+                  },
+                  "sortOrders": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "order": {
+                          "type": "string"
+                        },
+                        "isSelected": {
+                          "type": "boolean"
+                        }
+                      },
+                      "optional": [
+                        "isSelected"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "searchRequest": {
+              "type": "object",
+              "fields": {
+                "pageSize": {
+                  "type": "number"
+                },
+                "selectedFilters": {
+                  "type": "object",
+                  "fields": {
+                    "Ownership": {
+                      "type": "object",
+                      "fields": {
+                        "value": {
+                          "type": "object",
+                          "fields": {
+                            "value": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "Category": {
+                      "type": "object",
+                      "fields": {
+                        "value": {
+                          "type": "object",
+                          "fields": {
+                            "value": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "SellerTypes": {
+                      "type": "object",
+                      "fields": {
+                        "values": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "value": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "selectedSorting": {
+                  "type": "object",
+                  "fields": {
+                    "sortBy": {
+                      "type": "string"
+                    },
+                    "sortOrder": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            },
+            "pagination": {
+              "type": "object",
+              "fields": {
+                "next": {
+                  "type": "object",
+                  "fields": {
+                    "link": {
+                      "type": "string"
+                    },
+                    "number": {
+                      "type": "number"
+                    }
+                  }
+                }
+              }
+            },
+            "breadcrumbs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "fields": {
+                  "link": {
+                    "type": "string"
+                  },
+                  "title": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "canonicalUrl": {
+              "type": "string"
+            },
+            "location": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            },
+            "hits": {
+              "type": "number"
+            },
+            "totalAbundance": {
+              "type": "number"
+            },
+            "tracking": {
+              "type": "object",
+              "fields": {
+                "dataLayer": {
+                  "type": "object",
+                  "fields": {
+                    "p": {
+                      "type": "object",
+                      "fields": {
+                        "t": {
+                          "type": "string"
+                        },
+                        "pl": {
+                          "type": "string"
+                        },
+                        "v": {
+                          "type": "string"
+                        },
+                        "vt": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "s": {
+                      "type": "object",
+                      "fields": {
+                        "kw": {
+                          "type": "string"
+                        },
+                        "tr": {
+                          "type": "number"
+                        },
+                        "pn": {
+                          "type": "number"
+                        },
+                        "tp": {
+                          "type": "number"
+                        },
+                        "ps": {
+                          "type": "number"
+                        },
+                        "prc": {
+                          "type": "object",
+                          "fields": {}
+                        },
+                        "attr": {
+                          "type": "object",
+                          "fields": {
+                            "search_only_seven_person_car": {
+                              "type": "string"
+                            },
+                            "search_include_car_used_state": {
+                              "type": "string"
+                            },
+                            "search_include_engros_cvs": {
+                              "type": "string"
+                            },
+                            "search_include_sell_for_customer": {
+                              "type": "string"
+                            },
+                            "search_include_without_tax": {
+                              "type": "string"
+                            },
+                            "search_include_leasing": {
+                              "type": "string"
+                            },
+                            "search_include_callforprice": {
+                              "type": "string"
+                            },
+                            "search_cartypes": {
+                              "type": "string"
+                            },
+                            "search_color": {
+                              "type": "string"
+                            },
+                            "search_door_count": {
+                              "type": "string"
+                            },
+                            "WithPicture": {
+                              "type": "string"
+                            },
+                            "SELLER_TYPE": {
+                              "type": "string"
+                            },
+                            "AdvertType": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "srt": {
+                          "type": "object",
+                          "fields": {
+                            "f": {
+                              "type": "string"
+                            },
+                            "dr": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "u": {
+                          "type": "object",
+                          "fields": {
+                            "li": {
+                              "type": "boolean"
+                            },
+                            "huid": {
+                              "type": "string"
+                            },
+                            "at": {
+                              "type": "string"
+                            },
+                            "tg": {
+                              "type": "object",
+                              "fields": {
+                                "stg": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "roles": {
+                              "type": "array"
+                            },
+                            "nemid": {
+                              "type": "boolean"
+                            },
+                            "eid": {
+                              "type": "boolean"
+                            }
+                          }
+                        },
+                        "sr_oa": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "id": {
+                                "type": "number"
+                              }
+                            }
+                          }
+                        },
+                        "sr_ta": {
+                          "type": "array"
+                        },
+                        "dcp": {
+                          "type": "boolean"
+                        }
+                      }
+                    },
+                    "d": {
+                      "type": "object",
+                      "fields": {
+                        "ck": {
+                          "type": "string"
+                        },
+                        "s_ck": {
+                          "type": "string"
+                        },
+                        "ua": {
+                          "type": "string"
+                        },
+                        "ref": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "c": {
+                      "type": "object",
+                      "fields": {
+                        "l1": {
+                          "type": "object",
+                          "fields": {
+                            "id": {
+                              "type": "number"
+                            },
+                            "n": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "c": {
+                          "type": "object",
+                          "fields": {
+                            "id": {
+                              "type": "number"
+                            },
+                            "n": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "u": {
+                      "type": "object",
+                      "fields": {
+                        "li": {
+                          "type": "boolean"
+                        },
+                        "ppid": {
+                          "type": "string"
+                        },
+                        "at": {
+                          "type": "string"
+                        },
+                        "tg": {
+                          "type": "object",
+                          "fields": {
+                            "stg": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "roles": {
+                          "type": "array"
+                        },
+                        "nemid": {
+                          "type": "boolean"
+                        },
+                        "eid": {
+                          "type": "boolean"
+                        }
+                      }
+                    }
+                  }
+                },
+                "pulse": {
+                  "type": "record",
+                  "values": {
+                    "type": "union",
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "record",
+                        "values": {
+                          "type": "union",
+                          "anyOf": [
+                            {
+                              "type": "array",
+                              "items": {
+                                "type": "record",
+                                "values": {
+                                  "type": "union",
+                                  "anyOf": [
+                                    {
+                                      "type": "string"
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                }
+                              }
+                            },
+                            {
+                              "type": "object",
+                              "fields": {
+                                "query": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "string"
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

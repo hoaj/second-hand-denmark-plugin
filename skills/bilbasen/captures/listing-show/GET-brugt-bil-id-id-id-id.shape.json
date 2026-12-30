@@ -1,0 +1,2265 @@
+{
+  "operation": "GET /brugt/bil/:id/:id/:id/:id",
+  "kind": "rest",
+  "effect": "read",
+  "navigation": true,
+  "resourceType": "document",
+  "host": "www.bilbasen.dk",
+  "method": "GET",
+  "path": "/brugt/bil/:id/:id/:id/:id",
+  "request": {
+    "headers": {
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "cookie": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "upgrade-insecure-requests": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "alt-svc": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-type": "text/html",
+        "date": null,
+        "server": null,
+        "vary": null,
+        "via": null,
+        "x-amz-cf-id": null,
+        "x-amz-cf-pop": null,
+        "x-cache": null,
+        "x-frame-options": null,
+        "x-powered-by": null
+      },
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "script",
+            "jsVars": {
+              "_props": {
+                "type": "object",
+                "fields": {
+                  "listing": {
+                    "type": "object",
+                    "fields": {
+                      "externalId": {
+                        "type": "number"
+                      },
+                      "syiId": {
+                        "type": "string"
+                      },
+                      "tenant": {
+                        "type": "string"
+                      },
+                      "canonicalUrl": {
+                        "type": "string"
+                      },
+                      "price": {
+                        "type": "object",
+                        "fields": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "displayValue": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "vehicle": {
+                        "type": "object",
+                        "fields": {
+                          "make": {
+                            "type": "string"
+                          },
+                          "model": {
+                            "type": "string"
+                          },
+                          "variant": {
+                            "type": "string"
+                          },
+                          "modelYear": {
+                            "type": "number"
+                          },
+                          "ratings": {
+                            "type": "object",
+                            "fields": {
+                              "average": {
+                                "type": "number"
+                              },
+                              "numberOfReviews": {
+                                "type": "number"
+                              },
+                              "subRatings": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "fields": {
+                                    "name": {
+                                      "type": "string"
+                                    },
+                                    "rating": {
+                                      "type": "number"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "details": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "name": {
+                                  "type": "string"
+                                },
+                                "displayValue": {
+                                  "type": "string"
+                                },
+                                "tooltip": {
+                                  "type": "object",
+                                  "fields": {
+                                    "title": {
+                                      "type": "string"
+                                    },
+                                    "text": {
+                                      "type": "string"
+                                    },
+                                    "links": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "fields": {
+                                          "rel": {
+                                            "type": "string"
+                                          },
+                                          "href": {
+                                            "type": "string"
+                                          },
+                                          "method": {
+                                            "type": "string"
+                                          },
+                                          "caption": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "optional": [
+                                "tooltip"
+                              ]
+                            }
+                          },
+                          "modelInformation": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "name": {
+                                  "type": "string"
+                                },
+                                "displayValue": {
+                                  "type": "string"
+                                },
+                                "tooltip": {
+                                  "type": "object",
+                                  "fields": {
+                                    "title": {
+                                      "type": "string"
+                                    },
+                                    "text": {
+                                      "type": "string"
+                                    },
+                                    "links": {
+                                      "type": "array"
+                                    }
+                                  }
+                                }
+                              },
+                              "optional": [
+                                "tooltip"
+                              ]
+                            }
+                          },
+                          "equipment": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "value": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "description": {
+                        "type": "string"
+                      },
+                      "media": {
+                        "type": "object",
+                        "fields": {
+                          "images": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "url": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "fullscreenImages": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "url": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "seller": {
+                        "type": "object",
+                        "fields": {
+                          "id": {
+                            "type": "number"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          },
+                          "tenant": {
+                            "type": "string"
+                          },
+                          "address": {
+                            "type": "object",
+                            "fields": {
+                              "line1": {
+                                "type": "string"
+                              },
+                              "line2": {
+                                "type": "string"
+                              },
+                              "zipCode": {
+                                "type": "number"
+                              },
+                              "city": {
+                                "type": "string"
+                              },
+                              "country": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "phoneNumbers": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "fields": {
+                                "info": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "features": {
+                            "type": "object",
+                            "fields": {
+                              "isNemIdValidated": {
+                                "type": "boolean"
+                              },
+                              "eidValidation": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "hasEmail": {
+                            "type": "boolean"
+                          },
+                          "phoneNumberType": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "alternativeListings": {
+                        "type": "array"
+                      }
+                    }
+                  },
+                  "writeToSellerOptions": {
+                    "type": "object",
+                    "fields": {
+                      "contact": {
+                        "type": "object",
+                        "fields": {
+                          "rel": {
+                            "type": "string"
+                          },
+                          "href": {
+                            "type": "string"
+                          },
+                          "caption": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "tracking": {
+                    "type": "object",
+                    "fields": {
+                      "gtm": {
+                        "type": "object",
+                        "fields": {
+                          "dataLayer": {
+                            "type": "object",
+                            "fields": {
+                              "p": {
+                                "type": "object",
+                                "fields": {
+                                  "t": {
+                                    "type": "string"
+                                  },
+                                  "pl": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "a": {
+                                "type": "object",
+                                "fields": {
+                                  "id": {
+                                    "type": "number"
+                                  },
+                                  "t": {
+                                    "type": "string"
+                                  },
+                                  "cdt": {
+                                    "type": "number"
+                                  },
+                                  "age": {
+                                    "type": "number"
+                                  },
+                                  "lpdt": {
+                                    "type": "number"
+                                  },
+                                  "dl": {
+                                    "type": "number"
+                                  },
+                                  "i": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "ic": {
+                                    "type": "number"
+                                  },
+                                  "prc": {
+                                    "type": "object",
+                                    "fields": {
+                                      "amt": {
+                                        "type": "number"
+                                      },
+                                      "cur": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "ftr": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "u": {
+                                    "type": "object",
+                                    "fields": {
+                                      "li": {
+                                        "type": "boolean"
+                                      },
+                                      "huid": {
+                                        "type": "string"
+                                      },
+                                      "hue": {
+                                        "type": "string"
+                                      },
+                                      "ppid": {
+                                        "type": "string"
+                                      },
+                                      "at": {
+                                        "type": "string"
+                                      },
+                                      "tg": {
+                                        "type": "object",
+                                        "fields": {
+                                          "stg": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      },
+                                      "roles": {
+                                        "type": "array"
+                                      },
+                                      "nemid": {
+                                        "type": "boolean"
+                                      },
+                                      "eid": {
+                                        "type": "boolean"
+                                      }
+                                    }
+                                  },
+                                  "attr": {
+                                    "type": "record",
+                                    "values": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "syiId": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "c": {
+                                "type": "object",
+                                "fields": {
+                                  "l1": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "number"
+                                      },
+                                      "n": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "l2": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "number"
+                                      },
+                                      "n": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "l3": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "number"
+                                      },
+                                      "n": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "l4": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "number"
+                                      },
+                                      "n": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "c": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "number"
+                                      },
+                                      "n": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "l": {
+                                "type": "object",
+                                "fields": {
+                                  "c": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "number"
+                                      },
+                                      "n": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "l1": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "number"
+                                      },
+                                      "n": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "l2": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "number"
+                                      },
+                                      "n": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "l3": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "number"
+                                      },
+                                      "n": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "l4": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "number"
+                                      },
+                                      "n": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "ltlng": {
+                                    "type": "string"
+                                  },
+                                  "pcid": {
+                                    "type": "string",
+                                    "format": "numeric"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "pulse": {
+                        "type": "object",
+                        "fields": {
+                          "pulse": {
+                            "type": "record",
+                            "values": {
+                              "type": "union",
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                },
+                                {
+                                  "type": "record",
+                                  "values": {
+                                    "type": "union",
+                                    "anyOf": [
+                                      {
+                                        "type": "string"
+                                      },
+                                      {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "union",
+                                          "anyOf": [
+                                            {
+                                              "type": "record",
+                                              "values": {
+                                                "type": "union",
+                                                "anyOf": [
+                                                  {
+                                                    "type": "string"
+                                                  },
+                                                  {
+                                                    "type": "number"
+                                                  }
+                                                ]
+                                              }
+                                            },
+                                            {
+                                              "type": "string"
+                                            }
+                                          ]
+                                        }
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ]
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "relatedListings": {
+                    "type": "object",
+                    "fields": {
+                      "title": {
+                        "type": "string"
+                      },
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "fields": {
+                            "externalId": {
+                              "type": "number"
+                            },
+                            "priceDisplayValue": {
+                              "type": "string"
+                            },
+                            "title": {
+                              "type": "string"
+                            },
+                            "subTitle": {
+                              "type": "string"
+                            },
+                            "infoText": {
+                              "type": "string"
+                            },
+                            "image": {
+                              "type": "object",
+                              "fields": {
+                                "url": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "link": {
+                              "type": "object",
+                              "fields": {
+                                "rel": {
+                                  "type": "string"
+                                },
+                                "href": {
+                                  "type": "string"
+                                },
+                                "gaTrackingText": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "headMeta": {
+                    "type": "object",
+                    "fields": {
+                      "metaData": {
+                        "type": "object",
+                        "fields": {
+                          "title": {
+                            "type": "string"
+                          },
+                          "description": {
+                            "type": "string"
+                          },
+                          "keywords": {
+                            "type": "string"
+                          },
+                          "canonicalUrl": {
+                            "type": "string"
+                          },
+                          "adImageUrl": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "facebookPixelData": {
+                        "type": "object",
+                        "fields": {
+                          "iframeSourceUrl": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "optimizelyWebCdn": {
+                        "type": "object",
+                        "fields": {
+                          "enableOptimizelyWebCdn": {
+                            "type": "boolean"
+                          },
+                          "optimizelySourceUrl": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "platformDetector": {
+                        "type": "object",
+                        "fields": {
+                          "isDisplayedInAppWebview": {
+                            "type": "boolean"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "breadCrumbs": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "url": {
+                          "type": "string"
+                        },
+                        "text": {
+                          "type": "string"
+                        },
+                        "ariaLabel": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "popularSearches": {
+                    "type": "array"
+                  },
+                  "environment": {
+                    "type": "object",
+                    "fields": {
+                      "name": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "turnstileKey": {
+                    "type": "string"
+                  },
+                  "experiments": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "fields": {
+                        "experimentName": {
+                          "type": "string"
+                        },
+                        "variantName": {
+                          "type": "string"
+                        },
+                        "isEnabled": {
+                          "type": "boolean"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "tag": "div",
+            "id": "root",
+            "children": [
+              {
+                "tag": "div"
+              },
+              {
+                "tag": "div",
+                "classes": [
+                  "nmp-ads-layout__wrapper"
+                ],
+                "children": [
+                  {
+                    "tag": "div"
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "nmp-ads-layout__top"
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "nmp-ads-layout__page"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "many": true
+                      },
+                      {
+                        "tag": "div",
+                        "classes": [
+                          "nmp-ads-layout__content"
+                        ],
+                        "children": [
+                          {
+                            "tag": "div",
+                            "children": [
+                              {
+                                "tag": "div",
+                                "classes": [
+                                  "bas-Wrapper-wrapper"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "bas-Header-top"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "bas-Header-logo"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": [
+                                              "data-track-action",
+                                              "data-track-label",
+                                              "href"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "svg",
+                                                "classes": [
+                                                  "bas-Header-logoSvg"
+                                                ],
+                                                "attrs": [
+                                                  "fill",
+                                                  "viewbox",
+                                                  "xmlns"
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "bas-Header-links"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "bas-Header-linksLeft"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "classes": [
+                                                  "bas-Header-link",
+                                                  "bas-MuiLink-root",
+                                                  "bas-MuiTypography-root"
+                                                ],
+                                                "attrs": [
+                                                  "data-track-action",
+                                                  "data-track-label",
+                                                  "href"
+                                                ],
+                                                "text": true,
+                                                "many": true
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "a",
+                                            "classes": [
+                                              "bas-MuiLink-root",
+                                              "bas-MuiTypography-root",
+                                              "bas-UserLink-link"
+                                            ],
+                                            "attrs": [
+                                              "data-track-action",
+                                              "data-track-label",
+                                              "href"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "text": true
+                                              },
+                                              {
+                                                "tag": "svg",
+                                                "classes": [
+                                                  "bas-MuiSvgIcon-root"
+                                                ],
+                                                "attrs": [
+                                                  "aria-hidden",
+                                                  "focusable",
+                                                  "viewbox"
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "button",
+                                            "attrs": [
+                                              "aria-expanded",
+                                              "data-target",
+                                              "data-toggle",
+                                              "data-track-action",
+                                              "data-track-label"
+                                            ],
+                                            "text": true,
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "classes": [
+                                                  "hamburgerbutton-bg"
+                                                ]
+                                              },
+                                              {
+                                                "tag": "svg",
+                                                "attrs": [
+                                                  "height",
+                                                  "viewbox",
+                                                  "width"
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "classes": [
+                                      "bas-MuiCollapse-hidden",
+                                      "bas-MuiCollapse-root"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "bas-MuiCollapse-wrapper"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "id": "header-hamburger-menu",
+                                                "attrs": [
+                                                  "aria-expanded"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "bas-MenuLinks-grid"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "children": [
+                                                          {
+                                                            "tag": "h4",
+                                                            "classes": [
+                                                              "bas-MenuLinks-header",
+                                                              "bas-MuiTypography-root"
+                                                            ],
+                                                            "text": true
+                                                          },
+                                                          {
+                                                            "tag": "ul",
+                                                            "classes": [
+                                                              "bas-MenuLinks-list"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "li",
+                                                                "attrs": [
+                                                                  "data-cmp-settings-trigger"
+                                                                ],
+                                                                "many": true,
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "a",
+                                                                    "classes": [
+                                                                      "bas-MenuLinks-link",
+                                                                      "bas-MuiLink-root",
+                                                                      "bas-MuiTypography-root"
+                                                                    ],
+                                                                    "attrs": [
+                                                                      "data-track-action",
+                                                                      "data-track-label",
+                                                                      "href",
+                                                                      "rel",
+                                                                      "role",
+                                                                      "target"
+                                                                    ],
+                                                                    "text": true
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ],
+                                                        "many": true
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "id": ":id",
+                                "children": [
+                                  {
+                                    "tag": "button",
+                                    "classes": [
+                                      "bas-MuiButton-root",
+                                      "bas-MuiButtonBase-root"
+                                    ],
+                                    "attrs": [
+                                      "data-e2e",
+                                      "tabindex",
+                                      "type"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "classes": [
+                                          "bas-MuiButton-label"
+                                        ],
+                                        "text": true
+                                      }
+                                    ],
+                                    "many": true
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": [
+                                      "aria-label",
+                                      "data-e2e"
+                                    ],
+                                    "many": true,
+                                    "children": [
+                                      {
+                                        "tag": "nav",
+                                        "classes": [
+                                          "bas-MuiBreadcrumbs-root",
+                                          "bas-MuiTypography-root"
+                                        ],
+                                        "attrs": [
+                                          "aria-label"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "ol",
+                                            "classes": [
+                                              "bas-MuiBreadcrumbs-ol"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "li",
+                                                "classes": [
+                                                  "bas-MuiBreadcrumbs-li"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "classes": [
+                                                      "bas-MuiLink-root",
+                                                      "bas-MuiTypography-root"
+                                                    ],
+                                                    "attrs": [
+                                                      "aria-label",
+                                                      "href"
+                                                    ],
+                                                    "text": true
+                                                  }
+                                                ],
+                                                "many": true
+                                              },
+                                              {
+                                                "tag": "li",
+                                                "attrs": [
+                                                  "aria-hidden"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "breadcrumbs-separator"
+                                                    ],
+                                                    "text": true
+                                                  }
+                                                ],
+                                                "many": true
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "children": [
+                                          {
+                                            "tag": "button",
+                                            "classes": [
+                                              "bas-MuiButton-root",
+                                              "bas-MuiButton-sizeSmall",
+                                              "bas-MuiButton-text",
+                                              "bas-MuiButtonBase-root"
+                                            ],
+                                            "attrs": [
+                                              "tabindex",
+                                              "type"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "classes": [
+                                                  "bas-MuiButton-label"
+                                                ],
+                                                "text": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "bas-MuiButton-startIcon"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "svg",
+                                                        "classes": [
+                                                          "bas-MuiSvgIcon-root"
+                                                        ],
+                                                        "attrs": [
+                                                          "aria-hidden",
+                                                          "focusable",
+                                                          "viewbox"
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "svg",
+                                                        "attrs": [
+                                                          "fill",
+                                                          "height",
+                                                          "viewbox",
+                                                          "width",
+                                                          "xmlns"
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ],
+                                            "many": true
+                                          },
+                                          {
+                                            "tag": "button",
+                                            "classes": [
+                                              "bas-MuiButtonBase-root",
+                                              "bas-MuiIconButton-root"
+                                            ],
+                                            "attrs": [
+                                              "aria-controls",
+                                              "aria-haspopup",
+                                              "aria-label",
+                                              "tabindex",
+                                              "type"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "classes": [
+                                                  "bas-MuiIconButton-label"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "classes": [
+                                                      "bas-MuiSvgIcon-root"
+                                                    ],
+                                                    "attrs": [
+                                                      "aria-hidden",
+                                                      "focusable",
+                                                      "viewbox"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ],
+                                        "many": true
+                                      },
+                                      {
+                                        "tag": "h2",
+                                        "classes": [
+                                          "bas-MuiTypography-root"
+                                        ],
+                                        "text": true
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "classes": [
+                                          "bas-MuiGrid-container",
+                                          "bas-MuiGrid-root"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "classes": [
+                                              "bas-MuiGrid-item",
+                                              "bas-MuiGrid-root"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": [
+                                                      "href"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "children": [
+                                                          {
+                                                            "tag": "div",
+                                                            "children": [
+                                                              {
+                                                                "tag": "div",
+                                                                "attrs": [
+                                                                  "role"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "svg",
+                                                                    "attrs": [
+                                                                      "viewbox"
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "text": true,
+                                                        "many": true
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ],
+                                            "many": true
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "hr",
+                                    "classes": [
+                                      "bas-MuiDivider-root"
+                                    ]
+                                  }
+                                ],
+                                "many": true
+                              },
+                              {
+                                "tag": "div",
+                                "id": "ringToSellerTurnstile"
+                              },
+                              {
+                                "tag": "article",
+                                "children": [
+                                  {
+                                    "tag": "main",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": [
+                                          "aria-label",
+                                          "data-e2e"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "button",
+                                            "classes": [
+                                              "bas-Favorite-iconButton",
+                                              "bas-MuiButtonBase-root",
+                                              "bas-MuiIconButton-root"
+                                            ],
+                                            "attrs": [
+                                              "tabindex",
+                                              "title",
+                                              "type"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "classes": [
+                                                  "bas-MuiIconButton-label"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "classes": [
+                                                      "bas-MuiSvgIcon-root"
+                                                    ],
+                                                    "attrs": [
+                                                      "aria-hidden",
+                                                      "focusable",
+                                                      "viewbox"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "a",
+                                            "attrs": [
+                                              "href"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "children": [
+                                                  {
+                                                    "tag": "img",
+                                                    "attrs": [
+                                                      "alt",
+                                                      "data-e2e",
+                                                      "loading",
+                                                      "src"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "many": true,
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "bas-Thumbnails-item"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": [
+                                                      "href"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "children": [
+                                                          {
+                                                            "tag": "img",
+                                                            "attrs": [
+                                                              "alt",
+                                                              "data-e2e",
+                                                              "height",
+                                                              "loading",
+                                                              "src",
+                                                              "width"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "children": [
+                                                          {
+                                                            "tag": "span",
+                                                            "attrs": [
+                                                              "data-e2e"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ],
+                                                "many": true
+                                              },
+                                              {
+                                                "tag": "h1",
+                                                "classes": [
+                                                  "bas-MuiTypography-root"
+                                                ],
+                                                "attrs": [
+                                                  "data-e2e",
+                                                  "title"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": [
+                                                      "data-e2e"
+                                                    ],
+                                                    "text": true
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "bas-MuiTypography-root"
+                                                    ],
+                                                    "text": true
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": [
+                                                      "fill",
+                                                      "height",
+                                                      "viewbox",
+                                                      "width",
+                                                      "xmlns"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "classes": [
+                                                          "bas-MuiTypography-root"
+                                                        ],
+                                                        "text": true
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "text": true
+                                                      },
+                                                      {
+                                                        "tag": "div",
+                                                        "children": [
+                                                          {
+                                                            "tag": "span",
+                                                            "classes": [
+                                                              "bas-MuiTypography-root"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "div",
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "children": [
+                                                          {
+                                                            "tag": "span",
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "tag": "span",
+                                                        "attrs": [
+                                                          "data-e2e"
+                                                        ],
+                                                        "text": true
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "table",
+                                                "classes": [
+                                                  "bas-MuiTable-root"
+                                                ],
+                                                "attrs": [
+                                                  "data-e2e"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "tbody",
+                                                    "classes": [
+                                                      "bas-MuiTableBody-root"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "tr",
+                                                        "classes": [
+                                                          "bas-MuiTableRow-root",
+                                                          "facts-shown"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "th",
+                                                            "classes": [
+                                                              "bas-MuiTableCell-body",
+                                                              "bas-MuiTableCell-root"
+                                                            ],
+                                                            "attrs": [
+                                                              "role",
+                                                              "scope"
+                                                            ],
+                                                            "text": true,
+                                                            "children": [
+                                                              {
+                                                                "tag": "svg",
+                                                                "classes": [
+                                                                  "bas-MuiSvgIcon-root"
+                                                                ],
+                                                                "attrs": [
+                                                                  "aria-hidden",
+                                                                  "focusable",
+                                                                  "viewbox"
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "td",
+                                                            "classes": [
+                                                              "bas-MuiTableCell-body",
+                                                              "bas-MuiTableCell-root"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ],
+                                                        "many": true
+                                                      },
+                                                      {
+                                                        "tag": "tr",
+                                                        "classes": [
+                                                          "bas-MuiTableRow-root",
+                                                          "collapsed-mode",
+                                                          "facts-shown"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "th",
+                                                            "classes": [
+                                                              "bas-MuiTableCell-body",
+                                                              "bas-MuiTableCell-root"
+                                                            ],
+                                                            "attrs": [
+                                                              "role",
+                                                              "scope"
+                                                            ],
+                                                            "text": true,
+                                                            "children": [
+                                                              {
+                                                                "tag": "svg",
+                                                                "classes": [
+                                                                  "bas-MuiSvgIcon-root"
+                                                                ],
+                                                                "attrs": [
+                                                                  "aria-hidden",
+                                                                  "focusable",
+                                                                  "viewbox"
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "td",
+                                                            "classes": [
+                                                              "bas-MuiTableCell-body",
+                                                              "bas-MuiTableCell-root"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ],
+                                                        "many": true
+                                                      },
+                                                      {
+                                                        "tag": "tr",
+                                                        "classes": [
+                                                          "bas-MuiTableRow-root",
+                                                          "collapsed-mode",
+                                                          "equipment-shown"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "th",
+                                                            "classes": [
+                                                              "bas-MuiTableCell-body",
+                                                              "bas-MuiTableCell-root"
+                                                            ],
+                                                            "attrs": [
+                                                              "data-e2e",
+                                                              "role",
+                                                              "scope"
+                                                            ],
+                                                            "text": true
+                                                          },
+                                                          {
+                                                            "tag": "td",
+                                                            "classes": [
+                                                              "bas-MuiTableCell-body",
+                                                              "bas-MuiTableCell-root"
+                                                            ],
+                                                            "attrs": [
+                                                              "data-e2e"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ],
+                                                        "many": true
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "button",
+                                                "classes": [
+                                                  "bas-MuiLink-button",
+                                                  "bas-MuiLink-root",
+                                                  "bas-MuiTypography-root"
+                                                ],
+                                                "text": true
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "bas-MuiCollapse-entered",
+                                                  "bas-MuiCollapse-root"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "bas-MuiCollapse-wrapper"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "children": [
+                                                          {
+                                                            "tag": "table",
+                                                            "classes": [
+                                                              "bas-MuiTable-root"
+                                                            ],
+                                                            "attrs": [
+                                                              "data-e2e"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "tbody",
+                                                                "classes": [
+                                                                  "bas-MuiTableBody-root"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "tr",
+                                                                    "classes": [
+                                                                      "bas-MuiTableRow-root",
+                                                                      "facts-collapsed"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "th",
+                                                                        "classes": [
+                                                                          "bas-MuiTableCell-body",
+                                                                          "bas-MuiTableCell-root"
+                                                                        ],
+                                                                        "attrs": [
+                                                                          "role",
+                                                                          "scope"
+                                                                        ],
+                                                                        "text": true,
+                                                                        "children": [
+                                                                          {
+                                                                            "tag": "svg",
+                                                                            "classes": [
+                                                                              "bas-MuiSvgIcon-root"
+                                                                            ],
+                                                                            "attrs": [
+                                                                              "aria-hidden",
+                                                                              "focusable",
+                                                                              "viewbox"
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      },
+                                                                      {
+                                                                        "tag": "td",
+                                                                        "classes": [
+                                                                          "bas-MuiTableCell-body",
+                                                                          "bas-MuiTableCell-root"
+                                                                        ],
+                                                                        "text": true
+                                                                      }
+                                                                    ],
+                                                                    "many": true
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "collapsed",
+                                                  "collapsed-fade"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "children": [
+                                                      {
+                                                        "tag": "p",
+                                                        "text": true,
+                                                        "children": [
+                                                          {
+                                                            "tag": "br",
+                                                            "many": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "classes": [
+                                                  "bas-MuiCollapse-hidden",
+                                                  "bas-MuiCollapse-root"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "div",
+                                                    "classes": [
+                                                      "bas-MuiCollapse-wrapper"
+                                                    ],
+                                                    "children": [
+                                                      {
+                                                        "tag": "div",
+                                                        "children": [
+                                                          {
+                                                            "tag": "table",
+                                                            "classes": [
+                                                              "bas-MuiTable-root"
+                                                            ],
+                                                            "attrs": [
+                                                              "data-e2e"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "tag": "tbody",
+                                                                "classes": [
+                                                                  "bas-MuiTableBody-root"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "tag": "tr",
+                                                                    "classes": [
+                                                                      "bas-MuiTableRow-root",
+                                                                      "facts-collapsed"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "th",
+                                                                        "classes": [
+                                                                          "bas-MuiTableCell-body",
+                                                                          "bas-MuiTableCell-root"
+                                                                        ],
+                                                                        "attrs": [
+                                                                          "role",
+                                                                          "scope"
+                                                                        ],
+                                                                        "text": true
+                                                                      },
+                                                                      {
+                                                                        "tag": "td",
+                                                                        "classes": [
+                                                                          "bas-MuiTableCell-body",
+                                                                          "bas-MuiTableCell-root"
+                                                                        ],
+                                                                        "text": true
+                                                                      }
+                                                                    ],
+                                                                    "many": true
+                                                                  },
+                                                                  {
+                                                                    "tag": "tr",
+                                                                    "classes": [
+                                                                      "bas-MuiTableRow-root",
+                                                                      "equipment-collapsed"
+                                                                    ],
+                                                                    "children": [
+                                                                      {
+                                                                        "tag": "th",
+                                                                        "classes": [
+                                                                          "bas-MuiTableCell-body",
+                                                                          "bas-MuiTableCell-root"
+                                                                        ],
+                                                                        "attrs": [
+                                                                          "data-e2e",
+                                                                          "role",
+                                                                          "scope"
+                                                                        ],
+                                                                        "text": true
+                                                                      },
+                                                                      {
+                                                                        "tag": "td",
+                                                                        "classes": [
+                                                                          "bas-MuiTableCell-body",
+                                                                          "bas-MuiTableCell-root"
+                                                                        ],
+                                                                        "attrs": [
+                                                                          "data-e2e"
+                                                                        ],
+                                                                        "text": true
+                                                                      }
+                                                                    ],
+                                                                    "many": true
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "tag": "span",
+                                                            "classes": [
+                                                              "bas-MuiTypography-root"
+                                                            ],
+                                                            "text": true
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "hr",
+                                            "classes": [
+                                              "bas-MuiDivider-root"
+                                            ]
+                                          },
+                                          {
+                                            "tag": "h2",
+                                            "classes": [
+                                              "bas-MuiTypography-root"
+                                            ],
+                                            "text": true
+                                          }
+                                        ],
+                                        "many": true
+                                      },
+                                      {
+                                        "tag": "hr",
+                                        "classes": [
+                                          "bas-MuiDivider-root"
+                                        ],
+                                        "many": true
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "aside",
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": [
+                                          "aria-label",
+                                          "data-e2e"
+                                        ],
+                                        "children": [
+                                          {
+                                            "tag": "button",
+                                            "classes": [
+                                              "bas-MuiButton-contained",
+                                              "bas-MuiButton-root",
+                                              "bas-MuiButtonBase-root"
+                                            ],
+                                            "attrs": [
+                                              "data-e2e",
+                                              "tabindex",
+                                              "type"
+                                            ],
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "classes": [
+                                                  "bas-MuiButton-label"
+                                                ],
+                                                "text": true
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "id": ":id",
+                                            "many": true,
+                                            "children": [
+                                              {
+                                                "tag": "button",
+                                                "classes": [
+                                                  "bas-MuiButton-root",
+                                                  "bas-MuiButton-text",
+                                                  "bas-MuiButtonBase-root"
+                                                ],
+                                                "attrs": [
+                                                  "data-e2e",
+                                                  "tabindex",
+                                                  "type"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "classes": [
+                                                      "bas-MuiButton-label"
+                                                    ],
+                                                    "text": true,
+                                                    "children": [
+                                                      {
+                                                        "tag": "span",
+                                                        "classes": [
+                                                          "bas-MuiButton-startIcon"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "tag": "svg",
+                                                            "classes": [
+                                                              "bas-MuiSvgIcon-root"
+                                                            ],
+                                                            "attrs": [
+                                                              "aria-hidden",
+                                                              "focusable",
+                                                              "viewbox"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "div",
+                                                "attrs": [
+                                                  "role"
+                                                ],
+                                                "many": true,
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": [
+                                                      "fill",
+                                                      "height",
+                                                      "viewbox",
+                                                      "width",
+                                                      "xmlns"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "p",
+                                                    "classes": [
+                                                      "bas-MuiTypography-root"
+                                                    ],
+                                                    "text": true
+                                                  },
+                                                  {
+                                                    "tag": "svg",
+                                                    "classes": [
+                                                      "bas-MuiSvgIcon-root"
+                                                    ],
+                                                    "attrs": [
+                                                      "aria-hidden",
+                                                      "focusable",
+                                                      "viewbox"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "a",
+                                                    "classes": [
+                                                      "bas-MuiLink-root",
+                                                      "bas-MuiTypography-root"
+                                                    ],
+                                                    "attrs": [
+                                                      "data-e2e",
+                                                      "href",
+                                                      "rel",
+                                                      "target"
+                                                    ],
+                                                    "text": true
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "h2",
+                                            "classes": [
+                                              "bas-MuiTypography-root"
+                                            ],
+                                            "text": true
+                                          }
+                                        ],
+                                        "many": true
+                                      },
+                                      {
+                                        "tag": "hr",
+                                        "classes": [
+                                          "bas-MuiDivider-root"
+                                        ],
+                                        "many": true
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ],
+                            "many": true
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "footer",
+                "children": [
+                  {
+                    "tag": "div",
+                    "classes": [
+                      "bas-Wrapper-wrapper"
+                    ],
+                    "children": [
+                      {
+                        "tag": "div",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": [
+                              "fill",
+                              "viewbox",
+                              "xmlns"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "bas-MenuLinks-grid"
+                            ],
+                            "children": [
+                              {
+                                "tag": "div",
+                                "children": [
+                                  {
+                                    "tag": "h4",
+                                    "classes": [
+                                      "bas-MenuLinks-header",
+                                      "bas-MuiTypography-root"
+                                    ],
+                                    "text": true
+                                  },
+                                  {
+                                    "tag": "ul",
+                                    "classes": [
+                                      "bas-MenuLinks-list"
+                                    ],
+                                    "children": [
+                                      {
+                                        "tag": "li",
+                                        "attrs": [
+                                          "data-cmp-settings-trigger"
+                                        ],
+                                        "many": true,
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "classes": [
+                                              "bas-MenuLinks-link",
+                                              "bas-MuiLink-root",
+                                              "bas-MuiTypography-root"
+                                            ],
+                                            "attrs": [
+                                              "data-track-action",
+                                              "data-track-label",
+                                              "href",
+                                              "rel",
+                                              "role",
+                                              "target"
+                                            ],
+                                            "text": true
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ],
+                                "many": true
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "children": [
+                              {
+                                "tag": "a",
+                                "classes": [
+                                  "bas-MuiLink-root",
+                                  "bas-MuiTypography-root",
+                                  "bas-makeStyles-iconLink"
+                                ],
+                                "attrs": [
+                                  "data-track-action",
+                                  "data-track-label",
+                                  "href",
+                                  "rel",
+                                  "target",
+                                  "title"
+                                ],
+                                "children": [
+                                  {
+                                    "tag": "svg",
+                                    "classes": [
+                                      "bas-MuiSvgIcon-root",
+                                      "bas-makeStyles-icon"
+                                    ],
+                                    "attrs": [
+                                      "aria-hidden",
+                                      "focusable",
+                                      "viewbox"
+                                    ]
+                                  }
+                                ],
+                                "many": true
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "hr"
+                          },
+                          {
+                            "tag": "div",
+                            "classes": [
+                              "bas-makeStyles-text"
+                            ],
+                            "text": true
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "children": [
+                      {
+                        "tag": "div",
+                        "children": [
+                          {
+                            "tag": "svg",
+                            "attrs": [
+                              "fill",
+                              "height",
+                              "viewbox",
+                              "width",
+                              "xmlns"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "children": [
+                              {
+                                "tag": "span",
+                                "text": true,
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": [
+                                      "href",
+                                      "rel",
+                                      "target"
+                                    ],
+                                    "text": true
+                                  }
+                                ],
+                                "many": true
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "html": true
+}

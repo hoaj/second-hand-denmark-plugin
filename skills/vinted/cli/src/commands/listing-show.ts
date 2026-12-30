@@ -23,7 +23,7 @@ const SOLD = /SoldOut|OutOfStock|Discontinued/i;
 
 export default defineCommand({
   name: "listing show",
-  summary: "One Vinted listing: title, price in kroner, description, condition, images, category, attributes and whether it is sold",
+  summary: "One Vinted listing from a seller in Denmark: title, price in kroner, description, condition, images, category, attributes and whether it is sold",
   args: z.object({ id: z.string().min(1).describe("the listing's id or its Vinted URL, as `listing search` lists them") }),
   uses: [getItem],
   output: z.object({
@@ -51,6 +51,8 @@ export default defineCommand({
       if (e instanceof Failure && e.kind === "drift" && /:http::(404|410)$/.test(e.fingerprint ?? "")) inputFailure("No listing with that --id: it never existed or was taken down. Take one from `listing search`.");
       throw e;
     });
+    // Sellers in Denmark only: their listings are priced in kroner, every other country's in its own currency.
+    if (page.ld.offers.priceCurrency !== "DKK") inputFailure("That listing's seller is not in Denmark, and this skill shows only listings from Denmark. Take one from `listing search`.");
     const attributes = page.attributes.flatMap((a) => (a.value ? [{ name: a.name, value: a.value }] : []));
     const brand = page.ld.brand?.name?.trim();
     if (brand) attributes.unshift({ name: "Varemærke", value: brand });
@@ -64,7 +66,7 @@ export default defineCommand({
       priceDKK: kroner(page.price),
       description: page.ld.description?.trim() || null,
       condition: attributes.find((a) => a.name === "Artiklens stand")?.value ?? null,
-      // The page names no place for the seller, and listings come from several countries.
+      // The page names no place for the seller, only (by its currency) that they are in Denmark.
       location: null,
       // The page gives only a relative upload time ("for en time siden"), kept in attributes as "Uploadet".
       publishedAt: null,
