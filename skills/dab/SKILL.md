@@ -2,7 +2,7 @@
 name: dab
 description: "Use when the user wants to search lots in Auktionshuset dab's online auctions (auktionshuset.dk: bankruptcy, surplus and closing-down sales of white goods, bikes, furniture, tools, cars and more, all over Denmark) by words, category, current bid, region, open or closed, or end time, read one lot in full (bid, total with VAT and buyer's fee, description, pictures, end time, auction address, viewing and pickup times, shipping), or list its categories. Read-only, no login."
 ---
-<!-- version: 0.2.0 -->
+<!-- version: 0.2.1 -->
 
 # dab
 

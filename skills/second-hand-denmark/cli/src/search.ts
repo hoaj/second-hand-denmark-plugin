@@ -2,7 +2,7 @@
 import { z } from "zod";
 import { failureReason, type Run } from "./runner";
 import { MIXED_SITES, PRIVATE_FLAG_SITES, findPlace, type Place } from "./sites";
-import { SITES, WHOLE_SITE, WHOLE_SITE_NEEDS_QUERY, siteCategory, type SiteName } from "./taxonomy";
+import { OPT_IN_SITES, SITES, WHOLE_SITE, WHOLE_SITE_NEEDS_QUERY, siteCategory, type SiteName } from "./taxonomy";
 
 export const SORTS = ["relevance", "newest", "price-asc", "price-desc"] as const;
 export type Sort = (typeof SORTS)[number];
@@ -151,7 +151,7 @@ export async function search(run: Run, o: SearchOptions, timeoutMs = SITE_TIMEOU
 
 /** --sites as given: comma-separated skill names. */
 export function parseSites(value: string | undefined): SiteName[] {
-  if (value === undefined) return [...SITES];
+  if (value === undefined) return SITES.filter((s) => !OPT_IN_SITES.includes(s));
   const names = value.split(",").map((s) => s.trim()).filter(Boolean);
   const unknown = names.filter((n) => !(SITES as readonly string[]).includes(n));
   if (unknown.length || !names.length) throw new InputError(`unknown site ${unknown.join(", ") || "(none)"}; sites: ${SITES.join(", ")}`);

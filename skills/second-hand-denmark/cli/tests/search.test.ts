@@ -1,9 +1,9 @@
 import { describe, expect, test } from "bun:test";
 import { run } from "../src/main";
 import type { Run, RunResult } from "../src/runner";
-import { planSite, search, type SearchOptions } from "../src/search";
+import { parseSites, planSite, search, type SearchOptions } from "../src/search";
 import { bilbasenRegion, dbaRegion, findPlace } from "../src/sites";
-import { SITES } from "../src/taxonomy";
+import { SITES, siteCategory } from "../src/taxonomy";
 
 const listing = (id: string) => ({
   id,
@@ -283,5 +283,20 @@ describe("run", () => {
   test("categories prints every site for every key", async () => {
     const out = (await run(["categories"])).doc as { categories: { key: string; sites: Record<string, string | null> }[] };
     for (const c of out.categories) expect(Object.keys(c.sites)).toEqual([...SITES]);
+  });
+});
+
+describe("the user's choices", () => {
+  test("vinted runs only when --sites names it", () => {
+    expect(parseSites(undefined)).not.toContain("vinted");
+    expect(parseSites(undefined)).toContain("dba");
+    expect(parseSites("vinted,dba")).toEqual(["vinted", "dba"]);
+  });
+
+  test("vehicle keys hold no company auctions from dab or Klaravik", () => {
+    for (const key of ["biler", "varebiler", "mc", "knallerter", "atv", "baade", "campingvogne", "autocampere"]) {
+      expect(siteCategory(key, "dab")).toBeNull();
+      expect(siteCategory(key, "klaravik")).toBeNull();
+    }
   });
 });

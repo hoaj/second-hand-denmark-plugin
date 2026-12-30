@@ -25,7 +25,7 @@ export const SITE_INFO: Record<SiteName, SiteInfo> = {
   vinted: {
     site: "vinted.dk",
     scopeNote:
-      "Vinted: clothes, shoes, kids' things, books, home and electronics; no vehicles. Only sellers in Denmark (each listing checked on its own page) and private sellers only (--seller private), so a page holds 0 to 12 listings and total is null; clothes searches give few, as most of Vinted's listings are foreign. vinted.dk allows about 15 listing pages a minute: a second search within a minute can fail with HTTP 429. No location, date or shipping in results.",
+      "Vinted, searched only when --sites names it: clothes, shoes, kids' things, books, home and electronics; no vehicles. Only sellers in Denmark (each listing checked on its own page) and private sellers only (--seller private), so a page holds 0 to 12 listings and total is null; clothes searches give few, as most of Vinted's listings are foreign. vinted.dk allows about 15 listing pages a minute: a second search within a minute can fail with HTTP 429. No location, date or shipping in results.",
   },
   bilbasen: {
     site: "bilbasen.dk",
